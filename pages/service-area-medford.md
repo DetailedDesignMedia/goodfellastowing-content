@@ -1,0 +1,70 @@
+---
+title: "24/7 Towing in Medford, OR"
+url: https://goodfellastowing.com/service-area/medford/
+description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 212-0831."
+author: Goodfellas Towing
+last_updated: 2026-12-16
+---
+
+# Towing in Medford, OR
+
+Our Medford yard on North Pacific Highway. 24/7 towing, roadside help and heavy recovery across Medford and the middle of the Rogue Valley.
+
+[Medford yard (458) 212-0831](tel:+14582120831)
+[Grants Pass yard (541) 660-4266](tel:+15416604266)
+
+![Red pickup loaded on a white Goodfellas flatbed](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/red-pickup-flatbed-1200.webp)
+
+## The Medford yard
+
+Our Medford yard at 3650 N Pacific Highway puts Goodfellas trucks right in the middle of the Rogue Valley. Call [(458) 212-0831](tel:+14582120831) any time for a tow, roadside help or heavy recovery in Medford and the surrounding area.
+
+## All of Medford, around the clock
+
+Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast and Hwy 238 out toward Jacksonville. Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
+
+- Breakdown and accident towing on I-5, Hwy 62 and Hwy 99
+- Flatbed towing to dealers and body shops around town
+- Lockouts, jump starts and tire changes in parking lots and driveways
+- Heavy towing for commercial trucks, buses and RVs
+- Private property towing for businesses and apartment complexes
+
+## Common questions
+
+### Which Goodfellas yard serves Medford?
+
+Our Medford yard at 3650 N Pacific Highway. Any of our numbers gets you a truck.
+
+### Can I pick up my vehicle at the Medford yard?
+
+Yes. Call (458) 212-0831 first so we can have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
+
+### How fast can you get to me in Medford?
+
+Our Medford yard is right in town. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+### Do you do private property towing in Medford?
+
+Yes. Businesses and property managers can call any of our yards to set it up.
+
+### Do you cover Crater Lake Highway and Jacksonville?
+
+Yes. We run Hwy 62 out of Medford and Hwy 238 out toward Jacksonville.
+
+### Can you tow an EV or all-wheel-drive car in Medford?
+
+Yes. They go on a flatbed with all four wheels off the ground, so nothing turns that shouldn’t.
+
+## Services in Medford
+- [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
+- [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
+- [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
+- [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
+- [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
+- [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
+- [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.
+
+---
+
+Source: https://goodfellastowing.com/service-area/medford/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

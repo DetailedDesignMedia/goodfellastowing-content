@@ -1,0 +1,71 @@
+---
+title: "24/7 Towing in Grants Pass, OR"
+url: https://goodfellastowing.com/service-area/grants-pass/
+description: "Goodfellas Towing in Grants Pass, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3465 Camp Joy Rd. Call (541) 660-4266."
+author: Goodfellas Towing
+last_updated: 2026-12-16
+---
+
+# Towing in Grants Pass, OR
+
+Our home yard on Camp Joy Road. 24/7 towing, roadside help and heavy recovery across Grants Pass and Josephine County.
+
+[Grants Pass yard (541) 660-4266](tel:+15416604266)
+[Ashland yard (458) 212-0831](tel:+14582120831)
+
+![Two Goodfellas heavy wreckers parked with their amber lights on](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/two-heavy-wreckers-1200.webp)
+
+## The Grants Pass yard
+
+Goodfellas got its start in Grants Pass. We bought our first tow truck here in 2015, and our yard at 3465 Camp Joy Road is still home base for the crew that covers Josephine County. Call [(541) 660-4266](tel:+15416604266) any time, day or night.
+
+## Where we run from here
+
+From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the stretch of interstate north toward Wolf Creek and Sunny Valley. We also run southwest down US-199 through the Illinois Valley and out Hwy 238 toward Murphy, Williams and the Applegate.
+
+- Breakdowns and accidents on I-5 and US-199
+- Lockouts, jump starts and tire changes around town
+- Heavy towing and recovery for trucks on the interstate
+- Recoveries off rural roads, boat ramps and riverbanks along the Rogue
+
+The yard is also where we store vehicles after a tow. Call ahead before picking up so we can have yours ready.
+
+## Common questions
+
+### How fast can you get to me in Grants Pass?
+
+Our yard is on Camp Joy Road, so most Grants Pass calls are close by. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+### Can I pick up my towed car at the Grants Pass yard?
+
+Yes. Call (541) 660-4266 first so we can have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
+
+### Do you cover Wolf Creek and Sunny Valley?
+
+Yes. Our Grants Pass trucks run north on I-5 through Josephine County.
+
+### Do you go out US-199 and toward the Applegate?
+
+Yes. We run US-199 through the Illinois Valley and Hwy 238 out toward Murphy, Williams and the Applegate.
+
+### Can you tow my car to a shop in Grants Pass?
+
+Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+### Can you handle a semi broken down on I-5 near Grants Pass?
+
+Yes. Our heavy wreckers and rotators work out of Grants Pass and handle loaded semis, buses and motorhomes.
+
+## Services in Grants Pass
+- [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
+- [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
+- [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
+- [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
+- [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
+- [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
+- [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.
+
+---
+
+Source: https://goodfellastowing.com/service-area/grants-pass/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

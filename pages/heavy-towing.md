@@ -1,0 +1,71 @@
+---
+title: "Heavy-Duty Towing on I-5 | Semi & Bus Towing"
+url: https://goodfellastowing.com/heavy-towing/
+description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
+author: Goodfellas Towing
+last_updated: 2026-12-16
+---
+
+# Heavy-Duty Towing
+
+Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified operators with heavy wreckers and rotators.
+
+[Grants Pass yard (541) 660-4266](tel:+15416604266)
+[Ashland yard (458) 212-0831](tel:+14582120831)
+
+![Two Goodfellas heavy wreckers parked with their amber lights on](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/two-heavy-wreckers-1200.webp)
+
+## Keep your downtime down
+
+When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and rotators out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit.
+
+## Heavy-duty services
+
+- Semi and tractor-trailer towing
+- Bus and motorcoach towing
+- Motorhome and large RV towing
+- Dump trucks, box trucks and work trucks
+- Semi truck decking and undecking
+- Load shift corrections and load transfers
+- Sea container towing and transport
+- Reefer storage for refrigerated loads
+- Fuel transfers
+
+## Trained for big jobs
+
+Our heavy operators are WreckMaster certified, and Goodfellas is a member of the Oregon Tow Truck Association (OTTA). They also keep up with continuing education, because heavy towing changes and there’s always more to learn about doing it safely.
+
+## Common questions
+
+### Can you tow a loaded semi?
+
+Yes. Our heavy wreckers and rotators handle loaded tractor-trailers. Tell dispatch about the load when you call.
+
+### Do you work with fleets and trucking companies?
+
+Yes. Call any of our yards to set up how you’d like us to handle your trucks.
+
+### Do you go into California?
+
+Yes. We run heavy calls over the Siskiyous into Northern California, and we do long hauls anywhere.
+
+### Can you handle a load that shifted?
+
+Yes. We correct load shifts, transfer loads and deck or undeck semis. If the load is refrigerated, we have reefer storage to keep it cold.
+
+### Do you tow buses, box trucks and dump trucks?
+
+Yes. Our heavy wreckers handle buses, box trucks, dump trucks and other commercial vehicles.
+
+### Why are heavy-duty jobs quoted one at a time?
+
+Every heavy job is different. We look at the vehicle, the load and the location first so the quote matches the work.
+
+## Other ways we can help
+- [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
+- [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
+
+---
+
+Source: https://goodfellastowing.com/heavy-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

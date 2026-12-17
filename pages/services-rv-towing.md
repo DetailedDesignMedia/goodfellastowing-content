@@ -1,0 +1,61 @@
+---
+title: "RV & Motorhome Towing in Grants Pass & Ashland"
+url: https://goodfellastowing.com/services/rv-towing/
+description: "RV, motorhome and travel trailer towing and recovery in Grants Pass, Ashland and Southern Oregon. Diesel pushers, fifth wheels and overturned trailers, 24/7."
+author: Goodfellas Towing
+last_updated: 2026-12-16
+---
+
+# RV & Trailer Towing
+
+Motorhomes, fifth wheels and travel trailers, towed or set back upright by crews with the heavy equipment to do it safely.
+
+[Grants Pass yard (541) 660-4266](tel:+15416604266)
+[Ashland yard (458) 212-0831](tel:+14582120831)
+
+![Black Goodfellas heavy wrecker towing a motorcoach](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/coach-tow-1200.webp)
+
+## Your home on wheels, back on track
+
+An RV breakdown can strand your whole trip, and big motorhomes need more than a regular tow truck. Goodfellas heavy wreckers can tow Class A diesel pushers, Class C motorhomes and fifth wheels, and our flatbeds handle smaller campers and trailers.
+
+## What we handle
+
+- Class A, B and C motorhome towing
+- Fifth-wheel and travel trailer towing
+- Stuck or off-road RV recovery from campgrounds and forest roads
+- Overturned trailers, uprighted with air bags
+- Roadside help for RVs: jump starts, tire help and fuel
+
+Southern Oregon is full of great camping, from the Rogue River to the Illinois Valley. Plenty of it is down narrow roads. If you get stuck, call dispatch with your location and your rig’s size, and we’ll send the right equipment.
+
+## Common questions
+
+### Can you tow a diesel pusher motorhome?
+
+Yes. Our heavy wreckers are set up for large Class A motorhomes.
+
+### Can you tow my RV to a dealer or RV shop?
+
+Yes. Tell us where it needs to go, including shops out of the area.
+
+### Can you tow a travel trailer or fifth wheel?
+
+Yes. Our flatbeds and wreckers handle travel trailers, fifth wheels and smaller campers.
+
+### My RV is stuck in soft ground. Can you get it out?
+
+Yes. We can winch it back onto solid ground first, then tow it if it needs to go to a shop.
+
+### How is RV towing priced?
+
+Each job is quoted on its own, based on the RV’s size, where it is and where it’s going. Dispatch gives you the price before a truck rolls.
+
+## Other ways we can help
+- [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
+- [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
+
+---
+
+Source: https://goodfellastowing.com/services/rv-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

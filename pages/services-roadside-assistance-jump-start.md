@@ -1,0 +1,51 @@
+---
+title: "Jump Start Service in Grants Pass & Ashland"
+url: https://goodfellastowing.com/services/roadside-assistance/jump-start/
+description: "24/7 jump start service in Grants Pass, Ashland and Southern Oregon for cars, pickups, RVs and semis."
+author: Goodfellas Towing
+last_updated: 2026-12-16
+---
+
+# Jump Starts
+
+Dead battery? We bring the power to you and get you started, from compact cars to big rigs.
+
+[Grants Pass yard (541) 660-4266](tel:+15416604266)
+[Ashland yard (458) 212-0831](tel:+14582120831)
+
+![Red Goodfellas Ram pickup wrecker](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/red-ram-wrecker-1200.webp)
+
+## Dead battery, any vehicle, any hour
+
+Cold mornings, a dome light left on, or a battery that’s simply at the end of its life. Whatever the reason, a Goodfellas driver can come jump-start your vehicle at home, at work or on the side of the road. We carry the equipment to start everything from compact cars to pickups, RVs and big rigs.
+
+## If it won’t stay running
+
+Sometimes a jump gets you going but the car dies again a few miles later. That usually points to a bad alternator or a battery that won’t hold a charge. If that happens, we can tow you straight to your mechanic so you’re not stranded twice.
+
+## Common questions
+
+### Can you jump-start a semi or a diesel pickup?
+
+Yes. We carry the equipment to start heavy trucks and diesels, not just passenger cars.
+
+### My car clicks but won’t start. Is it the battery?
+
+Often, yes. A quick jump will tell us. If it’s something else, we can tow it to your shop.
+
+### What if the battery won’t hold a charge?
+
+We’ll tow you to a shop, your home or wherever you choose, so you’re not stuck waiting for a second truck.
+
+### Can you jump an RV?
+
+Yes. We jump cars, pickups, RVs and big rigs.
+
+## Other ways we can help
+- [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
+- [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
+- [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
+
+---
+
+Source: https://goodfellastowing.com/services/roadside-assistance/jump-start/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
