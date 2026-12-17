@@ -1,9 +1,9 @@
 ---
 title: "Goodfellas Towing Reviews | Grants Pass & Ashland"
 url: https://goodfellastowing.com/reviews/
-description: "Read Goodfellas Towing reviews on Google for our Grants Pass and Ashland yards, and leave a review after your tow."
+description: "Read hundreds of Google reviews for the Goodfellas Towing yards in Grants Pass and Ashland, Oregon, and leave your own review after your tow."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Reviews

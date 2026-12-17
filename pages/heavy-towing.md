@@ -3,7 +3,7 @@ title: "Heavy-Duty Towing on I-5 | Semi & Bus Towing"
 url: https://goodfellastowing.com/heavy-towing/
 description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Heavy-Duty Towing

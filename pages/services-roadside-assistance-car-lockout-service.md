@@ -1,9 +1,9 @@
 ---
 title: "Car Lockout Service in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/car-lockout-service/
-description: "24/7 car lockout service in Grants Pass and Ashland, OR. Cars, trucks and SUVs opened without damage."
+description: "Locked out? Goodfellas opens cars, pickups and SUVs without damage, 24/7 in Grants Pass, Medford and Ashland, OR. Call dispatch and a driver heads your way."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Car Lockout Service

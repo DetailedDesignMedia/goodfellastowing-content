@@ -3,7 +3,7 @@ title: "24/7 Roadside Assistance"
 url: https://goodfellastowing.com/services/roadside-assistance/
 description: "24/7 roadside assistance in Grants Pass, Ashland and Southern Oregon: jump starts, lockouts, fuel delivery, tire changes and winch-outs."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Roadside Assistance

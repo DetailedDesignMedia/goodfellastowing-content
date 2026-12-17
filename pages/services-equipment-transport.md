@@ -3,7 +3,7 @@ title: "Heavy Equipment Transport in Southern Oregon"
 url: https://goodfellastowing.com/services/equipment-transport/
 description: "Equipment transport in Southern Oregon: lowboys, Landoll trailers and flatbeds for machinery, sea containers and vehicles. Call for a quote."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Equipment & Specialty Transport

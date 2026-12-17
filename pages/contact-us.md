@@ -3,7 +3,7 @@ title: "Contact Goodfellas Towing | Grants Pass & Ashland, OR"
 url: https://goodfellastowing.com/contact-us/
 description: "Contact Goodfellas Towing in Grants Pass (541) 660-4266, Medford or Ashland (458) 212-0831. 24/7 dispatch, or send a request online."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Contact Goodfellas Towing
@@ -16,6 +16,25 @@ Need a truck now? Call any of our yards. For quotes, questions and private prope
 ## Send a request
 
 For anything urgent, calling is fastest. For quotes, fleet accounts, private property towing or general questions, fill this out and we’ll get back to you.
+
+Company
+
+Your name
+
+Phone
+
+Email (optional)
+
+Closest yard
+Grants PassMedfordAshlandNot sure
+
+What do you need?
+
+TowRoadside helpHeavy-duty tow or recoveryRV or trailerEquipment transportQuote or question
+
+Details
+
+Need a truck right now? Calling is fastest: Grants Pass [(541) 660-4266](tel:+15416604266) · Medford & Ashland [(458) 212-0831](tel:+14582120831).
 
 ## Our yards
 

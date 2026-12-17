@@ -3,7 +3,7 @@ title: "Flatbed Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/flatbed-towing/
 description: "Flatbed towing in Grants Pass, Ashland and Southern Oregon for AWD cars, EVs, classics, motorcycles and damaged vehicles. Six flatbeds, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Flatbed Towing
@@ -42,7 +42,7 @@ Yes. EVs should ride on a flatbed, and our drivers know how to load them safely.
 
 ### How much is a flatbed tow in town?
 
-In-town tows start at $135 within about 5 miles of the Grants Pass or Ashland city center. Dispatch gives you the exact price when you call.
+In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
 
 ### Do you do long-distance flatbed tows?
 

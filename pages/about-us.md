@@ -1,14 +1,14 @@
 ---
 title: "About Goodfellas Towing | Grants Pass & Ashland, Oregon"
 url: https://goodfellastowing.com/about-us/
-description: "Goodfellas Towing started with one tow truck in Grants Pass in 2015. Today three yards and certified operators serve Southern Oregon 24/7."
+description: "Goodfellas Towing was founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo. Today three yards serve Southern Oregon 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # About Goodfellas Towing
 
-A Grants Pass towing company that grew from one truck in 2015 to three yards and a full heavy-duty fleet.
+Founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo, Goodfellas grew into three yards and a full heavy-duty fleet.
 
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
@@ -17,9 +17,11 @@ A Grants Pass towing company that grew from one truck in 2015 to three yards and
 
 ## How it started
 
-Goodfellas began by picking up local cars for over-the-road transporters. Over time, we saw that Grants Pass needed a towing company people could count on, at any hour. In 2015 we bought our first tow truck, and we haven’t looked back.
+Goodfellas Towing was founded in Grants Pass on December 6, 2016, by Kurt Shelton and his brother, Tom Palazzolo. It began with picking up local cars for over-the-road transporters. Over time, the two of them saw that Grants Pass needed a towing company people could count on, at any hour, and they built one.
 
-A lot of that early reputation for showing up fast, day or night, came from Tom Palazzolo’s work ethic. Tom passed away in 2020, and his drive still shapes how we work every day.
+## In memory of Tom Palazzolo, co-founder
+
+Tom was Kurt’s brother and his partner in starting Goodfellas. A lot of our early reputation for showing up fast, day or night, came from Tom’s work ethic. He passed away in 2020. Every call we answer at 3 a.m., every honest ETA and every job done right the first time is part of what he built. This company is his as much as anyone’s, and we run it in his memory.
 
 ## Where we are now
 

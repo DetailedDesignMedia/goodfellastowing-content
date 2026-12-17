@@ -3,7 +3,7 @@ title: "Towing in Central Point, OR | Light & Heavy-Duty"
 url: https://goodfellastowing.com/service-area/central-point/
 description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Central Point, OR

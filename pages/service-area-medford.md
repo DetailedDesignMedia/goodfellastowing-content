@@ -3,7 +3,7 @@ title: "24/7 Towing in Medford, OR"
 url: https://goodfellastowing.com/service-area/medford/
 description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Medford, OR

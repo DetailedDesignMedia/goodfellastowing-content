@@ -3,7 +3,7 @@ title: "24/7 Towing in Ashland, OR"
 url: https://goodfellastowing.com/service-area/ashland/
 description: "Goodfellas Towing in Ashland, OR: 24/7 towing, roadside assistance and heavy recovery from 160 Lowe Rd. I-5 Siskiyou Pass coverage. Call (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Ashland, OR

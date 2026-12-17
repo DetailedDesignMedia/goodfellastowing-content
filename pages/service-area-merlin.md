@@ -3,7 +3,7 @@ title: "Towing in Merlin, OR | Roadside & Recovery"
 url: https://goodfellastowing.com/service-area/merlin/
 description: "Towing, roadside help and off-road recovery in Merlin, OR and along the Merlin-Galice Road. Goodfellas Towing, minutes away in Grants Pass. 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Merlin, OR

@@ -3,7 +3,7 @@ title: "Blog: Towing Tips & Recovery Stories"
 url: https://goodfellastowing.com/blog/
 description: "Towing tips, roadside safety advice and real recovery jobs from the Goodfellas Towing crew in Grants Pass, Medford and Ashland, Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # From the tow yard
@@ -12,10 +12,10 @@ Recovery stories, towing guides and Southern Oregon road advice from Goodfellas 
 
 - [Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery](https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/) (2026-12-16) · markdown: [blog/rotator-combine-recovery-i5-roseburg.md](../blog/rotator-combine-recovery-i5-roseburg.md)
 - [Goodfellas Towing Now Has a Medford Yard on North Pacific Highway](https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/) (2026-12-16) · markdown: [blog/medford-towing-yard-north-pacific-highway.md](../blog/medford-towing-yard-north-pacific-highway.md)
-- [Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) (2026-12-16) · markdown: [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](../blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md)
+- [Siskiyou Pass in Winter: I-5 Chains & Breakdowns](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) (2026-12-16) · markdown: [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](../blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md)
 - [Oregon’s Move Over Law: What to Do When You Pass a Tow Truck](https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) (2026-12-16) · markdown: [blog/oregon-move-over-law-tow-trucks.md](../blog/oregon-move-over-law-tow-trucks.md)
-- [Semi Truck and Trailer Fires: What Drivers Should Do and How the Load Gets Cleared](https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/) (2026-12-16) · markdown: [blog/semi-truck-trailer-fire-what-to-do.md](../blog/semi-truck-trailer-fire-what-to-do.md)
-- [Car Towed or Impounded in Southern Oregon? How to Get It Back (2026 Rules)](https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/) (2026-12-16) · markdown: [blog/car-towed-impounded-southern-oregon-get-it-back.md](../blog/car-towed-impounded-southern-oregon-get-it-back.md)
+- [Semi Truck & Trailer Fires: What Drivers Should Do](https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/) (2026-12-16) · markdown: [blog/semi-truck-trailer-fire-what-to-do.md](../blog/semi-truck-trailer-fire-what-to-do.md)
+- [Car Towed or Impounded in Southern Oregon? How to Get It Back](https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/) (2026-12-16) · markdown: [blog/car-towed-impounded-southern-oregon-get-it-back.md](../blog/car-towed-impounded-southern-oregon-get-it-back.md)
 - [After a Big Rig Breaks Down: The Mistakes That Cost Hours](https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/) (2026-05-04) · markdown: [blog/big-rig-breakdown-mistakes-i-5-heavy-towing.md](../blog/big-rig-breakdown-mistakes-i-5-heavy-towing.md)
 - [Clearance Issues: Towing in Tight Spaces](https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/) (2026-04-21) · markdown: [blog/towing-in-tight-spaces-low-clearance.md](../blog/towing-in-tight-spaces-low-clearance.md)
 - [Rollovers: What Sends a Tractor-Trailer Onto Its Side](https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/) (2026-03-28) · markdown: [blog/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side.md](../blog/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side.md)
@@ -31,7 +31,7 @@ Recovery stories, towing guides and Southern Oregon road advice from Goodfellas 
 - [Stacking Smarter: How We Move More Trucks in Fewer Trips](https://goodfellastowing.com/grants-pass-truck-decking/) (2025-04-09) · markdown: [blog/grants-pass-truck-decking.md](../blog/grants-pass-truck-decking.md)
 - [Leave It to the Pros: 3 Reasons Not to Tow Your Own Car](https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/) (2025-03-19) · markdown: [blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md](../blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md)
 - [Holding Onto a Junk Car? Here’s Why That’s a Big Mistake](https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake/) (2025-02-28) · markdown: [blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md](../blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md)
-- [Winter Car Maintenance: What to Check Before It Leaves You Stranded](https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/) (2025-01-13) · markdown: [blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md](../blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md)
+- [Winter Car Maintenance: What to Check](https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/) (2025-01-13) · markdown: [blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md](../blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md)
 - [How Recovery Towing Works](https://goodfellastowing.com/i-5-accident-recovery-how-recovery-towing-works/) (2024-10-14) · markdown: [blog/i-5-accident-recovery-how-recovery-towing-works.md](../blog/i-5-accident-recovery-how-recovery-towing-works.md)
 - [Why Trucks Jackknife and How to Prevent It](https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/) (2024-09-11) · markdown: [blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md](../blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md)
 - [Flatbed Towing 101](https://goodfellastowing.com/gold-hill-flatbed-towing-101/) (2024-08-20) · markdown: [blog/gold-hill-flatbed-towing-101.md](../blog/gold-hill-flatbed-towing-101.md)

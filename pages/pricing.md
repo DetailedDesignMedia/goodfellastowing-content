@@ -1,14 +1,14 @@
 ---
 title: "Towing Prices in Grants Pass & Ashland"
 url: https://goodfellastowing.com/pricing/
-description: "In-town tows in Grants Pass and Ashland start at $135. Dispatch confirms your exact price on the call, before a truck rolls."
+description: "In-town tows start at $135 in Grants Pass and $130 in Ashland. Dispatch confirms your exact price on the call, before a truck rolls."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing Prices
 
-In-town tows start at $135. Here is what affects the price, and how to get your exact quote before a truck rolls.
+In-town tows start at $135 in Grants Pass and $130 in Ashland. Here is what affects the price, and how to get your exact quote before a truck rolls.
 
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
@@ -19,9 +19,9 @@ In-town tows start at $135. Here is what affects the price, and how to get your 
 
 When you call, dispatch asks a few quick questions and tells you the price before a truck heads your way. You’ll know what you’re paying before anything gets hooked up.
 
-## In-town tows start at $135
+## In-town tows start at $130 to $135
 
-Tows within about 5 miles of the Grants Pass or Ashland city center start at $135. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
+Tows within about 5 miles of the Grants Pass city center start at $135. Tows within about 5 miles of the Ashland city center start at $130. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
 
 ## What affects the price of other jobs
 

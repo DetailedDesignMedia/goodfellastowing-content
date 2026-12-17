@@ -3,7 +3,7 @@ title: "Towing in Cave Junction, OR | Illinois Valley"
 url: https://goodfellastowing.com/service-area/cave-junction/
 description: "Towing, roadside help and heavy recovery in Cave Junction, OR and the Illinois Valley along US-199. Goodfellas Towing, 24/7. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Cave Junction, OR

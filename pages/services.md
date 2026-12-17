@@ -3,7 +3,7 @@ title: "Towing & Recovery Services, Southern Oregon"
 url: https://goodfellastowing.com/services/
 description: "Emergency towing, roadside help, flatbed, heavy-duty towing and recovery, RV and equipment transport from Goodfellas Towing in Grants Pass and Ashland, OR."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing & Recovery Services
@@ -15,7 +15,7 @@ Everything from a dead battery in a Grants Pass driveway to a loaded semi on its
 
 ![Two Goodfellas heavy wreckers parked with their amber lights on](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/two-heavy-wreckers-1200.webp)
 
-Goodfellas Towing has been on Southern Oregon roads since we bought our first tow truck in 2015. Today the fleet runs light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers out of three yards: Grants Pass, Medford and Ashland. That means one phone call covers just about anything with wheels, from a compact car to a loaded tractor-trailer.
+Goodfellas Towing has been on Southern Oregon roads since December 2016. Today the fleet runs light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers out of three yards: Grants Pass, Medford and Ashland. That means one phone call covers just about anything with wheels, from a compact car to a loaded tractor-trailer.
 
 Dispatch answers 24 hours a day, gives you an honest ETA and sends the right truck the first time. We also handle private property towing for businesses and property managers. Pick a service below or just call the yard closest to you.
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Starting at $135 · Breakdowns and accidents, flatbed or wheel-lift, any hour.

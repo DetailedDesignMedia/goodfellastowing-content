@@ -3,7 +3,7 @@ title: "Heavy Recovery: Rollovers & Off-Road, Oregon"
 url: https://goodfellastowing.com/services/heavy-recovery/
 description: "Heavy-duty recovery in Southern Oregon: rollovers, jackknifes, off-road and ditch recoveries for semis, RVs and equipment. Rotators and air bags, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Heavy Recovery

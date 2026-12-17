@@ -3,7 +3,7 @@ title: "Towing FAQ, Grants Pass & Ashland"
 url: https://goodfellastowing.com/faq/
 description: "Towing questions answered: response times, cost, AAA, insurance, flatbeds, lockouts, semis and RVs, and where your car goes. Goodfellas Towing, Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Frequently Asked Questions
@@ -43,7 +43,7 @@ Our home turf is Josephine and Jackson counties and the I-5 corridor through Sou
 
 ### How much does a tow cost?
 
-In-town tows, within about 5 miles of the Grants Pass or Ashland city center, start at $135. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our [pricing page](https://goodfellastowing.com/pricing/) for how it works.
+In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our [pricing page](https://goodfellastowing.com/pricing/) for how it works.
 
 ### Why are heavy-duty jobs quoted one at a time?
 

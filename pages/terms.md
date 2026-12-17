@@ -1,9 +1,9 @@
 ---
 title: "Terms & Conditions"
 url: https://goodfellastowing.com/terms/
-description: "Terms and conditions for goodfellastowing.com."
+description: "Terms and conditions for using goodfellastowing.com, the Goodfellas Towing website for 24/7 towing in Grants Pass, Medford and Ashland, Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Terms & Conditions

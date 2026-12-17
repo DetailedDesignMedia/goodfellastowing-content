@@ -3,7 +3,7 @@ title: "Flat Tire Change Service in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/tire-change/
 description: "Flat tire changes in Grants Pass, Ashland and Southern Oregon, 24/7. We mount your spare roadside or tow you to a tire shop."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Flat Tire Change

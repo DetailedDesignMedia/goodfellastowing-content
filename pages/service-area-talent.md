@@ -3,7 +3,7 @@ title: "Towing in Talent, OR | Roadside Assistance"
 url: https://goodfellastowing.com/service-area/talent/
 description: "Towing and roadside assistance in Talent, OR, plus Phoenix and the Hwy 99 corridor. Goodfellas Towing from nearby Ashland, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Talent, OR

@@ -3,7 +3,7 @@ title: "Accident Recovery & Crash Towing in Southern Oregon"
 url: https://goodfellastowing.com/services/accident-recovery/
 description: "Accident recovery and crash scene cleanup in Grants Pass, Ashland and on I-5. Light and heavy-duty, trusted by local fire and police. 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Accident Recovery

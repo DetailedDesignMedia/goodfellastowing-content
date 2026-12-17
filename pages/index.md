@@ -3,7 +3,7 @@ title: "Goodfellas Towing: 24/7 Towing in Grants Pass, Medford & Ashland, OR"
 url: https://goodfellastowing.com/
 description: "Goodfellas Towing runs 24/7 towing, roadside help and heavy recovery from yards in Grants Pass, Medford and Ashland, Oregon. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 Towing & recovery · Grants Pass · Medford · Ashland

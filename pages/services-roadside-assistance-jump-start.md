@@ -1,9 +1,9 @@
 ---
 title: "Jump Start Service in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/jump-start/
-description: "24/7 jump start service in Grants Pass, Ashland and Southern Oregon for cars, pickups, RVs and semis."
+description: "Dead battery? Goodfellas jump-starts cars, pickups, RVs and semis 24/7 in Grants Pass, Medford, Ashland and along I-5 in Southern Oregon. Call dispatch."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Jump Starts

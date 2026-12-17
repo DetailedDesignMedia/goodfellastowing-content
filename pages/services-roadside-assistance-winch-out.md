@@ -3,7 +3,7 @@ title: "Winch-Out Service in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/winch-out/
 description: "Winch-out and vehicle extraction service in Grants Pass, Ashland and Southern Oregon. Snow, mud, ditches and off-road, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Winch-Outs

@@ -3,7 +3,7 @@ title: "Towing Service Area: Josephine & Jackson Counties"
 url: https://goodfellastowing.com/service-area/
 description: "Goodfellas Towing covers Grants Pass, Ashland, Medford, Merlin, Rogue River, Cave Junction, Central Point, Talent and the rest of Southern Oregon 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Service Area
@@ -13,7 +13,7 @@ Three yards cover Josephine and Jackson counties, with trucks running I-5 from t
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
 
-![Goodfellas flatbed with a purple, green and white wrap](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/green-white-flatbed-1200.webp)
+![Goodfellas heavy wrecker and a line of heavy trucks on a wet, foggy road](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/fog-convoy-1200.webp)
 
 Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end of the Rogue Valley: Grants Pass, Merlin, Rogue River, Cave Junction and the US-199 corridor toward California. Our Medford yard on North Pacific Highway covers Medford, Central Point and the middle of the valley. Our Ashland yard on Lowe Road covers the south end of Jackson County: Ashland, Talent, Phoenix and I-5 over the Siskiyous.
 

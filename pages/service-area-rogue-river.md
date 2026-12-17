@@ -3,7 +3,7 @@ title: "Towing in Rogue River, OR | 24/7 Roadside Help"
 url: https://goodfellastowing.com/service-area/rogue-river/
 description: "Towing and roadside assistance in Rogue River, OR and on I-5 between Grants Pass and Gold Hill. Goodfellas Towing, 24/7. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Towing in Rogue River, OR

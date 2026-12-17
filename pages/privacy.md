@@ -1,9 +1,9 @@
 ---
 title: "Privacy Policy"
 url: https://goodfellastowing.com/privacy/
-description: "Privacy policy for goodfellastowing.com."
+description: "How Goodfellas Towing collects, uses and protects information sent through goodfellastowing.com, including contact forms, calls and site analytics."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Privacy Policy

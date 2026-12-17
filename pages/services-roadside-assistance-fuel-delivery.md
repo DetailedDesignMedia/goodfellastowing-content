@@ -1,9 +1,9 @@
 ---
 title: "Emergency Fuel Delivery in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/fuel-delivery/
-description: "Emergency fuel delivery in Grants Pass, Ashland and Southern Oregon. Gas or diesel brought to you 24/7."
+description: "Out of gas or diesel? Goodfellas brings enough fuel to get you to a station, 24/7 in Grants Pass, Medford, Ashland and on I-5 in Southern Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Fuel Delivery
@@ -13,7 +13,7 @@ Ran out of gas or diesel? We bring enough fuel to get you to the nearest station
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
 
-![Goodfellas flatbed with a purple, green and white wrap](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/green-white-flatbed-1200.webp)
+![Goodfellas light-duty wrecker with a AAA sign on the boom](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/light-wrecker-1200.webp)
 
 ## Empty tank, no station in sight
 

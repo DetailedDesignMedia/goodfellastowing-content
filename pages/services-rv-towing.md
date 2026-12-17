@@ -3,7 +3,7 @@ title: "RV & Motorhome Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/rv-towing/
 description: "RV, motorhome and travel trailer towing and recovery in Grants Pass, Ashland and Southern Oregon. Diesel pushers, fifth wheels and overturned trailers, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # RV & Trailer Towing
