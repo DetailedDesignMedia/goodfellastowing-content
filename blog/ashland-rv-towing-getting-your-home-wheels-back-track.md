@@ -1,10 +1,10 @@
 ---
 title: "RV Towing: Getting Your Home on Wheels Back on Track"
 url: https://goodfellastowing.com/ashland-rv-towing-getting-your-home-wheels-back-track/
-description: "How we tow motorhomes and travel trailers safely, from the right equipment to protecting the rig and its contents."
+description: "RV broke down? How Goodfellas tows motorhomes and travel trailers safely, and what to do while you wait for a truck in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-07-28
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # RV Towing: Getting Your Home on Wheels Back on Track

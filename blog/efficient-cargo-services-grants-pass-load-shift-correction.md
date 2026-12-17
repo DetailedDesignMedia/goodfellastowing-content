@@ -1,10 +1,10 @@
 ---
 title: "Safe and Efficient Cargo Services: Load Shift Correction"
 url: https://goodfellastowing.com/efficient-cargo-services-grants-pass-load-shift-correction/
-description: "What load shift correction is, why shifted cargo is dangerous, and how a towing crew rebalances a load safely."
+description: "How load shifts happen, why they make trucks unsafe, and how Goodfellas corrects shifted loads and transfers cargo for truckers along I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2024-06-29
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Safe and Efficient Cargo Services: Load Shift Correction

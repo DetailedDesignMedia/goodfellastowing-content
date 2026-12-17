@@ -1,10 +1,10 @@
 ---
 title: "Winter Roads, Holiday Stress: Tips to Keep Rolling"
 url: https://goodfellastowing.com/winter-roads-holiday-stress-tips-keep-rolling-butte-falls-roadside-assistance/
-description: "Winter and holiday driving tips for Southern Oregon roads, from batteries and tire pressure to snow and ice."
+description: "Holiday traffic and winter roads in Southern Oregon: tips to keep rolling, stay safe in bad weather and know what to do if you break down on the way."
 author: Goodfellas Towing
 date_published: 2025-12-05
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Winter Roads, Holiday Stress: Tips to Keep Rolling

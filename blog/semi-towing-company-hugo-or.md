@@ -1,10 +1,10 @@
 ---
 title: "Frozen-Salmon Semi Recovered From an I-5 Ditch Near Hugo"
 url: https://goodfellastowing.com/semi-towing-company-hugo-or/
-description: "Three wreckers, five hours and no unloading: how we recovered a frozen-salmon semi from an I-5 ditch near Hugo, Oregon."
+description: "A loaded frozen-salmon semi went off I-5 near milepost 66 in Hugo, Oregon. How the Goodfellas crew recovered the truck and trailer from the ditch."
 author: Goodfellas Towing
 date_published: 2023-05-18
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Frozen-Salmon Semi Recovered From an I-5 Ditch Near Hugo

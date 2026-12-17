@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/
 description: "The mistakes that cost truck drivers hours after a breakdown on I-5, and how to stay safe until the heavy wrecker arrives."
 author: Goodfellas Towing
 date_published: 2026-05-04
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # After a Big Rig Breaks Down: The Mistakes That Cost Hours
@@ -39,7 +39,7 @@ A simple winch out on dry pavement in summer might run an hour. A jackknife on a
 
 ## How Goodfellas Towing Handles Heavy Towing Across Southern Oregon
 
-We started Goodfellas in Grants Pass back in 2015 with one truck and a focus on the calls bigger fleets did not want. The I-5 corridor through Ashland, Grants Pass, and the Siskiyou Pass became home turf, and our dispatch knows the exits and the spots where shoulders give out in winter.
+We started Goodfellas in Grants Pass back in 2016 with one truck and a focus on the calls bigger fleets did not want. The I-5 corridor through Ashland, Grants Pass, and the Siskiyou Pass became home turf, and our dispatch knows the exits and the spots where shoulders give out in winter.
 
 For heavy towing along this stretch, the work runs from blown drive tires on loaded reefers to rollovers near the Sexton Mountain summit. We run heavy wreckers, rotators, and a service truck for fuel and mechanical issues. The call gets answered the way Tom Palazzolo would have wanted: fast, fair, and built to last.
 

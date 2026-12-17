@@ -1,10 +1,10 @@
 ---
 title: "After Dark: The Realities of Towing at Night"
 url: https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/
-description: "What night towing really involves: low light, more hazards and less time to react on every call."
+description: "What night towing really involves: low light, more hazards and less time to react. How Goodfellas crews work safely after dark across Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-06-09
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # After Dark: The Realities of Towing at Night

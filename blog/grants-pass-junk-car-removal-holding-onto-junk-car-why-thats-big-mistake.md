@@ -1,10 +1,10 @@
 ---
 title: "Holding Onto a Junk Car? Here’s Why That’s a Big Mistake"
 url: https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake/
-description: "Why an old junk car costs you space, safety and property value, and how to get it hauled away."
+description: "Why holding onto a junk car costs you more than you think, and how Goodfellas tows it away so you can scrap or sell it in Grants Pass and Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-02-28
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Holding Onto a Junk Car? Here’s Why That’s a Big Mistake

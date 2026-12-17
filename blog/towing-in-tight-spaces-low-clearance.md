@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/
 description: "Why low garages, tunnels and loading docks make towing harder, the mistakes we see most, and how we handle tight-space tows."
 author: Goodfellas Towing
 date_published: 2026-04-21
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Clearance Issues: Towing in Tight Spaces
@@ -52,7 +52,7 @@ We keep a tape measure in every truck because a few inches matter in places like
 
 ## How Goodfellas Towing Handles Tight-Space Tows
 
-Goodfellas Towing started in 2015 with one truck and a lot of local pickup work for transport companies. Tom Palazzolo built the company around showing up fast and doing the job the right way, even at 2 am in the morning. We still carry that into every towing call we take in garages, tunnels, loading docks, and narrow apartment parking areas.
+Goodfellas Towing started in 2016 with one truck and a lot of local pickup work for transport companies. Tom Palazzolo built the company around showing up fast and doing the job the right way, even at 2 am in the morning. We still carry that into every towing call we take in garages, tunnels, loading docks, and narrow apartment parking areas.
 
 Today we work from two Oregon locations and handle everything from passenger cars to semi tractors and heavy trucks. towing has become a regular part of our week because southern Oregon has plenty of older buildings, tight alleys, and steep ramps. We see it near downtown Grants Pass, around warehouse docks outside Medford, and inside older parking structures after a rainstorm. towing usually starts with a driver saying, “I thought I had enough room.” But we can get you out.
 

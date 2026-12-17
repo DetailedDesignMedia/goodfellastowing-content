@@ -1,10 +1,10 @@
 ---
-title: "Semi Truck and Trailer Fires: What Drivers Should Do and How the Load Gets Cleared"
+title: "Semi Truck & Trailer Fires: What Drivers Should Do"
 url: https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/
 description: "Brakes, wheel bearings, air leaks and tires cause most truck fires. What to do if your rig catches fire, and how a burned trailer and its load get cleared."
 author: Goodfellas Towing
 date_published: 2026-12-16
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Semi Truck and Trailer Fires: What Drivers Should Do and How the Load Gets Cleared

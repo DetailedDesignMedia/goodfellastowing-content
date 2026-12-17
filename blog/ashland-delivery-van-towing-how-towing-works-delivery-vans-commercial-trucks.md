@@ -1,10 +1,10 @@
 ---
 title: "How Towing Works for Delivery Vans and Commercial Trucks"
 url: https://goodfellastowing.com/ashland-delivery-van-towing-how-towing-works-delivery-vans-commercial-trucks/
-description: "How towing works for delivery vans, box trucks and work trucks, and what makes medium-duty towing different."
+description: "How towing works for delivery vans, box trucks and work trucks, and why medium-duty jobs need different gear. Goodfellas tows them 24/7 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2026-02-06
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # How Towing Works for Delivery Vans and Commercial Trucks

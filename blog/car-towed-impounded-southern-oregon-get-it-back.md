@@ -1,10 +1,10 @@
 ---
-title: "Car Towed or Impounded in Southern Oregon? How to Get It Back (2026 Rules)"
+title: "Car Towed or Impounded in Southern Oregon? How to Get It Back"
 url: https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/
 description: "Towed in Grants Pass, Medford or Ashland? Oregon's 2026 towing rules, your rights, what to bring to the yard, and how to contest a tow."
 author: Goodfellas Towing
 date_published: 2026-12-16
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Car Towed or Impounded in Southern Oregon? How to Get It Back (2026 Rules)

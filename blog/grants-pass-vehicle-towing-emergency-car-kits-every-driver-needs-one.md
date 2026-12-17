@@ -1,10 +1,10 @@
 ---
 title: "Emergency Car Kits: Why Every Driver Needs One"
 url: https://goodfellastowing.com/grants-pass-vehicle-towing-emergency-car-kits-every-driver-needs-one/
-description: "What to keep in your emergency car kit for safety, simple repairs and long waits, and when to call for a tow instead."
+description: "What to keep in your car's emergency kit and why it matters when you break down far from town. A roadside checklist from the Goodfellas crew in Grants Pass."
 author: Goodfellas Towing
 date_published: 2024-05-27
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Emergency Car Kits: Why Every Driver Needs One

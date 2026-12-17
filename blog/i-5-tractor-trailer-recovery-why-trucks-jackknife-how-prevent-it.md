@@ -1,10 +1,10 @@
 ---
 title: "Why Trucks Jackknife and How to Prevent It"
 url: https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/
-description: "Why tractor-trailers jackknife, the road and load conditions that make it more likely, and how drivers can prevent it."
+description: "Why semi trucks jackknife, how drivers can help prevent it, and how Goodfellas recovers jackknifed tractor-trailers on I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2024-09-11
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Why Trucks Jackknife and How to Prevent It

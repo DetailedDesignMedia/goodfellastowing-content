@@ -1,10 +1,10 @@
 ---
 title: "Diesel Pusher Motorhome Towing in Josephine County"
 url: https://goodfellastowing.com/diesel-pusher-motorhome-towing-in-josephine-county/
-description: "What makes a diesel pusher different from other Class A motorhomes, and what to know if yours ever needs a tow."
+description: "What a diesel pusher motorhome is and how Goodfellas tows these heavy rigs safely in Josephine County and along I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2023-10-01
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Diesel Pusher Motorhome Towing in Josephine County

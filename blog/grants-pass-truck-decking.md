@@ -1,10 +1,10 @@
 ---
 title: "Stacking Smarter: How We Move More Trucks in Fewer Trips"
 url: https://goodfellastowing.com/grants-pass-truck-decking/
-description: "How truck decking moves several trucks in one trip, saving miles, fuel and cost for fleets and dealerships."
+description: "What truck decking is and how Goodfellas stacks trucks to move more of them in fewer trips, saving fleets time and miles across Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-04-09
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Stacking Smarter: How We Move More Trucks in Fewer Trips

@@ -1,10 +1,10 @@
 ---
 title: "EV Break Down? Here’s How We Tow It Safely"
 url: https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/
-description: "Why electric vehicles need a different approach to towing, and why a flatbed is usually the right truck for an EV."
+description: "Why electric vehicles need a different approach to towing, and why a flatbed is usually the right truck for an EV. Goodfellas tows EVs in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-05-07
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # EV Break Down? Here’s How We Tow It Safely

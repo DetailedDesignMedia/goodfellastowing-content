@@ -1,10 +1,10 @@
 ---
 title: "Leave It to the Pros: 3 Reasons Not to Tow Your Own Car"
 url: https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/
-description: "Three reasons not to tow your own car: vehicle damage, safety risks and legal trouble."
+description: "Three reasons not to tow your own car: damage, safety and legal risk. Why a professional tow is the safer call in Grants Pass and Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-03-19
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Leave It to the Pros: 3 Reasons Not to Tow Your Own Car

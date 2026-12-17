@@ -1,10 +1,10 @@
 ---
 title: "Off-Road Recovery: How We Pull Vehicles Back to Solid Ground"
 url: https://goodfellastowing.com/ashland-off-road-recovery-off-road-recovery-how-pull-vehicles-back-solid-ground/
-description: "Why vehicles end up stuck off the road and how a recovery crew pulls them back to solid ground without more damage."
+description: "Stuck in mud, snow or a ditch? How Goodfellas pulls cars, trucks and SUVs back to solid ground with winches and recovery gear in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-08-19
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Off-Road Recovery: How We Pull Vehicles Back to Solid Ground

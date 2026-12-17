@@ -1,10 +1,10 @@
 ---
-title: "Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down"
+title: "Siskiyou Pass in Winter: I-5 Chains & Breakdowns"
 url: https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/
 description: "Driving I-5 over the Siskiyou Pass this winter? Oregon chain rules, fines, TripCheck and what to do if your car or truck breaks down on the summit."
 author: Goodfellas Towing
 date_published: 2026-12-16
-last_updated: 2026-12-16
+last_updated: 2026-12-17
 ---
 
 # Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down

@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/how-deal-with-highway-accidents/
 description: "What to do after a highway accident while you wait for help: stay calm, get safe, warn other drivers and call for a tow."
 author: Goodfellas Towing
 date_published: 2024-01-22
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # How to Deal With a Highway Accident
@@ -49,7 +49,7 @@ Finally, while the tow truck operator prepares your vehicle for towing, maintain
 
 ## From Highways to Side Roads: Our Tow Trucks are Here for You
 
-Any kind of accident is scary. Whether on a busy highway or a quiet side road. We at Goodfellas Towing in Grants Pass, OR, are your partner for any [emergency towing service](https://goodfellastowing.com/services/emergency-towing/). We take pride in our experienced team and comprehensive fleet, including heavy wreckers, rotators, flatbeds, light-duty wreckers, service trucks, Landoll trailers, and more. Goodfellas Towing has served Grants Pass since 2015. We are a trusted AAA service provider and collaborate with local fire departments. We get your car off the road and back on track.
+Any kind of accident is scary. Whether on a busy highway or a quiet side road. We at Goodfellas Towing in Grants Pass, OR, are your partner for any [emergency towing service](https://goodfellastowing.com/services/emergency-towing/). We take pride in our experienced team and comprehensive fleet, including heavy wreckers, rotators, flatbeds, light-duty wreckers, service trucks, Landoll trailers, and more. Goodfellas Towing has served Grants Pass since 2016. We are a trusted AAA service provider and collaborate with local fire departments. We get your car off the road and back on track.
 
 ---
 

@@ -1,10 +1,10 @@
 ---
 title: "Donut Tires: Temporary Lifesavers, Not Long-Term Solutions"
 url: https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/
-description: "How far and how fast you can drive on a donut spare, what not to do on one, and when to call for help."
+description: "Donut spare tires are made for short trips at low speed. What to know about driving on one, and when to call for a tire change or a tow in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-11-10
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Donut Tires: Temporary Lifesavers, Not Long-Term Solutions

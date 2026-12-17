@@ -1,10 +1,10 @@
 ---
-title: "Winter Car Maintenance: What to Check Before It Leaves You Stranded"
+title: "Winter Car Maintenance: What to Check"
 url: https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/
-description: "A winter vehicle maintenance checklist covering batteries, tires and fluids, plus the roadside calls we see most."
+description: "A winter car checklist for Southern Oregon drivers: battery, tires, wipers, fluids and an emergency kit, so cold weather doesn't leave you stranded."
 author: Goodfellas Towing
 date_published: 2025-01-13
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Winter Car Maintenance: What to Check Before It Leaves You Stranded
