@@ -2,7 +2,7 @@
 
 > Every page and article on goodfellastowing.com as plain text, for AI systems. Summary and notes: https://goodfellastowing.com/llms.txt
 
-Last updated: December 16, 2026
+Last updated: December 17, 2026
 
 Markdown copies of every page: https://github.com/DetailedDesignMedia/goodfellastowing-content
 
@@ -22,7 +22,7 @@ Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/m
 
 Everything from a dead battery in a Grants Pass driveway to a loaded semi on its side on I-5. Three yards, one crew, 24 hours a day.
 
-Goodfellas Towing has been on Southern Oregon roads since we bought our first tow truck in 2015. Today the fleet runs light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers out of three yards: Grants Pass, Medford and Ashland. That means one phone call covers just about anything with wheels, from a compact car to a loaded tractor-trailer.
+Goodfellas Towing has been on Southern Oregon roads since December 2016. Today the fleet runs light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers out of three yards: Grants Pass, Medford and Ashland. That means one phone call covers just about anything with wheels, from a compact car to a loaded tractor-trailer.
 
 Dispatch answers 24 hours a day, gives you an honest ETA and sends the right truck the first time. We also handle private property towing for businesses and property managers. Pick a service below or just call the yard closest to you.
 
@@ -319,7 +319,7 @@ Yes. Towing an AWD vehicle with wheels on the ground can damage the drivetrain. 
 Yes. EVs should ride on a flatbed, and our drivers know how to load them safely.
 
 **How much is a flatbed tow in town?**
-In-town tows start at $135 within about 5 miles of the Grants Pass or Ashland city center. Dispatch gives you the exact price when you call.
+In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
 
 **Do you do long-distance flatbed tows?**
 Yes. Call with where the vehicle is and where it's going, and dispatch will quote the trip.
@@ -542,7 +542,7 @@ Our home yard on Camp Joy Road. 24/7 towing, roadside help and heavy recovery ac
 
 ### The Grants Pass yard
 
-Goodfellas got its start in Grants Pass. We bought our first tow truck here in 2015, and our yard at 3465 Camp Joy Road is still home base for the crew that covers Josephine County. Call (541) 660-4266 (tel:+15416604266) any time, day or night.
+Goodfellas got its start in Grants Pass, where the company was founded in December 2016, and our yard at 3465 Camp Joy Road is still home base for the crew that covers Josephine County. Call (541) 660-4266 (tel:+15416604266) any time, day or night.
 
 ### Where we run from here
 
@@ -924,13 +924,15 @@ Every heavy job is different. We look at the vehicle, the load and the location 
 URL: https://goodfellastowing.com/about-us/
 Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/about-us.md
 
-A Grants Pass towing company that grew from one truck in 2015 to three yards and a full heavy-duty fleet.
+Founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo, Goodfellas grew into three yards and a full heavy-duty fleet.
 
 ### How it started
 
-Goodfellas began by picking up local cars for over-the-road transporters. Over time, we saw that Grants Pass needed a towing company people could count on, at any hour. In 2015 we bought our first tow truck, and we haven't looked back.
+Goodfellas Towing was founded in Grants Pass on December 6, 2016, by Kurt Shelton and his brother, Tom Palazzolo. It began with picking up local cars for over-the-road transporters. Over time, the two of them saw that Grants Pass needed a towing company people could count on, at any hour, and they built one.
 
-A lot of that early reputation for showing up fast, day or night, came from Tom Palazzolo's work ethic. Tom passed away in 2020, and his drive still shapes how we work every day.
+### In memory of Tom Palazzolo, co-founder
+
+Tom was Kurt's brother and his partner in starting Goodfellas. A lot of our early reputation for showing up fast, day or night, came from Tom's work ethic. He passed away in 2020. Every call we answer at 3 a.m., every honest ETA and every job done right the first time is part of what he built. This company is his as much as anyone's, and we run it in his memory.
 
 ### Where we are now
 
@@ -983,15 +985,15 @@ Open 24 hours, 7 days a week.
 URL: https://goodfellastowing.com/pricing/
 Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/pricing.md
 
-In-town tows start at $135. Here is what affects the price, and how to get your exact quote before a truck rolls.
+In-town tows start at $135 in Grants Pass and $130 in Ashland. Here is what affects the price, and how to get your exact quote before a truck rolls.
 
 ### No surprises
 
 When you call, dispatch asks a few quick questions and tells you the price before a truck heads your way. You'll know what you're paying before anything gets hooked up.
 
-### In-town tows start at $135
+### In-town tows start at $130 to $135
 
-Tows within about 5 miles of the Grants Pass or Ashland city center start at $135. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
+Tows within about 5 miles of the Grants Pass city center start at $135. Tows within about 5 miles of the Ashland city center start at $130. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
 
 ### What affects the price of other jobs
 
@@ -1043,7 +1045,7 @@ Our home turf is Josephine and Jackson counties and the I-5 corridor through Sou
 ### Cost
 
 **How much does a tow cost?**
-In-town tows, within about 5 miles of the Grants Pass or Ashland city center, start at $135. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our pricing page (https://goodfellastowing.com/pricing/) for how it works.
+In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our pricing page (https://goodfellastowing.com/pricing/) for how it works.
 
 **Why are heavy-duty jobs quoted one at a time?**
 Every heavy job is different. Some recoveries take one wrecker and two hours; a rollover with a loaded trailer can take several trucks, a full crew and a whole day. We look at the details first so the quote matches the job.
@@ -1647,7 +1649,7 @@ A simple winch out on dry pavement in summer might run an hour. A jackknife on a
 
 ### How Goodfellas Towing Handles Heavy Towing Across Southern Oregon
 
-We started Goodfellas in Grants Pass back in 2015 with one truck and a focus on the calls bigger fleets did not want. The I-5 corridor through Ashland, Grants Pass, and the Siskiyou Pass became home turf, and our dispatch knows the exits and the spots where shoulders give out in winter.
+We started Goodfellas in Grants Pass back in 2016 with one truck and a focus on the calls bigger fleets did not want. The I-5 corridor through Ashland, Grants Pass, and the Siskiyou Pass became home turf, and our dispatch knows the exits and the spots where shoulders give out in winter.
 
 For heavy towing along this stretch, the work runs from blown drive tires on loaded reefers to rollovers near the Sexton Mountain summit. We run heavy wreckers, rotators, and a service truck for fuel and mechanical issues. The call gets answered the way Tom Palazzolo would have wanted: fast, fair, and built to last.
 
@@ -1723,7 +1725,7 @@ We keep a tape measure in every truck because a few inches matter in places like
 
 ### How Goodfellas Towing Handles Tight-Space Tows
 
-Goodfellas Towing started in 2015 with one truck and a lot of local pickup work for transport companies. Tom Palazzolo built the company around showing up fast and doing the job the right way, even at 2 am in the morning. We still carry that into every towing call we take in garages, tunnels, loading docks, and narrow apartment parking areas.
+Goodfellas Towing started in 2016 with one truck and a lot of local pickup work for transport companies. Tom Palazzolo built the company around showing up fast and doing the job the right way, even at 2 am in the morning. We still carry that into every towing call we take in garages, tunnels, loading docks, and narrow apartment parking areas.
 
 Today we work from two Oregon locations and handle everything from passenger cars to semi tractors and heavy trucks. towing has become a regular part of our week because southern Oregon has plenty of older buildings, tight alleys, and steep ramps. We see it near downtown Grants Pass, around warehouse docks outside Medford, and inside older parking structures after a rainstorm. towing usually starts with a driver saying, “I thought I had enough room.” But we can get you out.
 
@@ -3031,7 +3033,7 @@ Finally, while the tow truck operator prepares your vehicle for towing, maintain
 
 ### From Highways to Side Roads: Our Tow Trucks are Here for You
 
-Any kind of accident is scary. Whether on a busy highway or a quiet side road. We at Goodfellas Towing in Grants Pass, OR, are your partner for any emergency towing service (https://goodfellastowing.com/services/emergency-towing/). We take pride in our experienced team and comprehensive fleet, including heavy wreckers, rotators, flatbeds, light-duty wreckers, service trucks, Landoll trailers, and more. Goodfellas Towing has served Grants Pass since 2015. We are a trusted AAA service provider and collaborate with local fire departments. We get your car off the road and back on track.
+Any kind of accident is scary. Whether on a busy highway or a quiet side road. We at Goodfellas Towing in Grants Pass, OR, are your partner for any emergency towing service (https://goodfellastowing.com/services/emergency-towing/). We take pride in our experienced team and comprehensive fleet, including heavy wreckers, rotators, flatbeds, light-duty wreckers, service trucks, Landoll trailers, and more. Goodfellas Towing has served Grants Pass since 2016. We are a trusted AAA service provider and collaborate with local fire departments. We get your car off the road and back on track.
 
 ---
 

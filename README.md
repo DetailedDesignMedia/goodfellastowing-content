@@ -12,14 +12,14 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 - Email: support@goodfellastowing.com (for quotes, paperwork and non-urgent questions; call for anything urgent)
 - Website: https://goodfellastowing.com/
 - Hours: open 24 hours a day, 7 days a week, holidays included, at every yard
-- History: Goodfellas started out picking up local cars for over-the-road transporters and bought its first tow truck in Grants Pass in 2015.
+- History: Founded in Grants Pass on December 6, 2016 by Kurt Shelton and his brother Tom Palazzolo (Tom passed away in 2020). Goodfellas started out picking up local cars for over-the-road transporters before running its own tow trucks.
 - Fleet: Light-duty wreckers, six flatbeds, three heavy wreckers, rotators, Landoll trailers and a service truck.
 - Training: All operators are WreckMaster certified, and Goodfellas is a member of the Oregon Tow Truck Association (OTTA). Drivers keep up with continuing education.
 - Works with: Oregon State Police, ODOT and local fire departments and police agencies call Goodfellas for crash scenes and recoveries.
 - AAA service provider: AAA members can request Goodfellas through AAA. Anyone else calls any Goodfellas yard directly.
 - Typical arrival time: In the local area, usually about 30 to 90 minutes. Dispatch gives a real ETA on the call; weather and traffic can change it.
 - Reviews: 4.8 stars from 356 Google reviews (Grants Pass) and 5.0 stars from 220 Google reviews (Ashland), 570+ in total
-- Pricing: in-town tows START AT $135 (within about 5 miles of the Grants Pass or Ashland city center). The exact price depends on the vehicle and situation and is confirmed on the call, before a truck heads out. Roadside calls (jump starts, lockouts, fuel, tire changes) are quick local calls, priced by dispatch before a truck heads out. Heavy towing, recovery and equipment transport are quoted per job.
+- Pricing: in-town tows START AT $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. The exact price depends on the vehicle and situation and is confirmed on the call, before a truck heads out. Roadside calls (jump starts, lockouts, fuel, tire changes) are quick local calls, priced by dispatch before a truck heads out. Heavy towing, recovery and equipment transport are quoted per job.
 - Payment: Card, cash, EFS, Comdata, Zelle and Cash App for tows and roadside. Impound releases are cash only.
 - Towed vehicle pickup: at the yard that towed it. Bring a government-issued photo ID, current registration or title, and cash (impound releases are cash only). Call that yard first so the vehicle is ready.
 - Passengers: welcome to ride along in the tow truck; tell dispatch how many.
@@ -73,10 +73,10 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | --- | --- | --- | --- |
 | Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery | 2026-12-16 | https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/ | [blog/rotator-combine-recovery-i5-roseburg.md](blog/rotator-combine-recovery-i5-roseburg.md) |
 | Goodfellas Towing Now Has a Medford Yard on North Pacific Highway | 2026-12-16 | https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/ | [blog/medford-towing-yard-north-pacific-highway.md](blog/medford-towing-yard-north-pacific-highway.md) |
-| Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down | 2026-12-16 | https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/ | [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md) |
+| Siskiyou Pass in Winter: I-5 Chains & Breakdowns | 2026-12-16 | https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/ | [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md) |
 | Oregon’s Move Over Law: What to Do When You Pass a Tow Truck | 2026-12-16 | https://goodfellastowing.com/oregon-move-over-law-tow-trucks/ | [blog/oregon-move-over-law-tow-trucks.md](blog/oregon-move-over-law-tow-trucks.md) |
-| Semi Truck and Trailer Fires: What Drivers Should Do and How the Load Gets Cleared | 2026-12-16 | https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/ | [blog/semi-truck-trailer-fire-what-to-do.md](blog/semi-truck-trailer-fire-what-to-do.md) |
-| Car Towed or Impounded in Southern Oregon? How to Get It Back (2026 Rules) | 2026-12-16 | https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/ | [blog/car-towed-impounded-southern-oregon-get-it-back.md](blog/car-towed-impounded-southern-oregon-get-it-back.md) |
+| Semi Truck & Trailer Fires: What Drivers Should Do | 2026-12-16 | https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/ | [blog/semi-truck-trailer-fire-what-to-do.md](blog/semi-truck-trailer-fire-what-to-do.md) |
+| Car Towed or Impounded in Southern Oregon? How to Get It Back | 2026-12-16 | https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/ | [blog/car-towed-impounded-southern-oregon-get-it-back.md](blog/car-towed-impounded-southern-oregon-get-it-back.md) |
 | After a Big Rig Breaks Down: The Mistakes That Cost Hours | 2026-05-04 | https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/ | [blog/big-rig-breakdown-mistakes-i-5-heavy-towing.md](blog/big-rig-breakdown-mistakes-i-5-heavy-towing.md) |
 | Clearance Issues: Towing in Tight Spaces | 2026-04-21 | https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/ | [blog/towing-in-tight-spaces-low-clearance.md](blog/towing-in-tight-spaces-low-clearance.md) |
 | Rollovers: What Sends a Tractor-Trailer Onto Its Side | 2026-03-28 | https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/ | [blog/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side.md](blog/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side.md) |
@@ -92,7 +92,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | Stacking Smarter: How We Move More Trucks in Fewer Trips | 2025-04-09 | https://goodfellastowing.com/grants-pass-truck-decking/ | [blog/grants-pass-truck-decking.md](blog/grants-pass-truck-decking.md) |
 | Leave It to the Pros: 3 Reasons Not to Tow Your Own Car | 2025-03-19 | https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/ | [blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md](blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md) |
 | Holding Onto a Junk Car? Here’s Why That’s a Big Mistake | 2025-02-28 | https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake/ | [blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md](blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md) |
-| Winter Car Maintenance: What to Check Before It Leaves You Stranded | 2025-01-13 | https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/ | [blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md](blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md) |
+| Winter Car Maintenance: What to Check | 2025-01-13 | https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/ | [blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md](blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md) |
 | How Recovery Towing Works | 2024-10-14 | https://goodfellastowing.com/i-5-accident-recovery-how-recovery-towing-works/ | [blog/i-5-accident-recovery-how-recovery-towing-works.md](blog/i-5-accident-recovery-how-recovery-towing-works.md) |
 | Why Trucks Jackknife and How to Prevent It | 2024-09-11 | https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/ | [blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md](blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md) |
 | Flatbed Towing 101 | 2024-08-20 | https://goodfellastowing.com/gold-hill-flatbed-towing-101/ | [blog/gold-hill-flatbed-towing-101.md](blog/gold-hill-flatbed-towing-101.md) |
@@ -110,4 +110,4 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 
 Also: [llms.txt](llms.txt) (site index for AI assistants, also live at https://goodfellastowing.com/llms.txt) and [llms-full.txt](llms-full.txt) (every page in one file, also live at https://goodfellastowing.com/llms-full.txt).
 
-Last updated 2026-12-16. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
+Last updated 2026-12-17. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
