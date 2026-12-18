@@ -65,6 +65,8 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | Goodfellas Towing Reviews \| Grants Pass & Ashland | https://goodfellastowing.com/reviews/ | [pages/reviews.md](pages/reviews.md) |
 | Privacy Policy | https://goodfellastowing.com/privacy/ | [pages/privacy.md](pages/privacy.md) |
 | Terms & Conditions | https://goodfellastowing.com/terms/ | [pages/terms.md](pages/terms.md) |
+| Get a Towing Quote, Southern Oregon | https://goodfellastowing.com/get-a-quote/ | [pages/get-a-quote.md](pages/get-a-quote.md) |
+| Siskiyou Pass Towing on I-5, Exits 1–19 | https://goodfellastowing.com/service-area/siskiyou-pass-towing/ | [pages/service-area-siskiyou-pass-towing.md](pages/service-area-siskiyou-pass-towing.md) |
 | Blog: Towing Tips & Recovery Stories | https://goodfellastowing.com/blog/ | [pages/blog.md](pages/blog.md) |
 
 ## Blog posts
@@ -110,4 +112,4 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 
 Also: [llms.txt](llms.txt) (site index for AI assistants, also live at https://goodfellastowing.com/llms.txt) and [llms-full.txt](llms-full.txt) (every page in one file, also live at https://goodfellastowing.com/llms-full.txt).
 
-Last updated 2026-12-17. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
+Last updated 2026-12-18. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).

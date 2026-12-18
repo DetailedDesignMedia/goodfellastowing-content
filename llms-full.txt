@@ -2,7 +2,7 @@
 
 > Every page and article on goodfellastowing.com as plain text, for AI systems. Summary and notes: https://goodfellastowing.com/llms.txt
 
-Last updated: December 17, 2026
+Last updated: December 18, 2026
 
 Markdown copies of every page: https://github.com/DetailedDesignMedia/goodfellastowing-content
 
@@ -39,6 +39,16 @@ Broken down, crashed or stuck where you shouldn't be? Call any of our yards any 
 
 Breakdowns don't keep business hours, and neither do we. All three Goodfellas yards dispatch around the clock, every day of the year, including weekends and holidays. When you call, a real dispatcher picks up, asks where you are and what you're driving, and gives you an honest ETA. In the local area that's usually about 30 to 90 minutes, depending on weather and traffic.
 
+### What happens when you call
+
+- A dispatcher answers. A real person asks where you are, what you're driving and where it needs to go.
+
+- You get a price and an ETA. Dispatch tells you what the tow costs and roughly when the truck will get there, before anyone heads out.
+
+- The closest truck rolls. With yards in Grants Pass, Medford and Ashland, it comes from whichever one is nearest.
+
+- Your driver loads and delivers. Your vehicle goes wherever you choose, and the driver keeps you posted along the way.
+
 ### What we tow
 
 - Cars, SUVs and minivans
@@ -67,6 +77,10 @@ Breakdowns don't keep business hours, and neither do we. All three Goodfellas ya
 
 Once the truck arrives, your driver will walk you through the tow, load your vehicle safely and take it wherever you need it: home, your mechanic, a dealer or our yard.
 
+### Breakdowns on I-5 and the Siskiyou Pass
+
+Many of our emergency calls come from I-5, from the Douglas County line south over the Siskiyou Summit. On the interstate, pull as far onto the shoulder as you can, keep your hazards on and give dispatch the nearest mile marker or exit. In winter the pass can require chains or traction tires, and our Siskiyou Pass winter guide (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers what to expect. Oregon's Move Over law (https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) also requires drivers to move over or slow down for tow trucks working the shoulder.
+
 ### Common questions
 
 **How fast can you get here?**
@@ -80,6 +94,15 @@ Yes. We'll take it to your home, your shop, a dealer or our yard, whichever you 
 
 **Do you tow motorcycles?**
 Yes. Motorcycles ride on a flatbed so they're secured upright and protected.
+
+**Do you tow on I-5 and over the Siskiyou Pass?**
+Yes, 24/7. Give dispatch the nearest mile marker or exit and your direction of travel so the driver can find you fast.
+
+**How much does an emergency tow cost?**
+In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch quotes anything else when you call, before a truck heads out.
+
+**How can I pay?**
+Card, cash, EFS, Comdata, Zelle or Cash App. Impound releases are cash only.
 
 **What should I tell dispatch when I call?**
 Where you are (a mile marker, exit, cross street or address), what you're driving, what happened, where you want it to go, and whether it's in a traffic lane. That's how we send the right truck the first time.
@@ -308,7 +331,19 @@ On a flatbed, your whole vehicle rides on the truck bed instead of rolling on it
 
 - Long-distance tows
 
-We also use our flatbeds to haul equipment (https://goodfellastowing.com/services/equipment-transport/), and to move cars for dealers and auctions.
+### How your vehicle rides
+
+- The bed comes down. It slides back and tilts to the ground, so even low cars go up at a gentle angle.
+
+- It goes up slowly. Your vehicle is driven or winched onto the bed, so one that won't start or roll can still be loaded.
+
+- It's strapped down. The vehicle is secured to the bed so it can't shift on the way.
+
+- It comes off where you want it. Home, your shop, a dealer or our yard.
+
+### More than breakdowns
+
+Dealers, auctions and private sellers use our flatbeds to move cars that run fine. We also haul side-by-sides, small equipment and project cars that don't roll. For bigger loads, our lowboy and Landoll trailers move heavy equipment and sea containers. See equipment transport (https://goodfellastowing.com/services/equipment-transport/).
 
 ### Common questions
 
@@ -323,6 +358,12 @@ In-town tows start at $135 within about 5 miles of the Grants Pass city center a
 
 **Do you do long-distance flatbed tows?**
 Yes. Call with where the vehicle is and where it's going, and dispatch will quote the trip.
+
+**Can you tow a car that won't roll or steer?**
+Yes. A flatbed can winch a vehicle onto the bed, so it doesn't need to roll or steer on its own.
+
+**Can you move a car for a dealer or a private sale?**
+Yes. Call with the pickup and drop-off addresses and dispatch will quote the move.
 
 **Do you tow motorcycles?**
 Yes. Motorcycles ride on a flatbed so they're secured upright and protected.
@@ -357,6 +398,22 @@ Heavy recovery takes the right equipment and people who've done it many times. G
 
 - Heavy equipment that's tipped or stuck
 
+### How a heavy recovery goes
+
+- Scene check. The crew looks at the vehicle, the load, the ground and traffic, and works with the Oregon State Police, ODOT or fire crews on scene.
+
+- A lift plan. We choose rotator, wreckers or air bags and plan the rigging so the vehicle and load come up with as little added damage as possible.
+
+- Load off first, if needed. When the cargo makes a lift unsafe, it comes off first and goes onto another trailer.
+
+- Upright and recover. The vehicle is stood back up or pulled back to the road, then towed to our yard or a shop.
+
+- Clear the road. The scene is cleaned up so the lanes can reopen.
+
+### Recent recoveries
+
+A loaded frozen-salmon semi that left I-5 near milepost 66 in Hugo, pulled out of the ditch by a four-person crew. A combine on its side on I-5 near Roseburg, where Bills Towing of Oregon called in our rotator. Read the full stories: the Hugo semi recovery (https://goodfellastowing.com/semi-towing-company-hugo-or/) and the Roseburg combine rollover (https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/).
+
 ### Careful with the cargo, too
 
 A good recovery doesn't just get the truck back on its wheels. We plan the lift to limit damage to the vehicle and whatever it's carrying. When loads need to come off first, we can transfer them, and our accident recovery (https://goodfellastowing.com/services/accident-recovery/) work includes cleaning up the scene so the road can reopen.
@@ -368,6 +425,12 @@ Both, depending on the job. Air bags can lift an overturned trailer gently, and 
 
 **Can you recover a vehicle from the water?**
 Yes. We've pulled trucks out at boat ramps and riverbanks. Call and tell dispatch exactly where it is.
+
+**Who calls you to a recovery?**
+Drivers and fleets call us directly, and so do police and fire agencies and other towing companies that need a rotator.
+
+**Do you do recoveries in Northern California?**
+Yes. We run heavy calls over the Siskiyous into Northern California.
 
 **Do you handle rollovers and cargo spills?**
 Yes. Our crews work alongside the Oregon State Police, ODOT and local fire departments to right the vehicle, recover or unload the cargo and clear the road.
@@ -862,6 +925,83 @@ Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your h
 
 ---
 
+## Siskiyou Pass Towing
+
+URL: https://goodfellastowing.com/service-area/siskiyou-pass-towing/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-siskiyou-pass-towing.md
+
+Broke down on I-5 over the Siskiyous? Our Ashland yard is at the bottom of the north side of the pass, with flatbeds, wreckers and heavy recovery 24/7.
+
+### Stuck on the pass? Call (458) 212-0831 (tel:+14582120831)
+
+The Siskiyou Summit is the highest point on I-5, at 4,310 feet, and it sees snow, ice, steep grades and a lot of truck traffic. When something goes wrong up there, Goodfellas runs out of our Ashland yard at the bottom of the north side, with backup from our Medford and Grants Pass yards. We answer 24/7, every day of the year.
+
+### First, get safe
+
+- If you're in a travel lane, blocking traffic or anyone is hurt, call 911.
+
+- Get as far onto the shoulder as you can and turn on your hazards.
+
+- If traffic is passing close, stay in the vehicle with your seatbelt on.
+
+- Don't stand between your vehicle and traffic, especially on a curve or in the dark.
+
+### What to tell dispatch
+
+- Northbound or southbound, and the nearest mile marker or exit (Exits 1–19 run from the California line to Ashland)
+
+- Whether you're in a lane, on the shoulder or off the road
+
+- The vehicle: car, pickup, RV, trailer or semi, and whether it's loaded
+
+- What happened: won't start, flat tire, out of fuel, slid off, or a crash
+
+That lets us send the right truck the first time.
+
+### What we handle on the pass
+
+- Emergency towing (https://goodfellastowing.com/services/emergency-towing/) and flatbed towing (https://goodfellastowing.com/services/flatbed-towing/) for cars, pickups and AWD vehicles
+
+- Winch-outs (https://goodfellastowing.com/services/roadside-assistance/winch-out/) for vehicles that slid off into snow or a ditch
+
+- Roadside help (https://goodfellastowing.com/services/roadside-assistance/): jump starts, tire changes, fuel delivery and lockouts
+
+- RV and trailer towing (https://goodfellastowing.com/services/rv-towing/) off the grade
+
+- Semi and heavy-duty towing (https://goodfellastowing.com/heavy-towing/), load shifts and heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) with rotators
+
+- Crash scenes (https://goodfellastowing.com/services/accident-recovery/), working alongside the Oregon State Police, ODOT and fire crews
+
+### Both sides of the line
+
+We run calls over the Siskiyous into Northern California as well as up and down I-5 in Oregon. If you're closer to the California side, call anyway and dispatch will tell you how soon we can get there.
+
+### Winter on the Siskiyous
+
+Chain and traction-tire rules change with the weather, and the pass can close in a storm. Check TripCheck.com or dial 511 before you go over. Our Siskiyou Pass winter driving guide (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers chains, what to carry and what to do if you break down, and here's why you should move over for tow trucks (https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) on the shoulder.
+
+### Common questions
+
+**How fast can you get to me on the Siskiyou Pass?**
+Our Ashland yard sits at the bottom of the north side of the pass. Dispatch gives you a real ETA when you call; snow, closures and traffic can change it.
+
+**Can you tow a semi or RV off the pass?**
+Yes. We run heavy wreckers and rotators, and our operators are WreckMaster certified. Tell dispatch whether the truck is loaded.
+
+**I slid off the road in the snow. Can you pull me out?**
+Yes. Winch-outs are a big part of our winter work on the pass. If the car can be driven afterward, you can be on your way.
+
+**Do you go into California?**
+Yes. We run calls over the Siskiyous into Northern California.
+
+**How much does a tow off the pass cost?**
+It depends on the vehicle, the distance and the job. Dispatch quotes you before a truck heads out. Card, cash, EFS, Comdata, Zelle and Cash App are all accepted.
+
+**Are you a AAA provider?**
+Yes. AAA members can request Goodfellas through AAA. Anyone else can call us directly at (458) 212-0831 (tel:+14582120831).
+
+---
+
 ## Heavy-Duty Towing
 
 URL: https://goodfellastowing.com/heavy-towing/
@@ -893,6 +1033,24 @@ When a big truck goes down on I-5, every hour costs money. Goodfellas runs three
 
 - Fuel transfers
 
+### What to tell dispatch
+
+- Where you are: the highway, your direction of travel and the nearest mile marker or exit
+
+- The truck: tractor, trailer type, and whether it's loaded
+
+- What the load is, especially if it's refrigerated
+
+- Whether you're in a lane, on the shoulder or off the road
+
+- Your fleet or company contact, if someone else is paying
+
+That lets us send the right wrecker the first time and quote the job before a truck rolls. Every heavy job is different, so each one is priced on its own.
+
+### Built around fleets and owner-operators
+
+A tow is only part of the problem when you're hauling for a living. We can store a refrigerated load in our reefer storage, transfer a load to another trailer, and take EFS and Comdata as well as cards. If you'd rather have the truck hauled to your own shop, we'll take it there.
+
 ### Trained for big jobs
 
 Our heavy operators are WreckMaster certified, and Goodfellas is a member of the Oregon Tow Truck Association (OTTA). They also keep up with continuing education, because heavy towing changes and there's always more to learn about doing it safely.
@@ -910,6 +1068,12 @@ Yes. We run heavy calls over the Siskiyous into Northern California, and we do l
 
 **Can you handle a load that shifted?**
 Yes. We correct load shifts, transfer loads and deck or undeck semis. If the load is refrigerated, we have reefer storage to keep it cold.
+
+**What payment do you take for heavy tows?**
+Card, cash, EFS, Comdata, Zelle or Cash App.
+
+**Do you run heavy calls on the Siskiyou Pass?**
+Yes, year-round and 24/7, from the Douglas County line south over the Siskiyou Summit.
 
 **Do you tow buses, box trucks and dump trucks?**
 Yes. Our heavy wreckers handle buses, box trucks, dump trucks and other commercial vehicles.
@@ -957,9 +1121,9 @@ Need a truck now? Call any of our yards. For quotes, questions and private prope
 
 ### Send a request
 
-For anything urgent, calling is fastest. For quotes, fleet accounts, private property towing or general questions, fill this out and we'll get back to you.
+For anything urgent, calling is fastest. For quotes, fleet accounts, private property towing or general questions, fill this out and dispatch will get back to you.
 
-[gf_contact_form]
+[gf_quote_form]
 
 ### Our yards
 
@@ -994,6 +1158,8 @@ When you call, dispatch asks a few quick questions and tells you the price befor
 ### In-town tows start at $130 to $135
 
 Tows within about 5 miles of the Grants Pass city center start at $135. Tows within about 5 miles of the Ashland city center start at $130. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
+
+Planning a long-distance tow, an RV move or an equipment haul? Request a quote online (https://goodfellastowing.com/get-a-quote/) and we'll get back to you with a price.
 
 ### What affects the price of other jobs
 
@@ -1184,6 +1350,33 @@ Last updated: December 16, 2026
 By using goodfellastowing.com you agree to these terms. Information on this site is provided for general purposes and may change without notice. Prices and arrival times quoted by dispatch are estimates and can change with weather, traffic and job conditions.
 
 Towing, recovery and storage services are governed by the agreement and paperwork provided at the time of service. Questions? Call (541) 660-4266 or email support@goodfellastowing.com (mailto:support@goodfellastowing.com).
+
+---
+
+## Get a Towing Quote
+
+URL: https://goodfellastowing.com/get-a-quote/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/get-a-quote.md
+
+Planning a tow, a long-distance move or an equipment haul? Tell us what it is and where it's going, and we'll call you back with a price.
+
+### Tell us about the job
+
+Tell us what you need moved and where, and dispatch will get back to you with a price, by call, text or email. It works best for planned jobs: long-distance tows, dealer and private-sale moves, RVs, equipment and heavy-duty work. If you're broken down or in a wreck right now, call instead. It's faster.
+
+[gf_quote_form]
+
+### What helps us quote it
+
+- Year, make and model, or what the equipment is and roughly how much it weighs
+
+- Whether it runs, rolls and steers
+
+- Exact pickup and drop-off addresses
+
+- Anything that makes loading harder: tight driveway, low clearance, no keys, flat tires
+
+Every job is priced on its own. In-town tows start at $135 in Grants Pass and $130 in Ashland, and heavy-duty and recovery jobs are quoted after a call. See our pricing page (https://goodfellastowing.com/pricing/) for more.
 
 ---
 
