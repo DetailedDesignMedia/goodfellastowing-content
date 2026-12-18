@@ -3,7 +3,7 @@ title: "Heavy-Duty Towing on I-5 | Semi & Bus Towing"
 url: https://goodfellastowing.com/heavy-towing/
 description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 # Heavy-Duty Towing
@@ -31,6 +31,20 @@ When a big truck goes down on I-5, every hour costs money. Goodfellas runs three
 - Reefer storage for refrigerated loads
 - Fuel transfers
 
+## What to tell dispatch
+
+- Where you are: the highway, your direction of travel and the nearest mile marker or exit
+- The truck: tractor, trailer type, and whether it’s loaded
+- What the load is, especially if it’s refrigerated
+- Whether you’re in a lane, on the shoulder or off the road
+- Your fleet or company contact, if someone else is paying
+
+That lets us send the right wrecker the first time and quote the job before a truck rolls. Every heavy job is different, so each one is priced on its own.
+
+## Built around fleets and owner-operators
+
+A tow is only part of the problem when you’re hauling for a living. We can store a refrigerated load in our reefer storage, transfer a load to another trailer, and take EFS and Comdata as well as cards. If you’d rather have the truck hauled to your own shop, we’ll take it there.
+
 ## Trained for big jobs
 
 Our heavy operators are WreckMaster certified, and Goodfellas is a member of the Oregon Tow Truck Association (OTTA). They also keep up with continuing education, because heavy towing changes and there’s always more to learn about doing it safely.
@@ -52,6 +66,14 @@ Yes. We run heavy calls over the Siskiyous into Northern California, and we do l
 ### Can you handle a load that shifted?
 
 Yes. We correct load shifts, transfer loads and deck or undeck semis. If the load is refrigerated, we have reefer storage to keep it cold.
+
+### What payment do you take for heavy tows?
+
+Card, cash, EFS, Comdata, Zelle or Cash App.
+
+### Do you run heavy calls on the Siskiyou Pass?
+
+Yes, year-round and 24/7, from the Douglas County line south over the Siskiyou Summit.
 
 ### Do you tow buses, box trucks and dump trucks?
 

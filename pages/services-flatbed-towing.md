@@ -3,7 +3,7 @@ title: "Flatbed Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/flatbed-towing/
 description: "Flatbed towing in Grants Pass, Ashland and Southern Oregon for AWD cars, EVs, classics, motorcycles and damaged vehicles. Six flatbeds, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-18
 ---
 
 # Flatbed Towing
@@ -28,7 +28,16 @@ On a flatbed, your whole vehicle rides on the truck bed instead of rolling on it
 - Vehicles damaged in an accident
 - Long-distance tows
 
-We also use our flatbeds to [haul equipment](https://goodfellastowing.com/services/equipment-transport/), and to move cars for dealers and auctions.
+## How your vehicle rides
+
+1. **The bed comes down.** It slides back and tilts to the ground, so even low cars go up at a gentle angle.
+2. **It goes up slowly.** Your vehicle is driven or winched onto the bed, so one that won’t start or roll can still be loaded.
+3. **It’s strapped down.** The vehicle is secured to the bed so it can’t shift on the way.
+4. **It comes off where you want it.** Home, your shop, a dealer or our yard.
+
+## More than breakdowns
+
+Dealers, auctions and private sellers use our flatbeds to move cars that run fine. We also haul side-by-sides, small equipment and project cars that don’t roll. For bigger loads, our lowboy and Landoll trailers move heavy equipment and sea containers. See [equipment transport](https://goodfellastowing.com/services/equipment-transport/).
 
 ## Common questions
 
@@ -47,6 +56,14 @@ In-town tows start at $135 within about 5 miles of the Grants Pass city center a
 ### Do you do long-distance flatbed tows?
 
 Yes. Call with where the vehicle is and where it’s going, and dispatch will quote the trip.
+
+### Can you tow a car that won’t roll or steer?
+
+Yes. A flatbed can winch a vehicle onto the bed, so it doesn’t need to roll or steer on its own.
+
+### Can you move a car for a dealer or a private sale?
+
+Yes. Call with the pickup and drop-off addresses and dispatch will quote the move.
 
 ### Do you tow motorcycles?
 
