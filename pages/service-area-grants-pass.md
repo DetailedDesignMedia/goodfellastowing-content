@@ -21,7 +21,7 @@ Goodfellas got its start in Grants Pass, where the company was founded in Decemb
 
 ## Where we run from here
 
-From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the stretch of interstate north toward Wolf Creek and Sunny Valley. We also run southwest down US-199 through the Illinois Valley and out Hwy 238 toward Murphy, Williams and the Applegate.
+From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the stretch of interstate north toward Wolf Creek and Sunny Valley. We also run southwest down US-199 through the Illinois Valley and out Hwy 238 toward [Murphy, Williams and the Applegate](https://goodfellastowing.com/service-area/williams/).
 
 - Breakdowns and accidents on I-5 and US-199
 - Lockouts, jump starts and tire changes around town

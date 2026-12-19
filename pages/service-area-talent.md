@@ -24,6 +24,11 @@ Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes
 - Winch-outs up Wagner Creek Road and the back roads
 - Heavy towing on the I-5 corridor
 
+## Guides on this topic
+
+- [Dead Battery: Jump Start or Tow?](https://goodfellastowing.com/dead-battery-jump-start-or-tow/)
+- [Locked Your Keys in the Car? What to Do (and What Not to Try)](https://goodfellastowing.com/locked-keys-in-car-what-to-do/)
+
 ## Common questions
 
 ### How fast can you get to Talent?

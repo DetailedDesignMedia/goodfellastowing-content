@@ -3,7 +3,7 @@ title: "Heavy Equipment Transport in Southern Oregon"
 url: https://goodfellastowing.com/services/equipment-transport/
 description: "Equipment transport in Southern Oregon: lowboys, Landoll trailers and flatbeds for machinery, sea containers and vehicles. Call for a quote."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Equipment & Specialty Transport
@@ -46,7 +46,7 @@ Yes. Call with the container size, where it is and where it’s going, and dispa
 
 ### Do you haul long distance?
 
-Yes, anywhere. Call with the pickup and drop-off locations and we’ll quote the trip.
+Yes, anywhere. Call with the pickup and drop-off locations and we’ll quote the trip. See our [long-distance towing](https://goodfellastowing.com/services/long-distance-towing/) page.
 
 ### Can you move a side-by-side, ATV or UTV?
 
@@ -61,6 +61,7 @@ Yes. Tell dispatch what it is and about how much it weighs.
 Call with what you’re moving, about how much it weighs, and where it’s going, and dispatch will put together a quote.
 
 ## Other ways we can help
+
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.

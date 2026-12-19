@@ -20,7 +20,7 @@ Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end 
 ## Highways we cover
 
 - **I-5:** from the Douglas County line south through Grants Pass, Rogue River, Central Point, Medford and Ashland, over the Siskiyou Summit and into Northern California. All three yards.
-- **US-199 (Redwood Highway):** Grants Pass through Selma, Kerby, Cave Junction and O’Brien toward the state line. Grants Pass yard.
+- **US-199 (Redwood Highway):** Grants Pass through [Selma, Kerby](https://goodfellastowing.com/service-area/selma/), Cave Junction and O’Brien toward the state line. Grants Pass yard.
 - **Hwy 238:** out toward Murphy, Williams, the Applegate and Jacksonville. Grants Pass and Medford yards.
 - **Hwy 62 (Crater Lake Highway):** northeast out of Medford. Medford yard.
 - **Hwy 99:** Central Point, Medford, Phoenix, Talent and Ashland. Medford and Ashland yards.

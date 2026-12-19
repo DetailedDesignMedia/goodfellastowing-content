@@ -3,13 +3,17 @@ title: "Blog: Towing Tips & Recovery Stories"
 url: https://goodfellastowing.com/blog/
 description: "Towing tips, roadside safety advice and real recovery jobs from the Goodfellas Towing crew in Grants Pass, Medford and Ashland, Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # From the tow yard
 
 Recovery stories, towing guides and Southern Oregon road advice from Goodfellas Towing.
 
+- [Locked Your Keys in the Car? What to Do (and What Not to Try)](https://goodfellastowing.com/locked-keys-in-car-what-to-do/) (2026-12-19) · markdown: [blog/locked-keys-in-car-what-to-do.md](../blog/locked-keys-in-car-what-to-do.md)
+- [Dead Battery: Jump Start or Tow?](https://goodfellastowing.com/dead-battery-jump-start-or-tow/) (2026-12-19) · markdown: [blog/dead-battery-jump-start-or-tow.md](../blog/dead-battery-jump-start-or-tow.md)
+- [Ran Out of Gas? What to Do Until Fuel Arrives](https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/) (2026-12-19) · markdown: [blog/ran-out-of-gas-what-to-do-fuel-delivery.md](../blog/ran-out-of-gas-what-to-do-fuel-delivery.md)
+- [Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out](https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/) (2026-12-19) · markdown: [blog/stuck-in-ditch-snow-mud-winch-out.md](../blog/stuck-in-ditch-snow-mud-winch-out.md)
 - [Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery](https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/) (2026-12-16) · markdown: [blog/rotator-combine-recovery-i5-roseburg.md](../blog/rotator-combine-recovery-i5-roseburg.md)
 - [Goodfellas Towing Now Has a Medford Yard on North Pacific Highway](https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/) (2026-12-16) · markdown: [blog/medford-towing-yard-north-pacific-highway.md](../blog/medford-towing-yard-north-pacific-highway.md)
 - [Siskiyou Pass in Winter: I-5 Chains & Breakdowns](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) (2026-12-16) · markdown: [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](../blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md)

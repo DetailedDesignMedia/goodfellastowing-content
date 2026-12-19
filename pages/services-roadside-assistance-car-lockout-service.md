@@ -29,6 +29,10 @@ If the keys are lost rather than locked inside, we can tow the vehicle to a deal
 
 Lockout help runs 24/7 from all three yards, covering Grants Pass, Medford, Ashland and the towns in between.
 
+## Guides on this topic
+
+- [Locked Your Keys in the Car? What to Do (and What Not to Try)](https://goodfellastowing.com/locked-keys-in-car-what-to-do/)
+
 ## Common questions
 
 ### Will opening my car damage it?
@@ -60,6 +64,7 @@ Grants Pass, Medford and Ashland, plus Merlin, Rogue River, Central Point, Talen
 The driver confirms you’re the owner or an authorized driver before opening the vehicle, so have your ID handy.
 
 ## Other ways we can help
+
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

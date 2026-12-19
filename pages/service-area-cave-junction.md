@@ -17,7 +17,7 @@ Towing and recovery in Cave Junction and the Illinois Valley, along US-199 from 
 
 ## The Illinois Valley and US-199
 
-Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwood Highway. It’s a long, winding road with few services, and a breakdown out there can leave you a long way from help. Our Grants Pass trucks run US-199 regularly, through Selma, Kerby, Cave Junction and O’Brien toward the state line.
+Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwood Highway. It’s a long, winding road with few services, and a breakdown out there can leave you a long way from help. Our Grants Pass trucks run US-199 regularly, through [Selma, Kerby](https://goodfellastowing.com/service-area/selma/), Cave Junction and O’Brien toward the state line.
 
 - Towing to Grants Pass shops or anywhere you choose
 - Roadside help: fuel delivery, jump starts and tire changes
@@ -25,6 +25,11 @@ Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwoo
 - Winch-outs and recoveries off rural and forest roads
 
 Visiting the Oregon Caves or camping in the Siskiyous? Save our number before you lose cell signal: [(541) 660-4266](tel:+15416604266).
+
+## Guides on this topic
+
+- [Ran Out of Gas? What to Do Until Fuel Arrives](https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
+- [Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out](https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/)
 
 ## Common questions
 
@@ -53,6 +58,7 @@ Yes. We’ll bring enough gas or diesel to get you to the nearest station.
 Yes. Our heavy wreckers handle trucks headed to and from the coast on the Redwood Highway.
 
 ## Services in Cave Junction
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

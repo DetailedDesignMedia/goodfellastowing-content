@@ -23,6 +23,10 @@ Cold mornings, a dome light left on, or a battery that’s simply at the end of 
 
 Sometimes a jump gets you going but the car dies again a few miles later. That usually points to a bad alternator or a battery that won’t hold a charge. If that happens, we can tow you straight to your mechanic so you’re not stranded twice.
 
+## Guides on this topic
+
+- [Dead Battery: Jump Start or Tow?](https://goodfellastowing.com/dead-battery-jump-start-or-tow/)
+
 ## Common questions
 
 ### Can you jump-start a semi or a diesel pickup?
@@ -50,6 +54,7 @@ Yes. All three yards run roadside calls 24 hours a day, 7 days a week.
 At home, at work, in a parking lot or on the shoulder of I-5, anywhere around Grants Pass, Medford, Ashland and the towns in between.
 
 ## Other ways we can help
+
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

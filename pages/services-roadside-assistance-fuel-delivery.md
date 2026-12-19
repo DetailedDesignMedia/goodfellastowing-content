@@ -21,6 +21,10 @@ Southern Oregon has long stretches between gas stations, especially on US-199, H
 
 Tell dispatch whether you need gasoline or diesel when you call. If your vehicle won’t restart after fueling, we can tow it to your mechanic.
 
+## Guides on this topic
+
+- [Ran Out of Gas? What to Do Until Fuel Arrives](https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
+
 ## Common questions
 
 ### Do you deliver diesel?
@@ -48,6 +52,7 @@ Around Grants Pass, Medford and Ashland, along I-5, down US-199 through the Illi
 Yes. We bring diesel for trucks as well as gasoline. Tell dispatch which one you need.
 
 ## Other ways we can help
+
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
