@@ -27,6 +27,14 @@ An RV breakdown can strand your whole trip, and big motorhomes need more than a 
 - Overturned trailers, uprighted with air bags
 - Roadside help for RVs: jump starts, tire help and fuel
 
+## Travel trailers and fifth wheels
+
+A broken hitch, a blown trailer tire or a tow vehicle that won’t start can leave your trailer stuck where it is. We tow travel trailers, fifth wheels and smaller campers to an RV shop, a dealer or wherever they need to go, including shops out of the area. Tell dispatch what kind of trailer it is, about how long it is and where it’s sitting, and we’ll send a flatbed or wrecker that fits.
+
+## Motorhomes
+
+A big Class A diesel pusher needs a heavy wrecker, not a regular tow truck. Our heavy wreckers are set up for large Class A motorhomes, and we tow Class B and Class C motorhomes too.
+
 Southern Oregon is full of great camping, from the Rogue River to the Illinois Valley. Plenty of it is down narrow roads. If you get stuck, call dispatch with your location and your rig’s size, and we’ll send the right equipment.
 
 ## Common questions
@@ -38,6 +46,10 @@ Yes. Our heavy wreckers are set up for large Class A motorhomes.
 ### Can you tow my RV to a dealer or RV shop?
 
 Yes. Tell us where it needs to go, including shops out of the area.
+
+### What should I tell dispatch about my RV or trailer?
+
+Whether it’s a motorhome, fifth wheel or travel trailer, about how long it is, where it is and where it needs to go. That’s how we send the right truck the first time.
 
 ### Can you tow a travel trailer or fifth wheel?
 

@@ -15,6 +15,10 @@ All four wheels off the ground. The safest way to move all-wheel-drive cars, low
 
 ![White pickup loaded on a Goodfellas flatbed](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/pickup-flatbed-1200.webp)
 
+## What is flatbed towing?
+
+Flatbed towing carries your whole vehicle on the tow truck’s bed, with all four wheels off the road, instead of pulling it along on two wheels. It’s the safest way to move all-wheel-drive and electric vehicles, low or classic cars, and anything damaged in a crash.
+
 ## Why a flatbed?
 
 On a flatbed, your whole vehicle rides on the truck bed instead of rolling on its own wheels. Nothing turns, nothing drags, and there’s no extra wear on your tires, drivetrain or transmission. Goodfellas runs six flatbeds across our three yards, so there’s usually one close by.
@@ -40,6 +44,14 @@ On a flatbed, your whole vehicle rides on the truck bed instead of rolling on it
 Dealers, auctions and private sellers use our flatbeds to move cars that run fine. We also haul side-by-sides, small equipment and project cars that don’t roll. For bigger loads, our lowboy and Landoll trailers move heavy equipment and sea containers. See [equipment transport](https://goodfellastowing.com/services/equipment-transport/).
 
 ## Common questions
+
+### What’s the difference between flatbed and wheel-lift towing?
+
+A wheel-lift tow raises the front or back wheels and the other two roll on the road. A flatbed carries the whole vehicle, so no wheels touch the road. Dispatch sends whichever is right for your vehicle.
+
+### When do I need a flatbed?
+
+For all-wheel-drive, four-wheel-drive and electric vehicles, lowered or classic cars, motorcycles, and vehicles too damaged to roll. If you’re not sure, tell dispatch what you drive and we’ll send the right truck.
 
 ### Is a flatbed better for my all-wheel-drive car?
 
