@@ -51,9 +51,12 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | Accident Recovery & Crash Towing in Southern Oregon | https://goodfellastowing.com/services/accident-recovery/ | [pages/services-accident-recovery.md](pages/services-accident-recovery.md) |
 | RV & Motorhome Towing in Grants Pass & Ashland | https://goodfellastowing.com/services/rv-towing/ | [pages/services-rv-towing.md](pages/services-rv-towing.md) |
 | Heavy Equipment Transport in Southern Oregon | https://goodfellastowing.com/services/equipment-transport/ | [pages/services-equipment-transport.md](pages/services-equipment-transport.md) |
+| Long-Distance Towing from Southern Oregon | https://goodfellastowing.com/services/long-distance-towing/ | [pages/services-long-distance-towing.md](pages/services-long-distance-towing.md) |
 | 24/7 Towing in Grants Pass, OR | https://goodfellastowing.com/service-area/grants-pass/ | [pages/service-area-grants-pass.md](pages/service-area-grants-pass.md) |
 | Towing in Merlin, OR \| Roadside & Recovery | https://goodfellastowing.com/service-area/merlin/ | [pages/service-area-merlin.md](pages/service-area-merlin.md) |
 | Towing in Rogue River, OR \| 24/7 Roadside Help | https://goodfellastowing.com/service-area/rogue-river/ | [pages/service-area-rogue-river.md](pages/service-area-rogue-river.md) |
+| Towing in Williams, Murphy & Applegate, OR | https://goodfellastowing.com/service-area/williams/ | [pages/service-area-williams.md](pages/service-area-williams.md) |
+| Towing in Selma & Kerby, OR \| US-199 Roadside | https://goodfellastowing.com/service-area/selma/ | [pages/service-area-selma.md](pages/service-area-selma.md) |
 | Towing in Cave Junction, OR \| Illinois Valley | https://goodfellastowing.com/service-area/cave-junction/ | [pages/service-area-cave-junction.md](pages/service-area-cave-junction.md) |
 | 24/7 Towing in Ashland, OR | https://goodfellastowing.com/service-area/ashland/ | [pages/service-area-ashland.md](pages/service-area-ashland.md) |
 | 24/7 Towing in Medford, OR | https://goodfellastowing.com/service-area/medford/ | [pages/service-area-medford.md](pages/service-area-medford.md) |
@@ -78,6 +81,10 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 
 | Post | Published | Live URL | Markdown |
 | --- | --- | --- | --- |
+| Locked Your Keys in the Car? What to Do (and What Not to Try) | 2026-12-19 | https://goodfellastowing.com/locked-keys-in-car-what-to-do/ | [blog/locked-keys-in-car-what-to-do.md](blog/locked-keys-in-car-what-to-do.md) |
+| Dead Battery: Jump Start or Tow? | 2026-12-19 | https://goodfellastowing.com/dead-battery-jump-start-or-tow/ | [blog/dead-battery-jump-start-or-tow.md](blog/dead-battery-jump-start-or-tow.md) |
+| Ran Out of Gas? What to Do Until Fuel Arrives | 2026-12-19 | https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/ | [blog/ran-out-of-gas-what-to-do-fuel-delivery.md](blog/ran-out-of-gas-what-to-do-fuel-delivery.md) |
+| Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out | 2026-12-19 | https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/ | [blog/stuck-in-ditch-snow-mud-winch-out.md](blog/stuck-in-ditch-snow-mud-winch-out.md) |
 | Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery | 2026-12-16 | https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/ | [blog/rotator-combine-recovery-i5-roseburg.md](blog/rotator-combine-recovery-i5-roseburg.md) |
 | Goodfellas Towing Now Has a Medford Yard on North Pacific Highway | 2026-12-16 | https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/ | [blog/medford-towing-yard-north-pacific-highway.md](blog/medford-towing-yard-north-pacific-highway.md) |
 | Siskiyou Pass in Winter: I-5 Chains & Breakdowns | 2026-12-16 | https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/ | [blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md](blog/siskiyou-pass-winter-driving-i5-chains-breakdowns.md) |
