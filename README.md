@@ -47,6 +47,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | Flatbed Towing in Grants Pass & Ashland | https://goodfellastowing.com/services/flatbed-towing/ | [pages/services-flatbed-towing.md](pages/services-flatbed-towing.md) |
 | Heavy-Duty Towing on I-5 \| Semi & Bus Towing | https://goodfellastowing.com/heavy-towing/ | [pages/heavy-towing.md](pages/heavy-towing.md) |
 | Heavy Recovery: Rollovers & Off-Road, Oregon | https://goodfellastowing.com/services/heavy-recovery/ | [pages/services-heavy-recovery.md](pages/services-heavy-recovery.md) |
+| Rotator Tow Truck Service in Southern Oregon | https://goodfellastowing.com/services/rotator-service/ | [pages/services-rotator-service.md](pages/services-rotator-service.md) |
 | Accident Recovery & Crash Towing in Southern Oregon | https://goodfellastowing.com/services/accident-recovery/ | [pages/services-accident-recovery.md](pages/services-accident-recovery.md) |
 | RV & Motorhome Towing in Grants Pass & Ashland | https://goodfellastowing.com/services/rv-towing/ | [pages/services-rv-towing.md](pages/services-rv-towing.md) |
 | Heavy Equipment Transport in Southern Oregon | https://goodfellastowing.com/services/equipment-transport/ | [pages/services-equipment-transport.md](pages/services-equipment-transport.md) |
@@ -57,6 +58,10 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | 24/7 Towing in Ashland, OR | https://goodfellastowing.com/service-area/ashland/ | [pages/service-area-ashland.md](pages/service-area-ashland.md) |
 | 24/7 Towing in Medford, OR | https://goodfellastowing.com/service-area/medford/ | [pages/service-area-medford.md](pages/service-area-medford.md) |
 | Towing in Talent, OR \| Roadside Assistance | https://goodfellastowing.com/service-area/talent/ | [pages/service-area-talent.md](pages/service-area-talent.md) |
+| Towing in White City, OR \| 24/7 Roadside & Heavy-Duty | https://goodfellastowing.com/service-area/white-city/ | [pages/service-area-white-city.md](pages/service-area-white-city.md) |
+| Towing in Eagle Point, OR \| 24/7 Roadside Help | https://goodfellastowing.com/service-area/eagle-point/ | [pages/service-area-eagle-point.md](pages/service-area-eagle-point.md) |
+| Towing in Jacksonville, OR \| 24/7 Roadside | https://goodfellastowing.com/service-area/jacksonville/ | [pages/service-area-jacksonville.md](pages/service-area-jacksonville.md) |
+| Towing in Phoenix, Oregon \| I-5 & Hwy 99 | https://goodfellastowing.com/service-area/phoenix/ | [pages/service-area-phoenix.md](pages/service-area-phoenix.md) |
 | Towing in Central Point, OR \| Light & Heavy-Duty | https://goodfellastowing.com/service-area/central-point/ | [pages/service-area-central-point.md](pages/service-area-central-point.md) |
 | About Goodfellas Towing \| Grants Pass & Ashland, Oregon | https://goodfellastowing.com/about-us/ | [pages/about-us.md](pages/about-us.md) |
 | Contact Goodfellas Towing \| Grants Pass & Ashland, OR | https://goodfellastowing.com/contact-us/ | [pages/contact-us.md](pages/contact-us.md) |
@@ -112,4 +117,4 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 
 Also: [llms.txt](llms.txt) (site index for AI assistants, also live at https://goodfellastowing.com/llms.txt) and [llms-full.txt](llms-full.txt) (every page in one file, also live at https://goodfellastowing.com/llms-full.txt).
 
-Last updated 2026-12-18. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
+Last updated 2026-12-19. Maintained by [Detailed Design Media](https://detaileddesignmedia.com).
