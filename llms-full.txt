@@ -432,7 +432,7 @@ Rollovers, jackknifes and trucks off the road. Rotators, air bags and a crew tha
 
 ### When it's on its side, in a ditch or down a bank
 
-Heavy recovery takes the right equipment and people who've done it many times. Goodfellas runs rotators, heavy wreckers and air bag systems, and local fire departments and police agencies call us when they need a big recovery done right.
+Heavy recovery takes the right equipment and people who've done it many times. Goodfellas runs rotators (https://goodfellastowing.com/services/rotator-service/), heavy wreckers and air bag systems, and local fire departments and police agencies call us when they need a big recovery done right.
 
 ### What we recover
 
@@ -649,6 +649,69 @@ Yes. Tell dispatch what it is and about how much it weighs.
 
 **How do I get a quote?**
 Call with what you're moving, about how much it weighs, and where it's going, and dispatch will put together a quote.
+
+---
+
+## Rotator Service
+
+URL: https://goodfellastowing.com/services/rotator-service/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/services-rotator-service.md
+
+Rotator tow trucks for rollovers, tight-space lifts and heavy recoveries, available from our Grants Pass, Medford and Ashland yards 24/7.
+
+### What a rotator does
+
+A rotator is a heavy-duty tow truck with a boom on a turntable, so the boom can swing 360 degrees while it lifts. It can upright a rolled semi, lift a vehicle back over a guardrail or pull a load out of a ditch from one fixed spot on the road.
+
+### When you need one
+
+- Overturned semis, trailers and buses
+
+- Vehicles down an embankment or over a guardrail
+
+- Lifts where there's no room to set up wreckers side by side
+
+- Farm equipment and other heavy loads on their side
+
+- Crash scenes where the road needs to reopen fast
+
+### Rotators from all three yards
+
+Rotator calls are covered from our Grants Pass, Medford and Ashland yards, 24 hours a day. We work I-5 from the Douglas County line over the Siskiyou Summit, plus US-199, Hwy 62 and the rest of the Rogue Valley. Local fire departments, police agencies and other towing companies call us when they need a rotator.
+
+For the full recovery process, see our heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) page. For towing once the vehicle is upright, see semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/).
+
+### Trained operators
+
+Every one of our operators is WreckMaster certified. Rotator work is planned before anything is lifted: the rigging points, the load and the safest way to bring it up.
+
+### Guides on this topic
+
+- Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery (https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/)
+
+- What Sends a Tractor-Trailer Onto Its Side (https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/)
+
+- Burning Rollover on I-5 Near Glendale: A 14-Hour Recovery (https://goodfellastowing.com/glendale-heavy-towing-i5-nb/)
+
+### Common questions
+
+**What is a rotator tow truck?**
+A heavy-duty tow truck with a boom on a turntable. The boom swings 360 degrees while it lifts, so it can work from one spot on the road.
+
+**When do you need a rotator instead of a regular wrecker?**
+When the vehicle has to be lifted, not just pulled: rollovers, embankments, guardrails, or tight spots where wreckers can't set up.
+
+**Which yards have rotators?**
+Rotator calls are covered from all three yards: Grants Pass, Medford and Ashland, 24/7.
+
+**Can you upright a loaded semi?**
+Yes. Tell dispatch what's in the trailer and how it's sitting. Some loads have to be moved before the truck comes up, and we plan for that.
+
+**How is rotator work priced?**
+Rotator and heavy recovery jobs are quoted per job, based on the vehicle, the load and the site.
+
+**Do other towing companies call you for a rotator?**
+Yes. Other towing companies, police and fire agencies call us when a job needs a rotator.
 
 ---
 
@@ -930,7 +993,7 @@ Breakdowns and wrecks don't wait for business hours. Our Medford crew answers em
 
 ### All of Medford, around the clock
 
-Medford is the Rogue Valley's biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast and Hwy 238 out toward Jacksonville. Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
+Medford is the Rogue Valley's biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast toward White City (https://goodfellastowing.com/service-area/white-city/) and Eagle Point (https://goodfellastowing.com/service-area/eagle-point/), and Hwy 238 out toward Jacksonville (https://goodfellastowing.com/service-area/jacksonville/). Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
 
 - Breakdown and accident towing on I-5, Hwy 62 and Hwy 99
 - Flatbed towing to dealers and body shops around town
@@ -979,7 +1042,7 @@ Towing and roadside help in Talent and Phoenix, just up the road from our Ashlan
 
 ### Right up the road
 
-Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes from our Lowe Road yard. That makes Talent and nearby Phoenix some of the quickest calls we run.
+Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes from our Lowe Road yard. That makes Talent and nearby Phoenix (https://goodfellastowing.com/service-area/phoenix/) some of the quickest calls we run.
 
 - Towing to your mechanic in Talent, Phoenix, Ashland or Medford
 - Jump starts, lockouts, fuel delivery and tire changes
@@ -1022,7 +1085,7 @@ Central Point sits just north of Medford along I-5, with the county fairgrounds,
 - Car and pickup towing around Central Point
 - Roadside help: jump starts, lockouts, fuel and tires
 - Heavy towing and recovery for trucks on I-5
-- Calls out toward White City, Sams Valley and Gold Hill
+- Calls out toward White City (https://goodfellastowing.com/service-area/white-city/), Sams Valley and Gold Hill
 
 ### Guides on this topic
 
@@ -1049,6 +1112,200 @@ Yes. We tow cars, pickups, trailers and RVs from event lots. Tell dispatch which
 
 **Can you tow my car to a shop in Central Point or Medford?**
 Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+---
+
+## Towing in White City, OR
+
+URL: https://goodfellastowing.com/service-area/white-city/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-white-city.md
+
+Towing, roadside help and heavy recovery in White City, from our Medford yard just down Crater Lake Highway.
+
+### White City and Crater Lake Highway
+
+White City sits north of Medford along Crater Lake Highway (Hwy 62). Our Medford yard on North Pacific Highway is the closest, so a Goodfellas truck is never far away. Call (458) 212-0831 (tel:+14582120831) any time, day or night.
+
+### Built for the industrial area
+
+White City has one of the Rogue Valley's biggest industrial areas, with mills, warehouses and steady truck traffic. Our heavy wreckers and rotators handle semis, box trucks and work trucks, and our light-duty crew covers cars and pickups across town.
+
+- Car and pickup towing to any shop you choose
+- Jump starts, lockouts, fuel delivery and tire changes
+- Semi, box truck and equipment towing
+- Recoveries off Hwy 62, Table Rock Road and the back roads toward Sams Valley
+
+### Guides on this topic
+
+- Load Shift Correction: Getting Cargo Back in Line (https://goodfellastowing.com/efficient-cargo-services-grants-pass-load-shift-correction/)
+
+- Big Rig Breakdown Mistakes That Cost Hours (https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/)
+
+### Common questions
+
+**How fast can you get to White City?**
+Our Medford yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Which yard serves White City?**
+Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
+
+**Can you tow a semi or work truck out of the industrial area?**
+Yes. Our heavy wreckers and rotators handle loaded semis, box trucks and work trucks. Tell dispatch about the load when you call.
+
+**Can you tow my car to a shop in Medford or Central Point?**
+Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+**Are you open 24/7 in White City?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+**Where do I pick up a car you towed?**
+Call (458) 212-0831 and dispatch will tell you which yard has it and have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
+
+---
+
+## Towing in Eagle Point, OR
+
+URL: https://goodfellastowing.com/service-area/eagle-point/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-eagle-point.md
+
+Towing and roadside help in Eagle Point and up Crater Lake Highway, from our Medford yard.
+
+### Eagle Point and the upper valley
+
+Eagle Point sits northeast of Medford on Crater Lake Highway (Hwy 62), past White City. Our Medford crew covers it, and Hwy 62 is one of the roads we run every day. Call (458) 212-0831 (tel:+14582120831) any time.
+
+### Up Crater Lake Highway
+
+Past Eagle Point, Hwy 62 climbs toward Shady Cove, Lost Creek Lake and Crater Lake, and the Butte Falls Highway heads east into the hills. Rural roads, steep driveways and winter weather mean slide-offs and stuck vehicles, so our crew does winch-outs and recoveries as well as tows.
+
+- Towing to shops in Eagle Point, White City or Medford
+- Jump starts, lockouts, fuel delivery and tire changes
+- Winch-outs from ditches, snow and soft shoulders
+- RV, camper and boat trailer towing from the lakes
+
+Heading up toward the lakes or the mountains? Save our number before you lose cell signal: (458) 212-0831 (tel:+14582120831).
+
+### Guides on this topic
+
+- Winter Roads and Holiday Travel: Tips to Keep Rolling (https://goodfellastowing.com/winter-roads-holiday-stress-tips-keep-rolling-butte-falls-roadside-assistance/)
+
+- Off-Road Recovery: How We Pull Vehicles Back to Solid Ground (https://goodfellastowing.com/ashland-off-road-recovery-off-road-recovery-how-pull-vehicles-back-solid-ground/)
+
+### Common questions
+
+**How fast can you get to Eagle Point?**
+Our Medford yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Do you go past Eagle Point toward Shady Cove and Butte Falls?**
+Often, yes. Tell dispatch exactly where you are and what kind of road you're on.
+
+**I slid off the road. Can you pull me out?**
+Yes. Winch-outs are a big part of our work on rural roads. If the vehicle can be driven afterward, you can be on your way.
+
+**Can you tow an RV or boat trailer from a campground?**
+Yes. We tow motorhomes, campers and trailers, and can winch them out of soft ground first if needed.
+
+**Which yard serves Eagle Point?**
+Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
+
+**Are you open 24/7 in Eagle Point?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+---
+
+## Towing in Jacksonville, OR
+
+URL: https://goodfellastowing.com/service-area/jacksonville/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-jacksonville.md
+
+Towing and roadside help in historic Jacksonville and out Hwy 238 toward the Applegate, from our Medford yard.
+
+### Jacksonville and Hwy 238
+
+Jacksonville sits just west of Medford on Hwy 238. Our Medford crew covers the town, with our Grants Pass yard backing it up from the other end of Hwy 238. Call (458) 212-0831 (tel:+14582120831) any time.
+
+### Narrow streets and winding roads
+
+Jacksonville's historic downtown has tight streets and tight parking, and summer concerts bring crowds. Beyond town, Hwy 238 winds through Ruch and the Applegate Valley. Tell dispatch where you're parked and we'll send the right truck for the spot.
+
+- Car and pickup towing to shops in Jacksonville or Medford
+- Lockouts, jump starts, fuel delivery and tire changes
+- Winch-outs from rural roads and driveways
+- RV and trailer towing
+
+### Guides on this topic
+
+- Clearance Issues: Towing in Tight Spaces (https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/)
+
+- Flatbed Towing 101 (https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+
+### Common questions
+
+**How fast can you get to Jacksonville?**
+Our Medford yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Do you go out Hwy 238 to Ruch and the Applegate?**
+Yes. Our Medford and Grants Pass yards both run Hwy 238.
+
+**Can you get a tow truck into downtown Jacksonville?**
+Yes. Tell dispatch where the car is parked and how tight the spot is, so we send the right truck.
+
+**Can you tow my car to a shop in Medford?**
+Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+**Which yard serves Jacksonville?**
+Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
+
+**Are you open 24/7 in Jacksonville?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+---
+
+## Towing in Phoenix, OR
+
+URL: https://goodfellastowing.com/service-area/phoenix/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-phoenix.md
+
+Towing and roadside help in Phoenix, Oregon, between Medford and Talent on I-5 and Hwy 99.
+
+### Phoenix, Oregon
+
+Phoenix sits in Jackson County between Medford and Talent, along I-5 and Hwy 99. Our Ashland and Medford yards are both close by, so a truck is never far away. Call (458) 212-0831 (tel:+14582120831) any time, day or night.
+
+### On I-5 and Hwy 99
+
+The I-5 interchange at Phoenix and the Hwy 99 corridor carry steady traffic at every hour, and breakdowns and crashes come with it. Our crews run this stretch daily, from cars and pickups to semis on the interstate.
+
+- Towing to shops in Phoenix, Talent (https://goodfellastowing.com/service-area/talent/), Medford or Ashland
+- Jump starts, lockouts, fuel delivery and tire changes
+- Semi and heavy-duty towing on I-5
+- Accident towing alongside police and fire crews
+
+### Guides on this topic
+
+- Oregon’s Move Over Law: What to Do When You Pass a Tow Truck (https://goodfellastowing.com/oregon-move-over-law-tow-trucks/)
+
+- How to Deal With a Highway Accident (https://goodfellastowing.com/how-deal-with-highway-accidents/)
+
+### Common questions
+
+**How fast can you get to Phoenix?**
+Our Ashland and Medford yards are both close. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Which yard serves Phoenix?**
+Our Ashland and Medford yards both cover Phoenix. Any of our numbers gets you a truck.
+
+**Can you tow a semi on I-5 near Phoenix?**
+Yes. Our heavy wreckers and rotators handle loaded semis, buses and motorhomes on I-5.
+
+**Can you tow my car to a shop in Medford or Ashland?**
+Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+**Are you open 24/7 in Phoenix?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+**Is this Phoenix, Arizona?**
+No. We're in Phoenix, Oregon, in Jackson County. We don't tow in Arizona.
 
 ---
 
@@ -1144,7 +1401,7 @@ Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified op
 
 ### Keep your downtime down
 
-When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and rotators out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you're near the Douglas County line or coming down off the Siskiyou Summit.
+When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and rotators (https://goodfellastowing.com/services/rotator-service/) out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you're near the Douglas County line or coming down off the Siskiyou Summit.
 
 ### Semi truck and big rig towing on I-5
 
