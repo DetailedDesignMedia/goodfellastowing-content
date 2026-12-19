@@ -2,7 +2,7 @@
 
 > Every page and article on goodfellastowing.com as plain text, for AI systems. Summary and notes: https://goodfellastowing.com/llms.txt
 
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 
 Markdown copies of every page: https://github.com/DetailedDesignMedia/goodfellastowing-content
 
@@ -81,6 +81,14 @@ Once the truck arrives, your driver will walk you through the tow, load your veh
 
 Many of our emergency calls come from I-5, from the Douglas County line south over the Siskiyou Summit. On the interstate, pull as far onto the shoulder as you can, keep your hazards on and give dispatch the nearest mile marker or exit. In winter the pass can require chains or traction tires, and our Siskiyou Pass winter guide (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers what to expect. Oregon's Move Over law (https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) also requires drivers to move over or slow down for tow trucks working the shoulder.
 
+### Guides on this topic
+
+- After Dark: The Realities of Towing at Night (https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/)
+
+- How to Deal With a Highway Accident (https://goodfellastowing.com/how-deal-with-highway-accidents/)
+
+- Clearance Issues: Towing in Tight Spaces (https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/)
+
 ### Common questions
 
 **How fast can you get here?**
@@ -118,7 +126,7 @@ Dead battery, flat tire, empty tank or keys locked inside? We come to you, fix i
 
 ### Roadside help, day or night
 
-Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties. Call, tell us what's wrong and where you are, and a truck heads your way.
+Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties, from our yards in Grants Pass, Medford and Ashland. Call, tell us what's wrong and where you are, and a truck heads your way.
 
 ### What we do on the spot
 
@@ -151,6 +159,9 @@ Yes. We're a AAA service provider, so AAA members can request us through AAA. An
 **What should I do while I wait?**
 Get somewhere safe, turn on your hazards, and stay in the vehicle if it's safe or move well away from traffic. Keep your phone on so dispatch can reach you.
 
+**Where do you provide roadside assistance?**
+Grants Pass, Medford, Ashland and the towns between them, including Merlin, Rogue River, Central Point, Talent and Cave Junction, plus I-5 from the Douglas County line to the Siskiyou Summit.
+
 ---
 
 ## Car Lockout Service
@@ -172,6 +183,8 @@ It happens to everyone: keys on the seat, door shut, car locked. Breaking a wind
 
 If the keys are lost rather than locked inside, we can tow the vehicle to a dealer or locksmith for you.
 
+Lockout help runs 24/7 from all three yards, covering Grants Pass, Medford, Ashland and the towns in between.
+
 ### Common questions
 
 **Will opening my car damage it?**
@@ -185,6 +198,15 @@ In the local area, usually about 30 to 90 minutes. Dispatch gives you a real ETA
 
 **Do you work with AAA?**
 Yes. We're a AAA service provider, so AAA members can request us through AAA. Anyone else can call any of our yards directly.
+
+**Do you do lockouts 24 hours a day?**
+Yes. All three yards run lockout calls 24 hours a day, 7 days a week.
+
+**What areas do you cover for lockouts?**
+Grants Pass, Medford and Ashland, plus Merlin, Rogue River, Central Point, Talent, Cave Junction and the I-5 corridor in between.
+
+**What do I need when you get there?**
+The driver confirms you're the owner or an authorized driver before opening the vehicle, so have your ID handy.
 
 ---
 
@@ -217,6 +239,12 @@ We'll tow you to a shop, your home or wherever you choose, so you're not stuck w
 **Can you jump an RV?**
 Yes. We jump cars, pickups, RVs and big rigs.
 
+**Do you do jump starts 24 hours a day?**
+Yes. All three yards run roadside calls 24 hours a day, 7 days a week.
+
+**Where can you jump-start my car?**
+At home, at work, in a parking lot or on the shoulder of I-5, anywhere around Grants Pass, Medford, Ashland and the towns in between.
+
 ---
 
 ## Fuel Delivery
@@ -245,6 +273,12 @@ Yes. All three yards run roadside calls 24 hours a day, 7 days a week.
 
 **What if my car won't restart after you fuel it?**
 We can tow it to your mechanic, your home or our yard.
+
+**Where do you deliver fuel?**
+Around Grants Pass, Medford and Ashland, along I-5, down US-199 through the Illinois Valley and out Hwy 238 toward the Applegate.
+
+**Can you bring diesel to a semi on I-5?**
+Yes. We bring diesel for trucks as well as gasoline. Tell dispatch which one you need.
 
 ---
 
@@ -313,6 +347,10 @@ Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/m
 
 All four wheels off the ground. The safest way to move all-wheel-drive cars, low cars, classics, EVs and anything you care about.
 
+### What is flatbed towing?
+
+Flatbed towing carries your whole vehicle on the tow truck's bed, with all four wheels off the road, instead of pulling it along on two wheels. It's the safest way to move all-wheel-drive and electric vehicles, low or classic cars, and anything damaged in a crash.
+
 ### Why a flatbed?
 
 On a flatbed, your whole vehicle rides on the truck bed instead of rolling on its own wheels. Nothing turns, nothing drags, and there's no extra wear on your tires, drivetrain or transmission. Goodfellas runs six flatbeds across our three yards, so there's usually one close by.
@@ -345,7 +383,19 @@ On a flatbed, your whole vehicle rides on the truck bed instead of rolling on it
 
 Dealers, auctions and private sellers use our flatbeds to move cars that run fine. We also haul side-by-sides, small equipment and project cars that don't roll. For bigger loads, our lowboy and Landoll trailers move heavy equipment and sea containers. See equipment transport (https://goodfellastowing.com/services/equipment-transport/).
 
+### Guides on this topic
+
+- Flatbed Towing 101 (https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+
+- EV Break Down? Here's How We Tow It Safely (https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/)
+
 ### Common questions
+
+**What's the difference between flatbed and wheel-lift towing?**
+A wheel-lift tow raises the front or back wheels and the other two roll on the road. A flatbed carries the whole vehicle, so no wheels touch the road. Dispatch sends whichever is right for your vehicle.
+
+**When do I need a flatbed?**
+For all-wheel-drive, four-wheel-drive and electric vehicles, lowered or classic cars, motorcycles, and vehicles too damaged to roll. If you're not sure, tell dispatch what you drive and we'll send the right truck.
 
 **Is a flatbed better for my all-wheel-drive car?**
 Yes. Towing an AWD vehicle with wheels on the ground can damage the drivetrain. A flatbed keeps all four wheels off the road.
@@ -417,6 +467,14 @@ A loaded frozen-salmon semi that left I-5 near milepost 66 in Hugo, pulled out o
 ### Careful with the cargo, too
 
 A good recovery doesn't just get the truck back on its wheels. We plan the lift to limit damage to the vehicle and whatever it's carrying. When loads need to come off first, we can transfer them, and our accident recovery (https://goodfellastowing.com/services/accident-recovery/) work includes cleaning up the scene so the road can reopen.
+
+### Guides on this topic
+
+- Loaded Paper Trailer Recovered on I-5 at Rogue River (https://goodfellastowing.com/heavy-recovery-rogue-river-or/)
+
+- Burning Rollover on I-5 Near Glendale: A 14-Hour Recovery (https://goodfellastowing.com/glendale-heavy-towing-i5-nb/)
+
+- Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery (https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/)
 
 ### Common questions
 
@@ -510,6 +568,14 @@ An RV breakdown can strand your whole trip, and big motorhomes need more than a 
 
 - Roadside help for RVs: jump starts, tire help and fuel
 
+### Travel trailers and fifth wheels
+
+A broken hitch, a blown trailer tire or a tow vehicle that won't start can leave your trailer stuck where it is. We tow travel trailers, fifth wheels and smaller campers to an RV shop, a dealer or wherever they need to go, including shops out of the area. Tell dispatch what kind of trailer it is, about how long it is and where it's sitting, and we'll send a flatbed or wrecker that fits.
+
+### Motorhomes
+
+A big Class A diesel pusher needs a heavy wrecker, not a regular tow truck. Our heavy wreckers are set up for large Class A motorhomes, and we tow Class B and Class C motorhomes too.
+
 Southern Oregon is full of great camping, from the Rogue River to the Illinois Valley. Plenty of it is down narrow roads. If you get stuck, call dispatch with your location and your rig's size, and we'll send the right equipment.
 
 ### Common questions
@@ -519,6 +585,9 @@ Yes. Our heavy wreckers are set up for large Class A motorhomes.
 
 **Can you tow my RV to a dealer or RV shop?**
 Yes. Tell us where it needs to go, including shops out of the area.
+
+**What should I tell dispatch about my RV or trailer?**
+Whether it's a motorhome, fifth wheel or travel trailer, about how long it is, where it is and where it needs to go. That's how we send the right truck the first time.
 
 **Can you tow a travel trailer or fifth wheel?**
 Yes. Our flatbeds and wreckers handle travel trailers, fifth wheels and smaller campers.
@@ -592,6 +661,20 @@ Three yards cover Josephine and Jackson counties, with trucks running I-5 from t
 
 Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end of the Rogue Valley: Grants Pass, Merlin, Rogue River, Cave Junction and the US-199 corridor toward California. Our Medford yard on North Pacific Highway covers Medford, Central Point and the middle of the valley. Our Ashland yard on Lowe Road covers the south end of Jackson County: Ashland, Talent, Phoenix and I-5 over the Siskiyous.
 
+### Highways we cover
+
+- I-5: from the Douglas County line south through Grants Pass, Rogue River, Central Point, Medford and Ashland, over the Siskiyou Summit and into Northern California. All three yards.
+
+- US-199 (Redwood Highway): Grants Pass through Selma, Kerby, Cave Junction and O'Brien toward the state line. Grants Pass yard.
+
+- Hwy 238: out toward Murphy, Williams, the Applegate and Jacksonville. Grants Pass and Medford yards.
+
+- Hwy 62 (Crater Lake Highway): northeast out of Medford. Medford yard.
+
+- Hwy 99: Central Point, Medford, Phoenix, Talent and Ashland. Medford and Ashland yards.
+
+- Hwy 66 (Green Springs Highway) and Dead Indian Memorial Road: east of Ashland. Ashland yard.
+
 We also run calls into Douglas County and over the state line into Northern California, and we do long hauls anywhere. If your town isn't listed, call any of our yards. Chances are we're already working nearby.
 
 ---
@@ -620,6 +703,14 @@ From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the s
 - Recoveries off rural roads, boat ramps and riverbanks along the Rogue
 
 The yard is also where we store vehicles after a tow. Call ahead before picking up so we can have yours ready.
+
+### Guides on this topic
+
+- Leave It to the Pros: 3 Reasons Not to Tow Your Own Car (https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/)
+
+- Stacking Smarter: How We Move More Trucks in Fewer Trips (https://goodfellastowing.com/grants-pass-truck-decking/)
+
+- Winter Car Maintenance: What to Check Before It Leaves You Stranded (https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/)
 
 ### Common questions
 
@@ -662,6 +753,10 @@ The Merlin-Galice Road leads to some of the best rafting and fishing on the Rogu
 - Trailer and boat-launch recoveries
 - Towing and roadside help around Merlin and Hugo
 
+### Guides on this topic
+
+- Frozen-Salmon Semi Recovered From an I-5 Ditch Near Hugo (https://goodfellastowing.com/semi-towing-company-hugo-or/)
+
 ### Common questions
 
 **How fast can you get to Merlin?**
@@ -701,6 +796,10 @@ The city of Rogue River sits right on I-5 between Grants Pass and Gold Hill, and
 - Recoveries along the river and back roads toward Wimer and Evans Creek
 
 Not sure which yard to call from Rogue River? Either works. Grants Pass is usually closest.
+
+### Guides on this topic
+
+- Loaded Paper Trailer Recovered on I-5 at Rogue River (https://goodfellastowing.com/heavy-recovery-rogue-river-or/)
 
 ### Common questions
 
@@ -784,6 +883,14 @@ South of Ashland, I-5 climbs over Siskiyou Summit, the highest point on the enti
 - Semi and RV towing and recovery on the Siskiyou Pass
 - Calls out Hwy 66 (Green Springs Highway) and Dead Indian Memorial Road
 
+### Guides on this topic
+
+- After Dark: The Realities of Towing at Night (https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/)
+
+- RV Towing: Getting Your Home on Wheels Back on Track (https://goodfellastowing.com/ashland-rv-towing-getting-your-home-wheels-back-track/)
+
+- EV Break Down? Here's How We Tow It Safely (https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/)
+
 ### Common questions
 
 **How fast can you get to me in Ashland?**
@@ -817,6 +924,10 @@ Our Medford yard on North Pacific Highway. 24/7 towing, roadside help and heavy 
 
 Our Medford yard at 3650 N Pacific Highway puts Goodfellas trucks right in the middle of the Rogue Valley. Call (458) 212-0831 (tel:+14582120831) any time for a tow, roadside help or heavy recovery in Medford and the surrounding area.
 
+### 24-hour emergency towing in Medford
+
+Breakdowns and wrecks don't wait for business hours. Our Medford crew answers emergency calls 24 hours a day, 7 days a week, from a dead car in a parking lot to a wreck on I-5. Call (458) 212-0831 (tel:+14582120831) and a truck heads your way.
+
 ### All of Medford, around the clock
 
 Medford is the Rogue Valley's biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast and Hwy 238 out toward Jacksonville. Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
@@ -826,6 +937,10 @@ Medford is the Rogue Valley's biggest city, with two busy I-5 exits, Crater Lake
 - Lockouts, jump starts and tire changes in parking lots and driveways
 - Heavy towing for commercial trucks, buses and RVs
 - Private property towing for businesses and apartment complexes
+
+### Guides on this topic
+
+- Goodfellas Towing Now Has a Medford Yard on North Pacific Highway (https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/)
 
 ### Common questions
 
@@ -846,6 +961,12 @@ Yes. We run Hwy 62 out of Medford and Hwy 238 out toward Jacksonville.
 
 **Can you tow an EV or all-wheel-drive car in Medford?**
 Yes. They go on a flatbed with all four wheels off the ground, so nothing turns that shouldn't.
+
+**Is your Medford towing really 24 hours?**
+Yes. Our Medford crew runs emergency towing and roadside calls 24 hours a day, 7 days a week.
+
+**Who do I call after an accident on I-5 in Medford?**
+Call 911 first if anyone is hurt, then call us. Our crews work alongside the Oregon State Police and local fire departments at crash scenes.
 
 ---
 
@@ -902,6 +1023,12 @@ Central Point sits just north of Medford along I-5, with the county fairgrounds,
 - Roadside help: jump starts, lockouts, fuel and tires
 - Heavy towing and recovery for trucks on I-5
 - Calls out toward White City, Sams Valley and Gold Hill
+
+### Guides on this topic
+
+- Flatbed Towing 101 (https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+
+- Donut Tires: Temporary Lifesavers, Not Long-Term Solutions (https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/)
 
 ### Common questions
 
@@ -980,6 +1107,12 @@ We run calls over the Siskiyous into Northern California as well as up and down 
 
 Chain and traction-tire rules change with the weather, and the pass can close in a storm. Check TripCheck.com or dial 511 before you go over. Our Siskiyou Pass winter driving guide (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers chains, what to carry and what to do if you break down, and here's why you should move over for tow trucks (https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) on the shoulder.
 
+### Guides on this topic
+
+- Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/)
+
+- Car Carrier Stranded Two Days on I-5, Towed in Two Hours (https://goodfellastowing.com/heavy-tow-truck-yreka-ca/)
+
 ### Common questions
 
 **How fast can you get to me on the Siskiyou Pass?**
@@ -1012,6 +1145,14 @@ Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified op
 ### Keep your downtime down
 
 When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and rotators out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you're near the Douglas County line or coming down off the Siskiyou Summit.
+
+### Semi truck and big rig towing on I-5
+
+I-5 through Southern Oregon is hard on big rigs. North of Grants Pass the interstate climbs toward Sunny Valley and Wolf Creek, and south of Ashland it tops out at Siskiyou Summit, the highest point on the entire interstate. Snow, ice and long downgrades put trucks in the ditch every winter. Our heavy wreckers and rotators cover I-5 from the Douglas County line to the California border, 24 hours a day.
+
+If the truck is on its side or jackknifed, it needs heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) before it can be towed. Our crews do both, so one call covers it.
+
+From our blog: why trucks jackknife (https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/), what sends a tractor-trailer onto its side (https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/), the big rig breakdown mistakes that cost hours (https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/) and driving the Siskiyou Pass in winter (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/).
 
 ### Heavy-duty services
 
@@ -1081,6 +1222,12 @@ Yes. Our heavy wreckers handle buses, box trucks, dump trucks and other commerci
 **Why are heavy-duty jobs quoted one at a time?**
 Every heavy job is different. We look at the vehicle, the load and the location first so the quote matches the work.
 
+**Do you tow semis on I-5 around the clock?**
+Yes. Our heavy wreckers and rotators run I-5 calls 24 hours a day, 7 days a week, from Grants Pass, Medford and Ashland.
+
+**My truck jackknifed or rolled over. Is that towing or recovery?**
+That's heavy recovery. Getting the rig upright and back in line comes first, then the tow. Our crews handle both, so one call covers it.
+
 ---
 
 ## About Goodfellas Towing
@@ -1089,6 +1236,26 @@ URL: https://goodfellastowing.com/about-us/
 Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/about-us.md
 
 Founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo, Goodfellas grew into three yards and a full heavy-duty fleet.
+
+### Goodfellas at a glance
+
+- Owner: Kurt Shelton, co-founder
+
+- Legal name: 2 Bros Tow LLC, doing business as Goodfellas Towing
+
+- Founded: December 6, 2016, in Grants Pass, Oregon
+
+- Hours: Open 24 hours a day, 7 days a week, at all three yards
+
+- Yards: Grants Pass (3465 Camp Joy Rd), Medford (3650 N Pacific Hwy) and Ashland (160 Lowe Rd, Ste B)
+
+- Services: emergency and flatbed towing; roadside assistance (jump starts, lockouts, fuel delivery, tire changes and winch-outs); heavy-duty towing; heavy and accident recovery; RV towing; equipment transport
+
+- Trucks: light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers and a service truck
+
+- Service area: Josephine and Jackson counties, including Grants Pass, Merlin, Rogue River, Cave Junction, Medford, Central Point, Talent and Ashland, plus I-5 from the Douglas County line over the Siskiyou Summit into Northern California
+
+- Credentials: WreckMaster-certified operators, member of the Oregon Tow Truck Association (OTTA), AAA service provider
 
 ### How it started
 
@@ -1309,6 +1476,15 @@ We'd love to hear how it went. Open the yard that helped you and tap "Write a re
 
 ---
 
+## Site Map
+
+URL: https://goodfellastowing.com/sitemap/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/sitemap.md
+
+Every page and article on goodfellastowing.com, in one place. Need a truck right now? Call any of our yards, 24/7.
+
+---
+
 ## Privacy Policy
 
 URL: https://goodfellastowing.com/privacy/
@@ -1459,6 +1635,8 @@ Contact the Oregon State Board of Towing at compliance@towboard.oregon.gov or (5
 - Oregon State Board of Towing: Complaints and investigations (https://www.oregon.gov/sbot/Pages/Complaints-and-Investigations.aspx)
 - ORS 819.190: Hearing to contest towing (https://oregon.public.law/statutes/ors_819.190)
 - ORS chapter 98: Vehicle towing (https://www.oregonlegislature.gov/bills_laws/ors/ors098.html)
+
+Need your vehicle back? Call the yard that towed it: Grants Pass (https://goodfellastowing.com/service-area/grants-pass/), Medford (https://goodfellastowing.com/service-area/medford/) or Ashland (https://goodfellastowing.com/service-area/ashland/).
 
 ---
 
@@ -1810,6 +1988,8 @@ Yes. Goodfellas recovers and hauls tractors, combines, excavators and other mach
 **Do you work jobs outside Josephine and Jackson counties?**
 Yes. Goodfellas runs heavy calls along I-5 beyond its home counties, including mutual-aid calls from other towing companies, and does long hauls anywhere.
 
+Big rig down on I-5? Our semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
+
 ---
 
 ## After a Big Rig Breaks Down: The Mistakes That Cost Hours
@@ -2023,6 +2203,8 @@ Federal securement regulations require that cargo remain contained and immovable
 #### What qualifies a towing company to handle commercial rollover recovery?
 
 Commercial rollover recovery requires heavy rotator units rated for the load, trained operators who understand uprighting sequences, and experience coordinating multi-agency scenes. A company that handles only light-duty towing lacks the equipment and the procedural knowledge for a large commercial recovery. Carriers should vet their preferred tow provider before an incident, not during one.
+
+Big rig down on I-5? Our semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 
@@ -2442,6 +2624,8 @@ If you’re not sure what your setup can handle, take the time to check. Use a s
 
 The road doesn’t care if your trailer is too heavy. But we do. And when things go wrong, our heavy recovery team is ready to roll.
 
+Big rig down on I-5? Our semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
+
 ---
 
 ## Off-Road Recovery: How We Pull Vehicles Back to Solid Ground
@@ -2834,6 +3018,8 @@ If you’re thinking about selling your home or just want to improve its appeara
 
 Let’s face it—if that old car was going to be repaired, it probably would have happened by now. Instead of letting it sit and continue to be a problem, it’s time to take action. With Grants Pass junk car removal, getting rid of it is simple, fast, and stress-free. At Goodfellas Towing, we make the junk car removal process easy by handling everything from pickup to disposal, so you don’t have to worry about a thing. Our team is reliable, experienced, and committed to helping our community clear out unwanted vehicles safely. When you’re ready to say goodbye to that junk car, we’re just a call away. Reclaim your space, eliminate a safety hazard, and improve your property all in one move. We’ll get your junk car removal done.
 
+Car won't run or roll? Our flatbed towing (https://goodfellastowing.com/services/flatbed-towing/) can winch it onto the bed and haul it where it needs to go.
+
 ---
 
 ## Winter Car Maintenance: What to Check Before It Leaves You Stranded
@@ -2926,6 +3112,8 @@ At Goodfellas Towing, we know that every minute matters. A minor breakdown or an
 
 When things go wrong on the road, and you need a quick, reliable accident recovery service, you can count on us to show up with the right tools, skilled operators, and a solid plan to keep traffic moving.
 
+Big rig down on I-5? Our semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/) and heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) crews run 24/7 out of Grants Pass, Medford and Ashland.
+
 ---
 
 ## Why Trucks Jackknife and How to Prevent It
@@ -2977,6 +3165,8 @@ Good driving habits are essential to avoiding a jackknife. Here are a few practi
 ### Our Role in Keeping the Roads Safe
 
 At Goodfellas Towing, we understand that jackknifing is a serious threat. Our team handles tractor-trailer recovery situations regularly, and we’ve seen how quickly a jackknife incident can escalate into a dangerous situation for all road users. That’s why we are committed to providing expert tractor-trailer recovery services whenever needed, ensuring that our team is prepared to handle any emergency. Whether it's a minor incident or a major tractor-trailer recovery, we act fast to clear the road and restore safety. Our goal is to minimize downtime, keep traffic flowing, and make sure every tractor-trailer recovery ends safely for everyone involved. At Goodfellas Towing, we’re dedicated to protecting the roads and the people who use them. With every tractor-trailer recovery we complete.
+
+Big rig down on I-5? Our semi truck and heavy-duty towing (https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 
