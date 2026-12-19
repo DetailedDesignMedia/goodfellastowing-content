@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk
 description: "Why holding onto a junk car costs you more than you think, and how Goodfellas tows it away so you can scrap or sell it in Grants Pass and Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-02-28
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Holding Onto a Junk Car? Here’s Why That’s a Big Mistake
@@ -54,6 +54,8 @@ If you’re thinking about selling your home or just want to improve its appeara
 ## Call Goodfellas Towing for Your Junk Car Removal
 
 Let’s face it—if that old car was going to be repaired, it probably would have happened by now. Instead of letting it sit and continue to be a problem, it’s time to take action. With Grants Passjunk car removal, getting rid of it is simple, fast, and stress-free. At Goodfellas Towing, we make the junk car removal process easy by handling everything from pickup to disposal, so you don’t have to worry about a thing. Our team is reliable, experienced, and committed to helping our community clear out unwanted vehicles safely. When you’re ready to say goodbye to that junk car, we’re just a call away. Reclaim your space, eliminate a safety hazard, and improve your property all in one move. We’ll get your junk car removal done.
+
+Car won’t run or roll? Our [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/) can winch it onto the bed and haul it where it needs to go.
 
 ---
 

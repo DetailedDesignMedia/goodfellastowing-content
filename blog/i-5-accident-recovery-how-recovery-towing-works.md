@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/i-5-accident-recovery-how-recovery-towing-work
 description: "How recovery towing works for light and heavy vehicles, from clearing lanes to handling cargo and working with first responders."
 author: Goodfellas Towing
 date_published: 2024-10-14
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 ---
 
 # How Recovery Towing Works
@@ -46,6 +46,8 @@ Accident recovery isn’t a solo job. Recovery teams often coordinate with polic
 At Goodfellas Towing, we know that every minute matters. A minor breakdown or an overturned semi can throw traffic into chaos. That’s why our team can handle light and heavy-duty recovery, ready to tackle anything from a simple tow to a complex situation with spilled cargo. Our accident recovery team is always on standby, no matter the time of day or the severity of the incident. Efficient accident recovery demands speed and precision to prevent accidents from triggering backups or follow-on crashes.
 
 When things go wrong on the road, and you need a quick, reliable accident recovery service, you can count on us to show up with the right tools, skilled operators, and a solid plan to keep traffic moving.
+
+Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellastowing.com/heavy-towing/) and [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 

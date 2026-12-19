@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/i-5-heavy-recovery-know-your-limits-why-towing
 description: "Why towing over your capacity is dangerous, the warning signs of an overloaded tow, and how heavy recovery jobs are handled."
 author: Goodfellas Towing
 date_published: 2025-09-27
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 ---
 
 # Know Your Limits: Why Towing Capacity Isn’t Just a Number
@@ -65,6 +65,8 @@ At Goodfellas Towing, heavy recovery is something we handle frequently. And we�
 If you’re not sure what your setup can handle, take the time to check. Use a scale, do the math, ask for help. And if you’ve already learned the hard way, don’t worry. We’re ready to bring you back from the breakdown—without judgment, just experience.
 
 The road doesn’t care if your trailer is too heavy. But we do. And when things go wrong, our heavy recovery team is ready to roll.
+
+Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 

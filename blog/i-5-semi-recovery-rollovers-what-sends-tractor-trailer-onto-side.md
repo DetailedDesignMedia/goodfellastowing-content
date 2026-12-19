@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor
 description: "What causes tractor-trailer rollovers, from grades and braking to load problems and overcorrection, and how to prevent them."
 author: Goodfellas Towing
 date_published: 2026-03-28
-last_updated: 2026-12-15
+last_updated: 2026-12-19
 ---
 
 # Rollovers: What Sends a Tractor-Trailer Onto Its Side
@@ -80,6 +80,8 @@ Federal securement regulations require that cargo remain contained and immovable
 ### What qualifies a towing company to handle commercial rollover recovery?
 
 Commercial rollover recovery requires heavy rotator units rated for the load, trained operators who understand uprighting sequences, and experience coordinating multi-agency scenes. A company that handles only light-duty towing lacks the equipment and the procedural knowledge for a large commercial recovery. Carriers should vet their preferred tow provider before an incident, not during one.
+
+Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 

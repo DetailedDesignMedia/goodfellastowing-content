@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackkn
 description: "Why semi trucks jackknife, how drivers can help prevent it, and how Goodfellas recovers jackknifed tractor-trailers on I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2024-09-11
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Why Trucks Jackknife and How to Prevent It
@@ -56,6 +56,8 @@ Good driving habits are essential to avoiding a jackknife. Here are a few practi
 ## Our Role in Keeping the Roads Safe
 
 At Goodfellas Towing, we understand that jackknifing is a serious threat. Our team handles tractor-trailer recovery situations regularly, and we’ve seen how quickly a jackknife incident can escalate into a dangerous situation for all road users. That’s why we are committed to providing expert tractor-trailer recovery services whenever needed, ensuring that our team is prepared to handle any emergency. Whether it’s a minor incident or a major tractor-trailer recovery, we act fast to clear the road and restore safety. Our goal is to minimize downtime, keep traffic flowing, and make sure every tractor-trailer recovery ends safely for everyone involved. At Goodfellas Towing, we’re dedicated to protecting the roads and the people who use them. With every tractor-trailer recovery we complete.
+
+Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 

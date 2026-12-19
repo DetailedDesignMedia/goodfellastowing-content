@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-bac
 description: "Towed in Grants Pass, Medford or Ashland? Oregon's 2026 towing rules, your rights, what to bring to the yard, and how to contest a tow."
 author: Goodfellas Towing
 date_published: 2026-12-16
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Car Towed or Impounded in Southern Oregon? How to Get It Back (2026 Rules)
@@ -81,6 +81,8 @@ Contact the Oregon State Board of Towing at compliance@towboard.oregon.gov or (5
 - [Oregon State Board of Towing: Complaints and investigations](https://www.oregon.gov/sbot/Pages/Complaints-and-Investigations.aspx)
 - [ORS 819.190: Hearing to contest towing](https://oregon.public.law/statutes/ors_819.190)
 - [ORS chapter 98: Vehicle towing](https://www.oregonlegislature.gov/bills_laws/ors/ors098.html)
+
+Need your vehicle back? Call the yard that towed it: [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/), [Medford](https://goodfellastowing.com/service-area/medford/) or [Ashland](https://goodfellastowing.com/service-area/ashland/).
 
 ---
 

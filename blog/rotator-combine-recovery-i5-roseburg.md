@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/
 description: "In December 2026 a combine harvester ended up on its side in a lane of I-5 near Roseburg. How a rotator lifted it, and why rotators exist."
 author: Goodfellas Towing
 date_published: 2026-12-16
-last_updated: 2026-12-16
+last_updated: 2026-12-19
 ---
 
 # Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery
@@ -83,6 +83,8 @@ Yes. Goodfellas recovers and hauls tractors, combines, excavators and other mach
 ### Do you work jobs outside Josephine and Jackson counties?
 
 Yes. Goodfellas runs heavy calls along I-5 beyond its home counties, including mutual-aid calls from other towing companies, and does long hauls anywhere.
+
+Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellastowing.com/heavy-towing/) crews run 24/7 out of Grants Pass, Medford and Ashland.
 
 ---
 
