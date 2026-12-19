@@ -22,7 +22,7 @@ Central Point sits just north of Medford along I-5, with the county fairgrounds,
 - Car and pickup towing around Central Point
 - Roadside help: jump starts, lockouts, fuel and tires
 - Heavy towing and recovery for trucks on I-5
-- Calls out toward White City, Sams Valley and Gold Hill
+- Calls out toward [White City](https://goodfellastowing.com/service-area/white-city/), Sams Valley and Gold Hill
 
 ## Guides on this topic
 
@@ -62,6 +62,7 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Rotator Service](https://goodfellastowing.com/services/rotator-service/): Rotator lifts for rollovers, embankments and tight spots, from all three yards.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.

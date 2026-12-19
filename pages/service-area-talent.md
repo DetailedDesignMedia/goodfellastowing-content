@@ -3,7 +3,7 @@ title: "Towing in Talent, OR | Roadside Assistance"
 url: https://goodfellastowing.com/service-area/talent/
 description: "Towing and roadside assistance in Talent, OR, plus Phoenix and the Hwy 99 corridor. Goodfellas Towing from nearby Ashland, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Talent, OR
@@ -17,7 +17,7 @@ Towing and roadside help in Talent and Phoenix, just up the road from our Ashlan
 
 ## Right up the road
 
-Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes from our Lowe Road yard. That makes Talent and nearby Phoenix some of the quickest calls we run.
+Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes from our Lowe Road yard. That makes Talent and nearby [Phoenix](https://goodfellastowing.com/service-area/phoenix/) some of the quickest calls we run.
 
 - Towing to your mechanic in Talent, Phoenix, Ashland or Medford
 - Jump starts, lockouts, fuel delivery and tire changes
@@ -51,11 +51,13 @@ Yes, for cars, pickups, RVs and big rigs. If the battery won’t hold a charge, 
 Yes. Our heavy wreckers and rotators cover the I-5 corridor through the south valley.
 
 ## Services in Talent
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Rotator Service](https://goodfellastowing.com/services/rotator-service/): Rotator lifts for rollovers, embankments and tight spots, from all three yards.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.

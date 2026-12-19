@@ -17,7 +17,7 @@ Rollovers, jackknifes and trucks off the road. Rotators, air bags and a crew tha
 
 ## When it’s on its side, in a ditch or down a bank
 
-Heavy recovery takes the right equipment and people who’ve done it many times. Goodfellas runs rotators, heavy wreckers and air bag systems, and local fire departments and police agencies call us when they need a big recovery done right.
+Heavy recovery takes the right equipment and people who’ve done it many times. Goodfellas runs [rotators](https://goodfellastowing.com/services/rotator-service/), heavy wreckers and air bag systems, and local fire departments and police agencies call us when they need a big recovery done right.
 
 ## What we recover
 
@@ -81,10 +81,9 @@ Yes. All of our operators are WreckMaster certified, and Goodfellas is a member 
 Each one is quoted on its own. Some take one wrecker and a couple of hours; a loaded rollover can take several trucks and a full crew.
 
 ## Other ways we can help
-
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
+- [Rotator Service](https://goodfellastowing.com/services/rotator-service/): Rotator lifts for rollovers, embankments and tight spots, from all three yards.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
-- [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 
 ---
 

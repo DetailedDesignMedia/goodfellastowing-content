@@ -25,7 +25,7 @@ Breakdowns and wrecks don’t wait for business hours. Our Medford crew answers 
 
 ## All of Medford, around the clock
 
-Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast and Hwy 238 out toward Jacksonville. Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
+Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater Lake Highway (Hwy 62) running northeast toward [White City](https://goodfellastowing.com/service-area/white-city/) and [Eagle Point](https://goodfellastowing.com/service-area/eagle-point/), and Hwy 238 out toward [Jacksonville](https://goodfellastowing.com/service-area/jacksonville/). Our Medford crew covers all of it, with backup from our Ashland and Grants Pass yards.
 
 - Breakdown and accident towing on I-5, Hwy 62 and Hwy 99
 - Flatbed towing to dealers and body shops around town
@@ -78,6 +78,7 @@ Call 911 first if anyone is hurt, then call us. Our crews work alongside the Ore
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Rotator Service](https://goodfellastowing.com/services/rotator-service/): Rotator lifts for rollovers, embankments and tight spots, from all three yards.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.

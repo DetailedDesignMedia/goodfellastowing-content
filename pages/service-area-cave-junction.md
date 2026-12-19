@@ -3,7 +3,7 @@ title: "Towing in Cave Junction, OR | Illinois Valley"
 url: https://goodfellastowing.com/service-area/cave-junction/
 description: "Towing, roadside help and heavy recovery in Cave Junction, OR and the Illinois Valley along US-199. Goodfellas Towing, 24/7. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Cave Junction, OR
@@ -58,6 +58,7 @@ Yes. Our heavy wreckers handle trucks headed to and from the coast on the Redwoo
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
+- [Rotator Service](https://goodfellastowing.com/services/rotator-service/): Rotator lifts for rollovers, embankments and tight spots, from all three yards.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.
