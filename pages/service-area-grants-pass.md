@@ -3,7 +3,7 @@ title: "24/7 Towing in Grants Pass, OR"
 url: https://goodfellastowing.com/service-area/grants-pass/
 description: "Goodfellas Towing in Grants Pass, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3465 Camp Joy Rd. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Grants Pass, OR
@@ -29,6 +29,12 @@ From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the s
 - Recoveries off rural roads, boat ramps and riverbanks along the Rogue
 
 The yard is also where we store vehicles after a tow. Call ahead before picking up so we can have yours ready.
+
+## Guides on this topic
+
+- [Leave It to the Pros: 3 Reasons Not to Tow Your Own Car](https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/)
+- [Stacking Smarter: How We Move More Trucks in Fewer Trips](https://goodfellastowing.com/grants-pass-truck-decking/)
+- [Winter Car Maintenance: What to Check Before It Leaves You Stranded](https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/)
 
 ## Common questions
 
@@ -57,6 +63,7 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 Yes. Our heavy wreckers and rotators work out of Grants Pass and handle loaded semis, buses and motorhomes.
 
 ## Services in Grants Pass
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

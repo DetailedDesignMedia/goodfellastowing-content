@@ -3,7 +3,7 @@ title: "Towing in Central Point, OR | Light & Heavy-Duty"
 url: https://goodfellastowing.com/service-area/central-point/
 description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Central Point, OR
@@ -23,6 +23,11 @@ Central Point sits just north of Medford along I-5, with the county fairgrounds,
 - Roadside help: jump starts, lockouts, fuel and tires
 - Heavy towing and recovery for trucks on I-5
 - Calls out toward White City, Sams Valley and Gold Hill
+
+## Guides on this topic
+
+- [Flatbed Towing 101](https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+- [Donut Tires: Temporary Lifesavers, Not Long-Term Solutions](https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/)
 
 ## Common questions
 
@@ -51,6 +56,7 @@ Yes. We tow cars, pickups, trailers and RVs from event lots. Tell dispatch which
 Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
 
 ## Services in Central Point
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

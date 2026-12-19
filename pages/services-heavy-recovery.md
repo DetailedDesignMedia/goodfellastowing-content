@@ -3,7 +3,7 @@ title: "Heavy Recovery: Rollovers & Off-Road, Oregon"
 url: https://goodfellastowing.com/services/heavy-recovery/
 description: "Heavy-duty recovery in Southern Oregon: rollovers, jackknifes, off-road and ditch recoveries for semis, RVs and equipment. Rotators and air bags, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Heavy Recovery
@@ -44,6 +44,12 @@ A loaded frozen-salmon semi that left I-5 near milepost 66 in Hugo, pulled out o
 
 A good recovery doesn’t just get the truck back on its wheels. We plan the lift to limit damage to the vehicle and whatever it’s carrying. When loads need to come off first, we can transfer them, and our [accident recovery](https://goodfellastowing.com/services/accident-recovery/) work includes cleaning up the scene so the road can reopen.
 
+## Guides on this topic
+
+- [Loaded Paper Trailer Recovered on I-5 at Rogue River](https://goodfellastowing.com/heavy-recovery-rogue-river-or/)
+- [Burning Rollover on I-5 Near Glendale: A 14-Hour Recovery](https://goodfellastowing.com/glendale-heavy-towing-i5-nb/)
+- [Combine on Its Side on I-5 Near Roseburg: A Rotator Recovery](https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/)
+
 ## Common questions
 
 ### Do you use air bags or a rotator?
@@ -75,6 +81,7 @@ Yes. All of our operators are WreckMaster certified, and Goodfellas is a member 
 Each one is quoted on its own. Some take one wrecker and a couple of hours; a loaded rollover can take several trucks and a full crew.
 
 ## Other ways we can help
+
 - [Heavy-Duty Towing](https://goodfellastowing.com/heavy-towing/): Semis, buses, dump trucks and box trucks with heavy wreckers.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.

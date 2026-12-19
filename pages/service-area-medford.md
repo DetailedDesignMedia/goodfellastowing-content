@@ -33,6 +33,10 @@ Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater La
 - Heavy towing for commercial trucks, buses and RVs
 - Private property towing for businesses and apartment complexes
 
+## Guides on this topic
+
+- [Goodfellas Towing Now Has a Medford Yard on North Pacific Highway](https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/)
+
 ## Common questions
 
 ### Which Goodfellas yard serves Medford?
@@ -59,7 +63,16 @@ Yes. We run Hwy 62 out of Medford and Hwy 238 out toward Jacksonville.
 
 Yes. They go on a flatbed with all four wheels off the ground, so nothing turns that shouldn’t.
 
+### Is your Medford towing really 24 hours?
+
+Yes. Our Medford crew runs emergency towing and roadside calls 24 hours a day, 7 days a week.
+
+### Who do I call after an accident on I-5 in Medford?
+
+Call 911 first if anyone is hurt, then call us. Our crews work alongside the Oregon State Police and local fire departments at crash scenes.
+
 ## Services in Medford
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

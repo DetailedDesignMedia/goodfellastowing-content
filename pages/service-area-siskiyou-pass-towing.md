@@ -3,7 +3,7 @@ title: "Siskiyou Pass Towing on I-5, Exits 1–19"
 url: https://goodfellastowing.com/service-area/siskiyou-pass-towing/
 description: "Towing and recovery on I-5 over the Siskiyou Pass, Exits 1–19 and into Northern California. Cars, RVs and semis, flatbeds to rotators. 24/7 from Ashland."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Siskiyou Pass Towing
@@ -36,6 +36,7 @@ The Siskiyou Summit is the highest point on I-5, at 4,310 feet, and it sees snow
 That lets us send the right truck the first time.
 
 ## What we handle on the pass
+
 - [Emergency towing](https://goodfellastowing.com/services/emergency-towing/) and [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/) for cars, pickups and AWD vehicles
 - [Winch-outs](https://goodfellastowing.com/services/roadside-assistance/winch-out/) for vehicles that slid off into snow or a ditch
 - [Roadside help](https://goodfellastowing.com/services/roadside-assistance/): jump starts, tire changes, fuel delivery and lockouts
@@ -50,6 +51,11 @@ We run calls over the Siskiyous into Northern California as well as up and down 
 ## Winter on the Siskiyous
 
 Chain and traction-tire rules change with the weather, and the pass can close in a storm. Check TripCheck.com or dial 511 before you go over. Our [Siskiyou Pass winter driving guide](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers chains, what to carry and what to do if you break down, and here’s why you should [move over for tow trucks](https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) on the shoulder.
+
+## Guides on this topic
+
+- [Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/)
+- [Car Carrier Stranded Two Days on I-5, Towed in Two Hours](https://goodfellastowing.com/heavy-tow-truck-yreka-ca/)
 
 ## Common questions
 
@@ -78,6 +84,7 @@ It depends on the vehicle, the distance and the job. Dispatch quotes you before 
 Yes. AAA members can request Goodfellas through AAA. Anyone else can call us directly at [(458) 212-0831](tel:+14582120831).
 
 ## Other ways we can help
+
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

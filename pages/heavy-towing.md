@@ -1,9 +1,9 @@
 ---
-title: "Heavy-Duty Towing on I-5 | Semi & Bus Towing"
+title: "Semi Truck & Heavy-Duty Towing on I-5"
 url: https://goodfellastowing.com/heavy-towing/
 description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Heavy-Duty Towing
@@ -18,6 +18,14 @@ Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified op
 ## Keep your downtime down
 
 When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and rotators out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit.
+
+## Semi truck and big rig towing on I-5
+
+I-5 through Southern Oregon is hard on big rigs. North of Grants Pass the interstate climbs toward Sunny Valley and Wolf Creek, and south of Ashland it tops out at Siskiyou Summit, the highest point on the entire interstate. Snow, ice and long downgrades put trucks in the ditch every winter. Our heavy wreckers and rotators cover I-5 from the Douglas County line to the California border, 24 hours a day.
+
+If the truck is on its side or jackknifed, it needs [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) before it can be towed. Our crews do both, so one call covers it.
+
+From our blog: [why trucks jackknife](https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/), [what sends a tractor-trailer onto its side](https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/), [the big rig breakdown mistakes that cost hours](https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/) and [driving the Siskiyou Pass in winter](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/).
 
 ## Heavy-duty services
 
@@ -83,7 +91,16 @@ Yes. Our heavy wreckers handle buses, box trucks, dump trucks and other commerci
 
 Every heavy job is different. We look at the vehicle, the load and the location first so the quote matches the work.
 
+### Do you tow semis on I-5 around the clock?
+
+Yes. Our heavy wreckers and rotators run I-5 calls 24 hours a day, 7 days a week, from Grants Pass, Medford and Ashland.
+
+### My truck jackknifed or rolled over. Is that towing or recovery?
+
+That’s heavy recovery. Getting the rig upright and back in line comes first, then the tow. Our crews handle both, so one call covers it.
+
 ## Other ways we can help
+
 - [Heavy Recovery](https://goodfellastowing.com/services/heavy-recovery/): Rollovers, ditches and off-road recoveries across the Rogue Valley.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.

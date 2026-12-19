@@ -3,7 +3,7 @@ title: "Towing in Merlin, OR | Roadside & Recovery"
 url: https://goodfellastowing.com/service-area/merlin/
 description: "Towing, roadside help and off-road recovery in Merlin, OR and along the Merlin-Galice Road. Goodfellas Towing, minutes away in Grants Pass. 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Merlin, OR
@@ -26,6 +26,10 @@ The Merlin-Galice Road leads to some of the best rafting and fishing on the Rogu
 - Winch-outs from soft shoulders and forest roads
 - Trailer and boat-launch recoveries
 - Towing and roadside help around Merlin and Hugo
+
+## Guides on this topic
+
+- [Frozen-Salmon Semi Recovered From an I-5 Ditch Near Hugo](https://goodfellastowing.com/semi-towing-company-hugo-or/)
 
 ## Common questions
 
@@ -54,6 +58,7 @@ Yes. Hugo, Merlin and the I-5 stretch north of Grants Pass are all covered from 
 Yes. We tow motorhomes and travel trailers, and can winch them out of soft ground first if needed.
 
 ## Services in Merlin
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.

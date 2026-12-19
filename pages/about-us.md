@@ -1,9 +1,9 @@
 ---
-title: "About Goodfellas Towing | Grants Pass & Ashland, Oregon"
+title: "About Goodfellas Towing | Grants Pass, Medford & Ashland, OR"
 url: https://goodfellastowing.com/about-us/
 description: "Goodfellas Towing was founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo. Today three yards serve Southern Oregon 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # About Goodfellas Towing
@@ -14,6 +14,18 @@ Founded in Grants Pass in 2016 by Kurt Shelton and his brother Tom Palazzolo, Go
 [Ashland yard (458) 212-0831](tel:+14582120831)
 
 ![Two Goodfellas heavy wreckers parked with their amber lights on](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/two-heavy-wreckers-1200.webp)
+
+## Goodfellas at a glance
+
+- **Owner:** Kurt Shelton, co-founder
+- **Legal name:** 2 Bros Tow LLC, doing business as Goodfellas Towing
+- **Founded:** December 6, 2016, in Grants Pass, Oregon
+- **Hours:** Open 24 hours a day, 7 days a week, at all three yards
+- **Yards:** Grants Pass (3465 Camp Joy Rd), Medford (3650 N Pacific Hwy) and Ashland (160 Lowe Rd, Ste B)
+- **Services:** emergency and flatbed towing; roadside assistance (jump starts, lockouts, fuel delivery, tire changes and winch-outs); heavy-duty towing; heavy and accident recovery; RV towing; equipment transport
+- **Trucks:** light-duty wreckers, six flatbeds, three heavy wreckers, rotators, lowboy and Landoll trailers and a service truck
+- **Service area:** Josephine and Jackson counties, including Grants Pass, Merlin, Rogue River, Cave Junction, Medford, Central Point, Talent and Ashland, plus I-5 from the Douglas County line over the Siskiyou Summit into Northern California
+- **Credentials:** WreckMaster-certified operators, member of the Oregon Tow Truck Association (OTTA), AAA service provider
 
 ## How it started
 

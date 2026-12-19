@@ -3,7 +3,7 @@ title: "Flatbed Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/flatbed-towing/
 description: "Flatbed towing in Grants Pass, Ashland and Southern Oregon for AWD cars, EVs, classics, motorcycles and damaged vehicles. Six flatbeds, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Flatbed Towing
@@ -42,6 +42,11 @@ On a flatbed, your whole vehicle rides on the truck bed instead of rolling on it
 ## More than breakdowns
 
 Dealers, auctions and private sellers use our flatbeds to move cars that run fine. We also haul side-by-sides, small equipment and project cars that don’t roll. For bigger loads, our lowboy and Landoll trailers move heavy equipment and sea containers. See [equipment transport](https://goodfellastowing.com/services/equipment-transport/).
+
+## Guides on this topic
+
+- [Flatbed Towing 101](https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+- [EV Break Down? Here’s How We Tow It Safely](https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/)
 
 ## Common questions
 
@@ -86,6 +91,7 @@ Yes. Motorcycles ride on a flatbed so they’re secured upright and protected.
 Yes. A flatbed keeps low cars and classics off the road surface, and our drivers load them carefully.
 
 ## Other ways we can help
+
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.

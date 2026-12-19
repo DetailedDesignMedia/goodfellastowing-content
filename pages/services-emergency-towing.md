@@ -3,7 +3,7 @@ title: "24/7 Emergency Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/emergency-towing/
 description: "24/7 emergency towing in Grants Pass, Ashland and Southern Oregon. Flatbed and wheel-lift tows for cars, pickups, motorcycles and more. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Emergency Towing
@@ -49,6 +49,12 @@ Once the truck arrives, your driver will walk you through the tow, load your veh
 
 Many of our emergency calls come from I-5, from the Douglas County line south over the Siskiyou Summit. On the interstate, pull as far onto the shoulder as you can, keep your hazards on and give dispatch the nearest mile marker or exit. In winter the pass can require chains or traction tires, and our [Siskiyou Pass winter guide](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/) covers what to expect. Oregon’s [Move Over law](https://goodfellastowing.com/oregon-move-over-law-tow-trucks/) also requires drivers to move over or slow down for tow trucks working the shoulder.
 
+## Guides on this topic
+
+- [After Dark: The Realities of Towing at Night](https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/)
+- [How to Deal With a Highway Accident](https://goodfellastowing.com/how-deal-with-highway-accidents/)
+- [Clearance Issues: Towing in Tight Spaces](https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/)
+
 ## Common questions
 
 ### How fast can you get here?
@@ -84,6 +90,7 @@ Card, cash, EFS, Comdata, Zelle or Cash App. Impound releases are cash only.
 Where you are (a mile marker, exit, cross street or address), what you’re driving, what happened, where you want it to go, and whether it’s in a traffic lane. That’s how we send the right truck the first time.
 
 ## Other ways we can help
+
 - [Flatbed Towing](https://goodfellastowing.com/services/flatbed-towing/): All four wheels off the road for AWD, low cars, classics and EVs.
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
