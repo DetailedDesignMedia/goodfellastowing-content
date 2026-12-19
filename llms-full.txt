@@ -185,6 +185,10 @@ If the keys are lost rather than locked inside, we can tow the vehicle to a deal
 
 Lockout help runs 24/7 from all three yards, covering Grants Pass, Medford, Ashland and the towns in between.
 
+### Guides on this topic
+
+- Locked Your Keys in the Car? What to Do (and What Not to Try) (https://goodfellastowing.com/locked-keys-in-car-what-to-do/)
+
 ### Common questions
 
 **Will opening my car damage it?**
@@ -225,6 +229,10 @@ Cold mornings, a dome light left on, or a battery that's simply at the end of it
 
 Sometimes a jump gets you going but the car dies again a few miles later. That usually points to a bad alternator or a battery that won't hold a charge. If that happens, we can tow you straight to your mechanic so you're not stranded twice.
 
+### Guides on this topic
+
+- Dead Battery: Jump Start or Tow? (https://goodfellastowing.com/dead-battery-jump-start-or-tow/)
+
 ### Common questions
 
 **Can you jump-start a semi or a diesel pickup?**
@@ -259,6 +267,10 @@ Ran out of gas or diesel? We bring enough fuel to get you to the nearest station
 Southern Oregon has long stretches between gas stations, especially on US-199, Hwy 238 and the back roads. If you run dry, don't walk the shoulder with a gas can. Call Goodfellas and we'll bring enough gas or diesel to get you to the nearest station.
 
 Tell dispatch whether you need gasoline or diesel when you call. If your vehicle won't restart after fueling, we can tow it to your mechanic.
+
+### Guides on this topic
+
+- Ran Out of Gas? What to Do Until Fuel Arrives (https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
 
 ### Common questions
 
@@ -323,6 +335,10 @@ Stuck in snow, mud, sand or a ditch? We pull you out without making it worse.
 Icy mornings on the Siskiyous, muddy forest roads, a soft shoulder that gave way. When your wheels are just spinning, a winch-out is usually the fastest fix. Our drivers set up rigging so your vehicle comes out straight, without extra damage to the bumper, frame or suspension.
 
 If you're stuck farther off the road, or the vehicle is a heavy truck, RV or trailer, our heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) crew has the bigger equipment for the job.
+
+### Guides on this topic
+
+- Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out (https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/)
 
 ### Common questions
 
@@ -639,7 +655,7 @@ A trailer with a deck that sits low to the ground, so tall, heavy machinery can 
 Yes. Call with the container size, where it is and where it's going, and dispatch will quote it.
 
 **Do you haul long distance?**
-Yes, anywhere. Call with the pickup and drop-off locations and we'll quote the trip.
+Yes, anywhere. Call with the pickup and drop-off locations and we'll quote the trip. See our long-distance towing (https://goodfellastowing.com/services/long-distance-towing/) page.
 
 **Can you move a side-by-side, ATV or UTV?**
 Yes. We haul side-by-sides, ATVs and UTVs on our flatbeds.
@@ -715,6 +731,72 @@ Yes. Other towing companies, police and fire agencies call us when a job needs a
 
 ---
 
+## Long-Distance Towing
+
+URL: https://goodfellastowing.com/services/long-distance-towing/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/services-long-distance-towing.md
+
+Long-distance towing and vehicle hauling from Grants Pass, Medford and Ashland to anywhere you need it to go.
+
+### Towing past the city limits
+
+Goodfellas does long hauls as well as local tows. Whether your car broke down on a road trip, you bought a vehicle out of town or you're moving equipment across the state, we'll haul it from Grants Pass, Medford or Ashland to wherever it needs to go.
+
+### What we haul
+
+- Cars, pickups and SUVs on a flatbed, with all four wheels off the road
+
+- Classics, low cars, AWD vehicles and EVs
+
+- RVs, travel trailers and campers
+
+- Equipment, side-by-sides and work trucks on lowboy and Landoll trailers
+
+- Semis and buses with our heavy wreckers
+
+### How to get a quote
+
+Call any of our yards, or use the quote form (https://goodfellastowing.com/get-a-quote/). Tell us:
+
+- Where the vehicle is now, and where it's going
+
+- Year, make and model, or what the equipment is and roughly what it weighs
+
+- Whether it runs, rolls and steers
+
+- When you need it picked up and delivered
+
+Long-distance trips are quoted per trip, so you know the price before we load up.
+
+### Why a flatbed for long trips
+
+On a long haul, a flatbed keeps every wheel off the road, so no miles go on your vehicle and nothing in the drivetrain turns. Read more on our flatbed towing (https://goodfellastowing.com/services/flatbed-towing/) page.
+
+### Guides on this topic
+
+- Flatbed Towing 101 (https://goodfellastowing.com/gold-hill-flatbed-towing-101/)
+
+- Stacking Smarter: How We Move More Trucks in Fewer Trips (https://goodfellastowing.com/grants-pass-truck-decking/)
+
+### Common questions
+
+**Do you tow long distance?**
+Yes, anywhere. Call with the pickup and drop-off locations and we'll quote the trip.
+
+**Can you tow out of state?**
+Yes. Tell dispatch where the vehicle is going and we'll quote it.
+
+**How is long-distance towing priced?**
+Each trip is quoted on its own, based on the distance, the vehicle and the pickup and drop-off.
+
+**Can you haul a car I bought from another town?**
+Yes. Give us the seller's address and when the car is ready, and we'll pick it up and bring it to you.
+
+**Do you haul equipment and RVs long distance?**
+Yes. We run lowboy and Landoll trailers for equipment, and tow RVs and trailers. Tell dispatch what it is and roughly what it weighs.
+
+---
+
 ## Service Area
 
 URL: https://goodfellastowing.com/service-area/
@@ -728,7 +810,7 @@ Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end 
 
 - I-5: from the Douglas County line south through Grants Pass, Rogue River, Central Point, Medford and Ashland, over the Siskiyou Summit and into Northern California. All three yards.
 
-- US-199 (Redwood Highway): Grants Pass through Selma, Kerby, Cave Junction and O'Brien toward the state line. Grants Pass yard.
+- US-199 (Redwood Highway): Grants Pass through Selma, Kerby (https://goodfellastowing.com/service-area/selma/), Cave Junction and O'Brien toward the state line. Grants Pass yard.
 
 - Hwy 238: out toward Murphy, Williams, the Applegate and Jacksonville. Grants Pass and Medford yards.
 
@@ -755,7 +837,7 @@ Goodfellas got its start in Grants Pass, where the company was founded in Decemb
 
 ### Where we run from here
 
-From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the stretch of interstate north toward Wolf Creek and Sunny Valley. We also run southwest down US-199 through the Illinois Valley and out Hwy 238 toward Murphy, Williams and the Applegate.
+From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the stretch of interstate north toward Wolf Creek and Sunny Valley. We also run southwest down US-199 through the Illinois Valley and out Hwy 238 toward Murphy, Williams and the Applegate (https://goodfellastowing.com/service-area/williams/).
 
 - Breakdowns and accidents on I-5 and US-199
 
@@ -895,7 +977,7 @@ Towing and recovery in Cave Junction and the Illinois Valley, along US-199 from 
 
 ### The Illinois Valley and US-199
 
-Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwood Highway. It's a long, winding road with few services, and a breakdown out there can leave you a long way from help. Our Grants Pass trucks run US-199 regularly, through Selma, Kerby, Cave Junction and O'Brien toward the state line.
+Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwood Highway. It's a long, winding road with few services, and a breakdown out there can leave you a long way from help. Our Grants Pass trucks run US-199 regularly, through Selma, Kerby (https://goodfellastowing.com/service-area/selma/), Cave Junction and O'Brien toward the state line.
 
 - Towing to Grants Pass shops or anywhere you choose
 - Roadside help: fuel delivery, jump starts and tire changes
@@ -903,6 +985,12 @@ Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwoo
 - Winch-outs and recoveries off rural and forest roads
 
 Visiting the Oregon Caves or camping in the Siskiyous? Save our number before you lose cell signal: (541) 660-4266 (tel:+15416604266).
+
+### Guides on this topic
+
+- Ran Out of Gas? What to Do Until Fuel Arrives (https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
+
+- Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out (https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/)
 
 ### Common questions
 
@@ -1048,6 +1136,12 @@ Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes
 - Jump starts, lockouts, fuel delivery and tire changes
 - Winch-outs up Wagner Creek Road and the back roads
 - Heavy towing on the I-5 corridor
+
+### Guides on this topic
+
+- Dead Battery: Jump Start or Tow? (https://goodfellastowing.com/dead-battery-jump-start-or-tow/)
+
+- Locked Your Keys in the Car? What to Do (and What Not to Try) (https://goodfellastowing.com/locked-keys-in-car-what-to-do/)
 
 ### Common questions
 
@@ -1306,6 +1400,104 @@ Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 **Is this Phoenix, Arizona?**
 No. We're in Phoenix, Oregon, in Jackson County. We don't tow in Arizona.
+
+---
+
+## Towing in Williams, Murphy & Applegate, OR
+
+URL: https://goodfellastowing.com/service-area/williams/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-williams.md
+
+Towing, roadside help and recovery in Williams, Murphy and the Applegate Valley, from our Grants Pass yard.
+
+### Williams, Murphy and Hwy 238
+
+Murphy sits just south of Grants Pass where Hwy 238 meets Williams Highway. From there, Hwy 238 runs east through the Applegate Valley and Williams Highway heads south into the Williams valley. Our Grants Pass yard on Camp Joy Road covers all of it. Call (541) 660-4266 (tel:+15416604266) any time, day or night.
+
+### Country roads, long driveways
+
+Out here the calls are often on narrow county roads, gravel driveways and steep grades, with farm trucks, trailers and equipment as well as cars. Rain and winter weather send vehicles off soft shoulders, so our crew does winch-outs and recoveries as well as tows.
+
+- Towing to shops in Grants Pass or anywhere you choose
+- Jump starts, lockouts, fuel delivery and tire changes
+- Winch-outs from ditches, mud and soft shoulders
+- Trailer, RV and equipment towing
+
+Cell signal can be spotty in the hills. Save our number before you head out: (541) 660-4266 (tel:+15416604266).
+
+### Guides on this topic
+
+- Ran Out of Gas? What to Do Until Fuel Arrives (https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
+
+- Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out (https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/)
+
+### Common questions
+
+**How fast can you get to Williams or Murphy?**
+Our Grants Pass yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Do you go out Hwy 238 through the Applegate?**
+Yes. Our Grants Pass and Medford yards both run Hwy 238.
+
+**I slid off a gravel road. Can you pull me out?**
+Yes. Winch-outs are a big part of our work on rural roads. If the vehicle can be driven afterward, you can be on your way.
+
+**Can you tow a trailer or farm equipment?**
+Yes. Tell dispatch what it is and how much it weighs, and we'll send the right truck or trailer.
+
+**Which yard serves Williams and Murphy?**
+Our Grants Pass yard on Camp Joy Road. Any of our numbers gets you a truck.
+
+**Are you open 24/7 out here?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+---
+
+## Towing in Selma & Kerby, OR
+
+URL: https://goodfellastowing.com/service-area/selma/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-selma.md
+
+Towing and roadside help in Selma, Kerby and along US-199 through Wilderville and Wonder, from our Grants Pass yard.
+
+### Selma, Kerby and US-199
+
+Selma and Kerby sit on US-199, the Redwood Highway, between Grants Pass and Cave Junction. Our Grants Pass trucks run this road every day, through Wilderville, Wonder, Selma and Kerby. Call (541) 660-4266 (tel:+15416604266) any time, day or night.
+
+### A long road with few services
+
+US-199 winds through the Illinois Valley with long stretches between gas stations and shops. A breakdown out here can leave you a long way from help, so tell dispatch the nearest mile marker or landmark and we'll get a truck headed your way.
+
+- Towing to Grants Pass or Cave Junction shops, or anywhere you choose
+- Fuel delivery, jump starts, lockouts and tire changes
+- Winch-outs from soft shoulders and back roads
+- Heavy towing for trucks headed to and from the coast
+
+### Guides on this topic
+
+- Ran Out of Gas? What to Do Until Fuel Arrives (https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)
+
+- Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out (https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/)
+
+### Common questions
+
+**How fast can you get to Selma or Kerby?**
+Our Grants Pass yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
+
+**Do you cover Wilderville and Wonder?**
+Yes. Our Grants Pass trucks run all of US-199 from Grants Pass through Selma, Kerby and Cave Junction.
+
+**I ran out of gas on US-199. Can you bring fuel?**
+Yes. We bring enough fuel to get you to the next station.
+
+**Can you tow my car to a shop in Grants Pass?**
+Yes. We'll take it to any mechanic, dealer or body shop you choose, or to your home.
+
+**Which yard serves Selma and Kerby?**
+Our Grants Pass yard on Camp Joy Road. Any of our numbers gets you a truck.
+
+**Are you open 24/7 on US-199?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ---
 
@@ -1819,6 +2011,224 @@ URL: https://goodfellastowing.com/blog/
 Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/blog.md
 
 
+
+---
+
+## Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out
+
+URL: https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/blog/stuck-in-ditch-snow-mud-winch-out.md
+Published: December 19, 2026
+
+The short version: Stop spinning the wheels, which digs you in deeper. Don't let a passerby yank you out with a strap or chain; they can snap and hit someone. A winch-out pulls the vehicle back onto solid ground, and if it drives normally afterward, you can be on your way.
+
+### First, check that everyone is safe
+
+- If anyone is hurt or the vehicle is in a travel lane, call 911
+
+- Turn on your hazards
+
+- If the vehicle is on a steep slope or tilting, get out on the uphill side and stay clear of it
+
+### Why not just pull it out with a strap?
+
+Tow straps and chains store a lot of energy. If one snaps or a hook comes loose, it can fly back with enough force to break glass or hurt someone. Pulling from the wrong point can also bend suspension parts or tear off a bumper.
+
+### How a winch-out works
+
+The driver sets the tow truck on firm ground, runs the winch cable to a solid point on your vehicle and pulls it back onto the road slowly and in a straight line. On a bad angle, the driver may use a snatch block to change the direction of the pull.
+
+### When you need a tow instead
+
+- Fluid is leaking under the vehicle
+
+- The steering pulls hard or a wheel looks bent after the pull
+
+- Warning lights come on
+
+- The vehicle is on its side or roof: that's a recovery, not a winch-out
+
+### Where we see it most
+
+Snow and ice on the Siskiyou Pass, soft shoulders on forest and river roads like the Merlin-Galice Road, and muddy driveways and gravel roads all winter long.
+
+Read more on our winch-out (https://goodfellastowing.com/services/roadside-assistance/winch-out/) page, or our heavy recovery (https://goodfellastowing.com/services/heavy-recovery/) page for trucks and RVs.
+
+### Common questions
+
+**Can you winch out a truck or RV?**
+Yes. Tell dispatch what it is and how it's sitting so we send the right truck.
+
+**Will a winch-out damage my car?**
+The driver hooks to solid points and pulls slowly to avoid damage. Check the car afterward, and if anything feels wrong, we can tow it.
+
+**Do you do winch-outs in the snow on the Siskiyou Pass?**
+Yes. Winch-outs are a big part of our winter work on the pass.
+
+Need help now? Call our Grants Pass yard at (541) 660-4266 (tel:+15416604266) or our Medford and Ashland yards at (458) 212-0831 (tel:+14582120831). We answer 24 hours a day, 7 days a week.
+
+---
+
+## Ran Out of Gas? What to Do Until Fuel Arrives
+
+URL: https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/blog/ran-out-of-gas-what-to-do-fuel-delivery.md
+Published: December 19, 2026
+
+The short version: Coast as far off the road as you can, turn on your hazards and stay with the vehicle. Don't walk along the interstate. A fuel delivery brings enough gas or diesel to get you to the next station.
+
+### Get safe first
+
+- Steer onto the shoulder or a turnout while the car is still rolling
+
+- Turn on your hazard lights
+
+- On I-5 or a busy highway, stay in the car with your seatbelt on if traffic is passing close
+
+- If you are in a travel lane or anyone is hurt, call 911
+
+### Why walking for gas is a bad idea
+
+Walking along I-5 or US-199 is dangerous, especially at night or in the rain, and the next station can be miles away. On roads like US-199 through the Illinois Valley, stations are far apart.
+
+### Diesel is different
+
+Some diesel engines need the fuel system primed after running dry before they will start again. Tell dispatch it's a diesel so we come ready.
+
+### What to tell dispatch
+
+- Where you are: the highway, direction and nearest mile marker or exit
+
+- Gas or diesel
+
+- The vehicle's year, make and model
+
+### Avoid it next time
+
+In winter and on long rural drives, keep the tank at least half full. Traffic holds on the Siskiyou Pass and road closures can mean a lot of idling.
+
+Read more on our fuel delivery (https://goodfellastowing.com/services/roadside-assistance/fuel-delivery/) page.
+
+### Common questions
+
+**How much fuel do you bring?**
+Enough to get you to the next station.
+
+**Do you deliver diesel?**
+Yes. Tell dispatch it's diesel when you call.
+
+**Can you bring fuel on I-5?**
+Yes. Give dispatch the direction of travel and the nearest mile marker or exit.
+
+Need help now? Call our Grants Pass yard at (541) 660-4266 (tel:+15416604266) or our Medford and Ashland yards at (458) 212-0831 (tel:+14582120831). We answer 24 hours a day, 7 days a week.
+
+---
+
+## Dead Battery: Jump Start or Tow?
+
+URL: https://goodfellastowing.com/dead-battery-jump-start-or-tow/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/blog/dead-battery-jump-start-or-tow.md
+Published: December 19, 2026
+
+The short version: A clicking sound, dim lights or nothing at all when you turn the key usually means a drained battery, and a jump start will get you going. If the car dies again soon after, or the battery is cracked, swollen or leaking, it needs a new battery or a tow, not another jump.
+
+### Signs a jump start will work
+
+- A fast clicking sound when you turn the key or press start
+
+- Dash lights that are dim or flicker
+
+- You left the lights or an accessory on
+
+- The car sat for days or weeks in the cold
+
+### When a jump is not enough
+
+- The car starts, then dies again within a day or two: the battery or the charging system may be failing
+
+- The battery case is cracked, swollen or leaking, or you smell rotten eggs: don't jump it
+
+- The engine cranks normally but won't start: the battery is probably fine and something else is wrong
+
+- Warning lights stay on after the car starts
+
+In any of these cases, a tow to your mechanic is the safer bet.
+
+### Cold mornings are hard on batteries
+
+Southern Oregon winters, especially up on the Siskiyous and in the valleys, drain batteries faster. An older battery that starts fine in summer can fail on the first cold morning. Many auto parts stores will test a battery for you.
+
+### After a jump
+
+Drive for a while before you shut the engine off, so the battery can recharge. If it won't start again later, have the battery and charging system checked.
+
+Read more on our jump start (https://goodfellastowing.com/services/roadside-assistance/jump-start/) page.
+
+### Common questions
+
+**Can you jump a truck or a big rig?**
+Yes. Tell dispatch what the vehicle is so we bring the right equipment.
+
+**Can you jump start a hybrid or EV?**
+Many hybrids and EVs have a small 12-volt battery that can go flat. Tell dispatch the make and model when you call.
+
+**What if the jump does not work?**
+We can tow the car to your mechanic or home.
+
+Need help now? Call our Grants Pass yard at (541) 660-4266 (tel:+15416604266) or our Medford and Ashland yards at (458) 212-0831 (tel:+14582120831). We answer 24 hours a day, 7 days a week.
+
+---
+
+## Locked Your Keys in the Car? What to Do (and What Not to Try)
+
+URL: https://goodfellastowing.com/locked-keys-in-car-what-to-do/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/blog/locked-keys-in-car-what-to-do.md
+Published: December 19, 2026
+
+The short version: Check every door, the trunk and the hatch before you call anyone. If a child or a pet is locked inside on a hot or cold day, call 911 first. Skip the coat hanger and the slim jim: on a modern car they can damage wiring, airbags and door seals. A lockout service opens the door without damage, usually in a few minutes once the truck is there.
+
+### First, check the easy way in
+
+- Try every door, including the back doors and the tailgate or hatch
+
+- Check whether a window is cracked open enough for a long object to reach the unlock button
+
+- Ask whether anyone at home has a spare key and can bring it
+
+- If your car has an app, see whether it can unlock the doors
+
+### When it is an emergency
+
+A child, a pet or anyone who can't get out on their own, locked inside on a hot or cold day, is an emergency. Call 911 first. Cars heat up fast in the sun, even on a mild day.
+
+### What not to try
+
+Coat hangers, slim jims and prying at the door frame worked on older cars. On newer ones, the door panels hold airbag sensors, wiring and lock rods that are easy to break, and the weather seals tear. A repair can cost far more than the lockout call.
+
+### What happens when you call
+
+- Tell dispatch where you are, the year, make and model, and whether the keys are visible inside
+
+- If the car has push-button start and the fob is inside, say so
+
+- A Goodfellas truck heads your way, and the driver opens the door with lockout tools made for the job
+
+If the key is lost rather than locked inside, opening the door won't start the car. You may need a dealer or locksmith for a new key, and we can tow the car there.
+
+Read more on our car lockout service (https://goodfellastowing.com/services/roadside-assistance/car-lockout-service/) page.
+
+### Common questions
+
+**Will a lockout damage my car?**
+A trained operator with the right tools opens the door without damage. Coat hangers and prying are what cause damage.
+
+**Can you get into a car with push-button start?**
+Yes. Tell dispatch the fob is inside, so the driver knows before arriving.
+
+**Do you do lockouts 24/7?**
+Yes. Lockouts are part of our 24/7 roadside assistance from Grants Pass, Medford and Ashland.
+
+Need help now? Call our Grants Pass yard at (541) 660-4266 (tel:+15416604266) or our Medford and Ashland yards at (458) 212-0831 (tel:+14582120831). We answer 24 hours a day, 7 days a week.
 
 ---
 
