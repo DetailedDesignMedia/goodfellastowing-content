@@ -1,9 +1,9 @@
 ---
-title: "24/7 Roadside Assistance"
+title: "24/7 Roadside Assistance in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/
-description: "24/7 roadside assistance in Grants Pass, Ashland and Southern Oregon: jump starts, lockouts, fuel delivery, tire changes and winch-outs."
+description: "24/7 roadside assistance in Grants Pass, Medford, Ashland and Southern Oregon: jump starts, lockouts, fuel delivery, tire changes and winch-outs."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Roadside Assistance
@@ -17,7 +17,7 @@ Dead battery, flat tire, empty tank or keys locked inside? We come to you, fix i
 
 ## Roadside help, day or night
 
-Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties. Call, tell us what’s wrong and where you are, and a truck heads your way.
+Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties, from our yards in Grants Pass, Medford and Ashland. Call, tell us what’s wrong and where you are, and a truck heads your way.
 
 ## What we do on the spot
 - [Jump starts](https://goodfellastowing.com/services/roadside-assistance/jump-start/) for dead batteries, from compact cars to big rigs
@@ -49,6 +49,10 @@ Yes. We’re a AAA service provider, so AAA members can request us through AAA. 
 ### What should I do while I wait?
 
 Get somewhere safe, turn on your hazards, and stay in the vehicle if it’s safe or move well away from traffic. Keep your phone on so dispatch can reach you.
+
+### Where do you provide roadside assistance?
+
+Grants Pass, Medford, Ashland and the towns between them, including Merlin, Rogue River, Central Point, Talent and Cave Junction, plus I-5 from the Douglas County line to the Siskiyou Summit.
 
 ## Other ways we can help
 - [Emergency Towing](https://goodfellastowing.com/services/emergency-towing/): Breakdowns and accidents, flatbed or wheel-lift, any hour.

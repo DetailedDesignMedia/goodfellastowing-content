@@ -1,9 +1,9 @@
 ---
-title: "Emergency Fuel Delivery in Grants Pass & Ashland"
+title: "24/7 Fuel Delivery in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/fuel-delivery/
 description: "Out of gas or diesel? Goodfellas brings enough fuel to get you to a station, 24/7 in Grants Pass, Medford, Ashland and on I-5 in Southern Oregon."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Fuel Delivery
@@ -38,6 +38,14 @@ Yes. All three yards run roadside calls 24 hours a day, 7 days a week.
 ### What if my car won’t restart after you fuel it?
 
 We can tow it to your mechanic, your home or our yard.
+
+### Where do you deliver fuel?
+
+Around Grants Pass, Medford and Ashland, along I-5, down US-199 through the Illinois Valley and out Hwy 238 toward the Applegate.
+
+### Can you bring diesel to a semi on I-5?
+
+Yes. We bring diesel for trucks as well as gasoline. Tell dispatch which one you need.
 
 ## Other ways we can help
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.

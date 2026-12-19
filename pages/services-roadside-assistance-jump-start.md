@@ -1,9 +1,9 @@
 ---
-title: "Jump Start Service in Grants Pass & Ashland"
+title: "24/7 Jump Start Service in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/jump-start/
 description: "Dead battery? Goodfellas jump-starts cars, pickups, RVs and semis 24/7 in Grants Pass, Medford, Ashland and along I-5 in Southern Oregon. Call dispatch."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Jump Starts
@@ -40,6 +40,14 @@ We’ll tow you to a shop, your home or wherever you choose, so you’re not stu
 ### Can you jump an RV?
 
 Yes. We jump cars, pickups, RVs and big rigs.
+
+### Do you do jump starts 24 hours a day?
+
+Yes. All three yards run roadside calls 24 hours a day, 7 days a week.
+
+### Where can you jump-start my car?
+
+At home, at work, in a parking lot or on the shoulder of I-5, anywhere around Grants Pass, Medford, Ashland and the towns in between.
 
 ## Other ways we can help
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.

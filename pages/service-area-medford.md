@@ -1,9 +1,9 @@
 ---
-title: "24/7 Towing in Medford, OR"
+title: "24-Hour Emergency Towing in Medford, OR"
 url: https://goodfellastowing.com/service-area/medford/
 description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Towing in Medford, OR
@@ -18,6 +18,10 @@ Our Medford yard on North Pacific Highway. 24/7 towing, roadside help and heavy 
 ## The Medford yard
 
 Our Medford yard at 3650 N Pacific Highway puts Goodfellas trucks right in the middle of the Rogue Valley. Call [(458) 212-0831](tel:+14582120831) any time for a tow, roadside help or heavy recovery in Medford and the surrounding area.
+
+## 24-hour emergency towing in Medford
+
+Breakdowns and wrecks don’t wait for business hours. Our Medford crew answers emergency calls 24 hours a day, 7 days a week, from a dead car in a parking lot to a wreck on I-5. Call [(458) 212-0831](tel:+14582120831) and a truck heads your way.
 
 ## All of Medford, around the clock
 
@@ -64,6 +68,14 @@ Yes. They go on a flatbed with all four wheels off the ground, so nothing turns 
 - [Accident Recovery](https://goodfellastowing.com/services/accident-recovery/): Crash scenes cleared, vehicles secured and roads reopened.
 - [RV & Trailer Towing](https://goodfellastowing.com/services/rv-towing/): Motorhomes, travel trailers and overturned loads set upright.
 - [Equipment & Specialty](https://goodfellastowing.com/services/equipment-transport/): Side-by-sides, equipment hauls and vehicles that need a gentle hand.
+
+### Is your Medford towing really 24 hours?
+
+Yes. Our Medford crew runs emergency towing and roadside calls 24 hours a day, 7 days a week.
+
+### Who do I call after an accident on I-5 in Medford?
+
+Call 911 first if anyone is hurt, then call us. Our crews work alongside the Oregon State Police and local fire departments at crash scenes.
 
 ---
 

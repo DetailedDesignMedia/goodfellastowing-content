@@ -1,9 +1,9 @@
 ---
-title: "Car Lockout Service in Grants Pass & Ashland"
+title: "24/7 Car Lockout Service in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/car-lockout-service/
 description: "Locked out? Goodfellas opens cars, pickups and SUVs without damage, 24/7 in Grants Pass, Medford and Ashland, OR. Call dispatch and a driver heads your way."
 author: Goodfellas Towing
-last_updated: 2026-12-17
+last_updated: 2026-12-19
 ---
 
 # Car Lockout Service
@@ -27,6 +27,8 @@ It happens to everyone: keys on the seat, door shut, car locked. Breaking a wind
 
 If the keys are lost rather than locked inside, we can tow the vehicle to a dealer or locksmith for you.
 
+Lockout help runs 24/7 from all three yards, covering Grants Pass, Medford, Ashland and the towns in between.
+
 ## Common questions
 
 ### Will opening my car damage it?
@@ -44,6 +46,18 @@ In the local area, usually about 30 to 90 minutes. Dispatch gives you a real ETA
 ### Do you work with AAA?
 
 Yes. We’re a AAA service provider, so AAA members can request us through AAA. Anyone else can call any of our yards directly.
+
+### Do you do lockouts 24 hours a day?
+
+Yes. All three yards run lockout calls 24 hours a day, 7 days a week.
+
+### What areas do you cover for lockouts?
+
+Grants Pass, Medford and Ashland, plus Merlin, Rogue River, Central Point, Talent, Cave Junction and the I-5 corridor in between.
+
+### What do I need when you get there?
+
+The driver confirms you’re the owner or an authorized driver before opening the vehicle, so have your ID handy.
 
 ## Other ways we can help
 - [Roadside Assistance](https://goodfellastowing.com/services/roadside-assistance/): Jump starts, lockouts, fuel delivery, tire changes and winch-outs.
