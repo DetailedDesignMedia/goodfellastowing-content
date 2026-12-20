@@ -3,7 +3,7 @@ title: "Heavy Equipment Transport in Southern Oregon"
 url: https://goodfellastowing.com/services/equipment-transport/
 description: "Equipment transport in Southern Oregon: lowboys, Landoll trailers and flatbeds for machinery, sea containers and vehicles. Call for a quote."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Equipment & Specialty Transport
@@ -29,6 +29,16 @@ Whether it’s a long haul or a quick trip to the repair shop, Goodfellas moves 
 - Non-running vehicles and project cars
 
 Call with what you’re moving, about how much it weighs, and where it’s going, and dispatch will put together a quote.
+
+## From the job
+
+![Goodfellas heavy wrecker lifting a steel ball mill onto a lowboy trailer](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-ball-mill-heavy-haul.webp)
+
+**Ball mill.** Our crew lifted a steel ball mill, a giant grinding drum, onto a lowboy trailer for transport.
+
+![Two wreckers lifting a lithium battery container onto a new trailer at night](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-lithium-container-transfer.webp)
+
+**77,000 lb battery container.** We moved a 77,000 lb lithium battery container from a damaged trailer onto a new one, with two wreckers lifting together.
 
 ## Common questions
 

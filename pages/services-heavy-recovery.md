@@ -3,7 +3,7 @@ title: "Heavy Recovery: Rollovers & Off-Road, Oregon"
 url: https://goodfellastowing.com/services/heavy-recovery/
 description: "Heavy-duty recovery in Southern Oregon: rollovers, jackknifes, off-road and ditch recoveries for semis, RVs and equipment. Rotators and air bags, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Heavy Recovery
@@ -43,6 +43,16 @@ A loaded frozen-salmon semi that left I-5 near milepost 66 in Hugo, pulled out o
 ## Careful with the cargo, too
 
 A good recovery doesn’t just get the truck back on its wheels. We plan the lift to limit damage to the vehicle and whatever it’s carrying. When loads need to come off first, we can transfer them, and our [accident recovery](https://goodfellastowing.com/services/accident-recovery/) work includes cleaning up the scene so the road can reopen.
+
+## From the job
+
+![Goodfellas heavy wrecker at a rollover on I-5 northbound near Glendale](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rollover-i5-glendale-mp80.webp)
+
+**Rollover at milepost 80.** A rollover on northbound I-5 at milepost 80, near Glendale. No one was hurt, and our crew worked the scene while traffic backed up behind the cones.
+
+![Heavy recovery class at the Goodfellas yard](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-wreckmaster-class-grants-pass.webp)
+
+**Training at our yard.** Goodfellas hosted a WreckMaster 6/7 heavy recovery class at our yard, with crews working recoveries on a full-size trailer.
 
 ## Guides on this topic
 

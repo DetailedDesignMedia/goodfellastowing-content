@@ -3,7 +3,7 @@ title: "RV & Travel Trailer Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/rv-towing/
 description: "RV, motorhome and travel trailer towing and recovery in Grants Pass, Ashland and Southern Oregon. Diesel pushers, fifth wheels and overturned trailers, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # RV & Trailer Towing
@@ -36,6 +36,12 @@ A broken hitch, a blown trailer tire or a tow vehicle that won’t start can lea
 A big Class A diesel pusher needs a heavy wrecker, not a regular tow truck. Our heavy wreckers are set up for large Class A motorhomes, and we tow Class B and Class C motorhomes too.
 
 Southern Oregon is full of great camping, from the Rogue River to the Illinois Valley. Plenty of it is down narrow roads. If you get stuck, call dispatch with your location and your rig’s size, and we’ll send the right equipment.
+
+## From the job
+
+![Goodfellas rollback carrying a pickup while towing its fifth-wheel trailer](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-pickup-and-fifth-wheel-tow.webp)
+
+**Pickup and fifth-wheel together.** The pickup rode on our rollback and its fifth-wheel trailer came along behind, so both got home in one trip.
 
 ## Common questions
 

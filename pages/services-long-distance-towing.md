@@ -3,7 +3,7 @@ title: "Long-Distance Towing from Southern Oregon"
 url: https://goodfellastowing.com/services/long-distance-towing/
 description: "Long-distance towing from Southern Oregon: cars, pickups, RVs, equipment and semis hauled anywhere. Flatbeds, heavy wreckers and trailers. Quoted per trip."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Long-Distance Towing
@@ -41,6 +41,16 @@ Long-distance trips are quoted per trip, so you know the price before we load up
 ## Why a flatbed for long trips
 
 On a long haul, a flatbed keeps every wheel off the road, so no miles go on your vehicle and nothing in the drivetrain turns. Read more on our [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/) page.
+
+## From the job
+
+![Goodfellas heavy wrecker towing a Prevost motorcoach](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-prevost-motorcoach-tow.webp)
+
+**Prevost motorcoach.** We moved a Prevost motorcoach to a new location on our heavy wrecker.
+
+![Goodfellas heavy wrecker on a long-distance tow from Redding to Medford](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-long-distance-tow-redding-medford.webp)
+
+**Redding to Medford.** A tow from Redding, California, home to Medford.
 
 ## Guides on this topic
 

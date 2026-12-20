@@ -3,7 +3,7 @@ title: "24/7 Towing in Grants Pass, OR"
 url: https://goodfellastowing.com/service-area/grants-pass/
 description: "Goodfellas Towing in Grants Pass, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3465 Camp Joy Rd. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Towing in Grants Pass, OR
@@ -31,6 +31,16 @@ From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the s
 The yard is also where we store vehicles after a tow. Call ahead before picking up so we can have yours ready.
 
 Need repairs after a tow? [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto repair shop, is right next door at 3461 Camp Joy Rd, (541) 507-1977. We can tow you there, or to any shop you choose.
+
+## From the job
+
+![Tractor-trailer off the road on Mt. Sexton after a tire blowout](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-semi-off-road-mt-sexton-i5.webp)
+
+**Blowout on Mt. Sexton.** Early one morning, a tractor-trailer left the road on Mt. Sexton after its right front tire blew. Our heavy crew pulled it back onto I-5.
+
+![Overturned trailer beside I-5 near Sunny Valley](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rollover-i5-sunny-valley.webp)
+
+**Rollover near Sunny Valley.** A truck rolled over beside I-5 near Sunny Valley. Our heavy wreckers uprighted it and cleared the scene.
 
 ## Guides on this topic
 
