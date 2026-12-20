@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/ashland-delivery-van-towing-how-towing-works-d
 description: "How towing works for delivery vans, box trucks and work trucks, and why medium-duty jobs need different gear. Goodfellas tows them 24/7 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2026-02-06
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # How Towing Works for Delivery Vans and Commercial Trucks
@@ -15,7 +15,7 @@ February 6, 2026 · Goodfellas Towing
 
 ## Because Work Trucks Don’t Take Days Off
 
-Medium-duty it towing’s middle ground. It sits smack in the middle between light roadside tows and heavy recovery work. We deal with vehicles that work for a living and carry real weight, like box trucks, delivery vans, and service trucks. These vehicles need a different approach than a sedan or pickup because of their size, height, and load distribution. That difference matters the moment something goes wrong on the road. When we talk about delivery van towing, we are talking about keeping businesses moving.
+Medium-duty is towing’s middle ground. It sits smack in the middle between light roadside tows and heavy recovery work. We deal with vehicles that work for a living and carry real weight, like box trucks, delivery vans, and service trucks. These vehicles need a different approach than a sedan or pickup because of their size, height, and load distribution. That difference matters the moment something goes wrong on the road. When we talk about delivery van towing, we are talking about keeping businesses moving.
 
 A stalled van means blocked lanes, delayed routes, frustrated drivers, and disrupts schedules. In the first moments of a breakdown, the right response keeps the situation from spiraling into a longer shutdown.
 
