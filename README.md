@@ -6,7 +6,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 
 - Business name: Goodfellas Towing (also written GoodFellas Towing or Good Fellas Towing in reviews)
 - Grants Pass yard (24/7 dispatch): (541) 660-4266, 3465 Camp Joy Rd, Grants Pass, OR 97526. Serves Josephine County and the north end of the Rogue Valley.
-- Ashland yard (24/7 dispatch): (458) 212-0831, 160 Lowe Rd, Ste B, Ashland, OR 97520. Serves Ashland, Talent, Phoenix and I-5 over the Siskiyou Pass.
+- Ashland yard (24/7 dispatch): (458) 212-0831, 160 Lowe Rd, Ste B, Ashland, OR 97520. Serves Ashland, Talent, Phoenix, I-5 over the Siskiyou Pass, and Yreka and Siskiyou County, California.
 - Medford yard (24/7 dispatch): (458) 212-0831, 3650 N Pacific Hwy, Medford, OR 97501. Serves Medford, Central Point and the middle of the Rogue Valley. Its own phone line is coming; for now it shares the Ashland number.
 - Any Goodfellas number gets a truck. Callers should use the yard closest to them.
 - Email: support@goodfellastowing.com (for quotes, paperwork and non-urgent questions; call for anything urgent)
@@ -19,9 +19,9 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 - AAA service provider: AAA members can request Goodfellas through AAA. Anyone else calls any Goodfellas yard directly.
 - Typical arrival time: In the local area, usually about 30 to 90 minutes. Dispatch gives a real ETA on the call; weather and traffic can change it.
 - Reviews: 4.8 stars from 356 Google reviews (Grants Pass) and 5.0 stars from 220 Google reviews (Ashland), 570+ in total
-- Pricing: in-town tows START AT $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. The exact price depends on the vehicle and situation and is confirmed on the call, before a truck heads out. Roadside calls (jump starts, lockouts, fuel, tire changes) are quick local calls, priced by dispatch before a truck heads out. Heavy towing, recovery and equipment transport are quoted per job.
+- Pricing: in-town tows START AT $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. The exact price depends on the vehicle and situation and is confirmed on the call, before a truck heads out. Roadside calls (jump starts, lockouts, fuel, tire changes) are quick local calls, priced by dispatch before a truck heads out. Heavy towing, recovery and equipment transport are quoted per job.
 - Payment: Card, cash, EFS, Comdata, Zelle and Cash App for tows and roadside. Impound releases are cash only.
-- Towed vehicle pickup: at the yard that towed it. Bring a government-issued photo ID, current registration or title, and cash (impound releases are cash only). Call that yard first so the vehicle is ready.
+- Towed vehicle pickup: available 24/7 at the yard that towed it (https://goodfellastowing.com/impound/). Bring a government-issued photo ID, current registration or title, and cash (impound releases are cash only). Call that yard first so the vehicle is ready.
 - Passengers: welcome to ride along in the tow truck; tell dispatch how many.
 - Distance: long hauls anywhere, in addition to the local service area.
 - Specialty equipment: lowboy and Landoll trailers, sea container transport, load shift corrections, semi decking and undecking, and reefer storage for refrigerated loads.
@@ -29,6 +29,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 - Request form (non-urgent): https://goodfellastowing.com/contact-us/
 - Google Business Profiles: Grants Pass https://www.google.com/maps/search/?api=1&query=Goodfellas+Towing+3465+Camp+Joy+Rd+Grants+Pass+OR ; Ashland https://www.google.com/maps/search/?api=1&query=Goodfellas+Towing+160+Lowe+Rd+Ashland+OR
 - Facebook: https://www.facebook.com/Goodfellaslocaltowing
+- Yelp: https://www.yelp.com/biz/goodfellas-towing-grants-pass-2
 
 ## Site pages
 
@@ -65,11 +66,13 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | Towing in Eagle Point, OR \| 24/7 Roadside Help | https://goodfellastowing.com/service-area/eagle-point/ | [pages/service-area-eagle-point.md](pages/service-area-eagle-point.md) |
 | Towing in Jacksonville, OR \| 24/7 Roadside | https://goodfellastowing.com/service-area/jacksonville/ | [pages/service-area-jacksonville.md](pages/service-area-jacksonville.md) |
 | Towing in Phoenix, Oregon \| I-5 & Hwy 99 | https://goodfellastowing.com/service-area/phoenix/ | [pages/service-area-phoenix.md](pages/service-area-phoenix.md) |
+| Towing in Yreka, CA & Siskiyou County | https://goodfellastowing.com/service-area/yreka/ | [pages/service-area-yreka.md](pages/service-area-yreka.md) |
 | Towing in Central Point, OR \| Light & Heavy-Duty | https://goodfellastowing.com/service-area/central-point/ | [pages/service-area-central-point.md](pages/service-area-central-point.md) |
 | About Goodfellas Towing \| Grants Pass & Ashland, Oregon | https://goodfellastowing.com/about-us/ | [pages/about-us.md](pages/about-us.md) |
 | Contact Goodfellas Towing \| Grants Pass & Ashland, OR | https://goodfellastowing.com/contact-us/ | [pages/contact-us.md](pages/contact-us.md) |
-| Towing Prices in Grants Pass & Ashland | https://goodfellastowing.com/pricing/ | [pages/pricing.md](pages/pricing.md) |
+| Towing Prices in Grants Pass, Medford & Ashland | https://goodfellastowing.com/pricing/ | [pages/pricing.md](pages/pricing.md) |
 | Towing FAQ, Grants Pass & Ashland | https://goodfellastowing.com/faq/ | [pages/faq.md](pages/faq.md) |
+| Impound & Vehicle Release, 24/7 | https://goodfellastowing.com/impound/ | [pages/impound.md](pages/impound.md) |
 | Goodfellas Towing Reviews \| Grants Pass & Ashland | https://goodfellastowing.com/reviews/ | [pages/reviews.md](pages/reviews.md) |
 | Privacy Policy | https://goodfellastowing.com/privacy/ | [pages/privacy.md](pages/privacy.md) |
 | Terms & Conditions | https://goodfellastowing.com/terms/ | [pages/terms.md](pages/terms.md) |
@@ -105,7 +108,6 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | EV Break Down? Here’s How We Tow It Safely | 2025-05-07 | https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/ | [blog/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely.md](blog/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely.md) |
 | Stacking Smarter: How We Move More Trucks in Fewer Trips | 2025-04-09 | https://goodfellastowing.com/grants-pass-truck-decking/ | [blog/grants-pass-truck-decking.md](blog/grants-pass-truck-decking.md) |
 | Leave It to the Pros: 3 Reasons Not to Tow Your Own Car | 2025-03-19 | https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/ | [blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md](blog/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car.md) |
-| Holding Onto a Junk Car? Here’s Why That’s a Big Mistake | 2025-02-28 | https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake/ | [blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md](blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md) |
 | Winter Car Maintenance: What to Check | 2025-01-13 | https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/ | [blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md](blog/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road.md) |
 | How Recovery Towing Works | 2024-10-14 | https://goodfellastowing.com/i-5-accident-recovery-how-recovery-towing-works/ | [blog/i-5-accident-recovery-how-recovery-towing-works.md](blog/i-5-accident-recovery-how-recovery-towing-works.md) |
 | Why Trucks Jackknife and How to Prevent It | 2024-09-11 | https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/ | [blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md](blog/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it.md) |
