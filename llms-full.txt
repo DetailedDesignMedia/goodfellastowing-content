@@ -107,7 +107,7 @@ Yes. Motorcycles ride on a flatbed so they're secured upright and protected.
 Yes, 24/7. Give dispatch the nearest mile marker or exit and your direction of travel so the driver can find you fast.
 
 **How much does an emergency tow cost?**
-In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch quotes anything else when you call, before a truck heads out.
+In-town tows start at $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. Dispatch quotes anything else when you call, before a truck heads out.
 
 **How can I pay?**
 Card, cash, EFS, Comdata, Zelle or Cash App. Impound releases are cash only.
@@ -420,7 +420,7 @@ Yes. Towing an AWD vehicle with wheels on the ground can damage the drivetrain. 
 Yes. EVs should ride on a flatbed, and our drivers know how to load them safely.
 
 **How much is a flatbed tow in town?**
-In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
+In-town tows start at $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
 
 **Do you do long-distance flatbed tows?**
 Yes. Call with where the vehicle is and where it's going, and dispatch will quote the trip.
@@ -820,7 +820,7 @@ Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end 
 
 - Hwy 66 (Green Springs Highway) and Dead Indian Memorial Road: east of Ashland. Ashland yard.
 
-We also run calls into Douglas County and over the state line into Northern California, and we do long hauls anywhere. If your town isn't listed, call any of our yards. Chances are we're already working nearby.
+We also run calls into Douglas County and over the state line into Northern California (https://goodfellastowing.com/service-area/yreka/), and we do long hauls anywhere. If your town isn't listed, call any of our yards. Chances are we're already working nearby.
 
 ---
 
@@ -1501,6 +1501,63 @@ Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ---
 
+## Towing in Yreka, CA
+
+URL: https://goodfellastowing.com/service-area/yreka/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/service-area-yreka.md
+
+Towing, roadside help and heavy recovery in Yreka and Siskiyou County, California, from our Ashland yard over the Siskiyou Summit.
+
+### Yreka and I-5 in Northern California
+
+Yreka is the Siskiyou County seat, on I-5 south of the Siskiyou Summit. Our Ashland yard runs I-5 over the pass into California every day, so a Goodfellas truck can get to Yreka and the towns around it. Call (458) 212-0831 (tel:+14582120831) any time, day or night.
+
+### Towns we cover in Siskiyou County
+
+- Yreka and I-5 through town
+- Hornbrook and the I-5 stretch from the state line
+- Montague and Grenada in the Shasta Valley
+- Klamath River communities along Hwy 96
+
+### Semis, cars and everything between
+
+I-5 through Siskiyou County carries a lot of freight, and winter over the pass brings jackknifes, spinouts and chain-up breakdowns. Our heavy wreckers and rotators handle loaded semis and car carriers, and our light-duty crew covers cars, pickups and RVs.
+
+- Car, pickup and RV towing to shops in Yreka or back to Oregon
+- Jump starts, lockouts, fuel delivery and tire changes
+- Semi and heavy-duty towing and recovery on I-5
+- Winch-outs from snow, ditches and soft shoulders
+
+It's a longer run than a call in town, so dispatch gives you a real ETA when you call.
+
+### Guides on this topic
+
+- Car Carrier Stranded Two Days on I-5, Towed in Two Hours (https://goodfellastowing.com/heavy-tow-truck-yreka-ca/)
+
+- Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down (https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/)
+
+### Common questions
+
+**Do you tow in Yreka, California?**
+Yes. Our Ashland yard covers I-5 over the Siskiyou Summit into Siskiyou County, including Yreka.
+
+**Do you cover Grenada, Montague, Hornbrook and Klamath River?**
+Yes. Tell dispatch exactly where you are and we'll give you an ETA.
+
+**How fast can you get to Yreka?**
+It's a longer run from our Ashland yard than a call in town. Dispatch gives you a real ETA when you call, and weather on the pass can change it.
+
+**Can you tow a semi on I-5 in California?**
+Yes. Our heavy wreckers and rotators handle loaded semis, car carriers and RVs on I-5.
+
+**Can you tow my car back to Oregon?**
+Yes. We'll take it to a shop in Yreka, back to Ashland or Medford, or anywhere you choose.
+
+**Are you open 24/7 in Siskiyou County?**
+Yes. We answer 24 hours a day, 7 days a week, every day of the year.
+
+---
+
 ## Siskiyou Pass Towing
 
 URL: https://goodfellastowing.com/service-area/siskiyou-pass-towing/
@@ -1550,7 +1607,7 @@ That lets us send the right truck the first time.
 
 ### Both sides of the line
 
-We run calls over the Siskiyous into Northern California as well as up and down I-5 in Oregon. If you're closer to the California side, call anyway and dispatch will tell you how soon we can get there.
+We run calls over the Siskiyous into Northern California (https://goodfellastowing.com/service-area/yreka/) as well as up and down I-5 in Oregon. If you're closer to the California side, call anyway and dispatch will tell you how soon we can get there.
 
 ### Winter on the Siskiyous
 
@@ -1765,7 +1822,7 @@ Open 24 hours, 7 days a week.
 URL: https://goodfellastowing.com/pricing/
 Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/pricing.md
 
-In-town tows start at $135 in Grants Pass and $130 in Ashland. Here is what affects the price, and how to get your exact quote before a truck rolls.
+In-town tows start at $135 in Grants Pass and Medford and $130 in Ashland. Here is what affects the price, and how to get your exact quote before a truck rolls.
 
 ### No surprises
 
@@ -1773,7 +1830,7 @@ When you call, dispatch asks a few quick questions and tells you the price befor
 
 ### In-town tows start at $130 to $135
 
-Tows within about 5 miles of the Grants Pass city center start at $135. Tows within about 5 miles of the Ashland city center start at $130. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
+Tows within about 5 miles of the Grants Pass or Medford city center start at $135. Tows within about 5 miles of the Ashland city center start at $130. Your exact price depends on your vehicle and the situation, and dispatch tells you what it is when you call, before a truck heads your way.
 
 Planning a long-distance tow, an RV move or an equipment haul? Request a quote online (https://goodfellastowing.com/get-a-quote/) and we'll get back to you with a price.
 
@@ -1794,6 +1851,61 @@ Jump starts, lockouts, fuel delivery and tire changes are quick calls in our loc
 ### Heavy-duty and recovery
 
 Heavy towing, recovery and equipment transport are quoted per job, since every one is different. Call any of our yards with the details and we'll walk you through it.
+
+---
+
+## Impound & Vehicle Release
+
+URL: https://goodfellastowing.com/impound/
+Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/pages/impound.md
+
+Get your vehicle back from a Goodfellas yard any time, day or night. Here is what to bring and who to call.
+
+### Pick up any time, 24/7
+
+Vehicle releases are available 24 hours a day, 7 days a week, at the yard that has your vehicle. Call that yard before you head over so your vehicle is ready when you get there.
+
+### Which yard has my vehicle?
+
+- Grants Pass: 3465 Camp Joy Rd, (541) 660-4266 (tel:+15416604266)
+
+- Medford: 3650 N Pacific Hwy, (458) 212-0831 (tel:+14582120831)
+
+- Ashland: 160 Lowe Rd, Ste B, (458) 212-0831 (tel:+14582120831)
+
+Not sure who towed it? If police or another agency had it towed, call that agency's non-emergency line and they'll tell you which company has it. For a tow from a parking lot, the towing sign at the entrance lists the company's phone number.
+
+### What to bring
+
+- A current government-issued photo ID
+
+- Current registration or the title, showing you own the vehicle
+
+- Cash. Impound releases are cash only.
+
+- A release from the police agency, if the agency that ordered the tow requires one
+
+### Just need your things?
+
+You can get urgent personal items, such as medication, eyeglasses, ID, a wallet or a child safety seat, out of a towed vehicle even if you don't take the vehicle yet. Call the yard and we'll meet you.
+
+### Your rights in Oregon
+
+Oregon has rules for private property tows, including what towers must give you and how to contest a tow. Read our guide: Car Towed or Impounded in Southern Oregon? How to Get It Back (https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/).
+
+### Common questions
+
+**Can I pick up my car at night or on the weekend?**
+Yes. Impound releases are available 24/7 at all three yards. Call the yard first so your vehicle is ready.
+
+**What do I need to get my car out of impound?**
+A government-issued photo ID, current registration or title, and cash. Impound releases are cash only. If police ordered the tow, bring their release if they require one.
+
+**Do you take cards for impound releases?**
+No. Impound releases are cash only. Card, cash, EFS, Comdata, Zelle and Cash App are accepted for tows and roadside help.
+
+**How do I find out which yard has my vehicle?**
+Call any Goodfellas yard and dispatch will tell you where it is: Grants Pass (541) 660-4266, or Medford and Ashland (458) 212-0831.
 
 ---
 
@@ -1827,13 +1939,13 @@ Our home turf is Josephine and Jackson counties and the I-5 corridor through Sou
 ### Cost
 
 **How much does a tow cost?**
-In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our pricing page (https://goodfellastowing.com/pricing/) for how it works.
+In-town tows start at $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. Your exact price depends on the vehicle, the distance and the situation. A car in a driveway is a different job from a pickup in a ditch. Dispatch tells you the price when you call, before a truck rolls. See our pricing page (https://goodfellastowing.com/pricing/) for how it works.
 
 **Why are heavy-duty jobs quoted one at a time?**
 Every heavy job is different. Some recoveries take one wrecker and two hours; a rollover with a loaded trailer can take several trucks, a full crew and a whole day. We look at the details first so the quote matches the job.
 
 **How can I pay?**
-For tows and roadside help: card, cash, EFS, Comdata, Zelle or Cash App. Impound releases are cash only.
+For tows and roadside help: card, cash, EFS, Comdata, Zelle or Cash App. Impound releases are cash only, and pickups are 24/7. See our impound and vehicle release (https://goodfellastowing.com/impound/) page.
 
 **Will my insurance cover the tow?**
 Many auto policies and roadside plans include towing, so check yours or call your insurer. We can take your vehicle to whichever shop or yard your insurance company chooses.
@@ -2001,7 +2113,7 @@ Tell us what you need moved and where, and dispatch will get back to you with a 
 
 - Anything that makes loading harder: tight driveway, low clearance, no keys, flat tires
 
-Every job is priced on its own. In-town tows start at $135 in Grants Pass and $130 in Ashland, and heavy-duty and recovery jobs are quoted after a call. See our pricing page (https://goodfellastowing.com/pricing/) for more.
+Every job is priced on its own. In-town tows start at $135 in Grants Pass and Medford and $130 in Ashland, and heavy-duty and recovery jobs are quoted after a call. See our pricing page (https://goodfellastowing.com/pricing/) for more.
 
 ---
 
@@ -2253,7 +2365,7 @@ The short version: Find out who towed your vehicle and where it is, call that ya
 - Payment. Goodfellas impound releases are cash only.
 - A police release, if the agency that ordered the tow requires one
 
-Call before you drive over so the vehicle is ready when you arrive.
+Call before you drive over so the vehicle is ready when you arrive. Goodfellas releases are available 24/7; see our impound and vehicle release (https://goodfellastowing.com/impound/) page.
 
 ### Your rights under Oregon's 2026 towing rules
 
@@ -3632,60 +3744,6 @@ A tow truck service operates within legal guidelines, ensuring that every tow is
 ### Goodfellas Towing: Your Expert Tow Truck Service
 
 DIY towing might seem like a quick and cheap solution, but it can quickly turn into a nightmare. From damaging your vehicle to endangering lives and breaking the law, the risks just aren’t worth it. Our tow truck service has the right equipment, training, and experience to get the job done without unnecessary risks. The next time you’re stranded, don’t try to handle it yourself. Make the call to our tow truck service and let the pros take care of it.
-
----
-
-## Holding Onto a Junk Car? Here’s Why That’s a Big Mistake
-
-URL: https://goodfellastowing.com/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake/
-Markdown: https://github.com/DetailedDesignMedia/goodfellastowing-content/blob/main/blog/grants-pass-junk-car-removal-holding-onto-junk-car-why-thats-big-mistake.md
-Published: February 28, 2025
-
-### Time to Say Goodbye
-
-Too many broken-down cars that have long passed their prime are sitting in driveways, backyards, or tucked away in garages. At first, it’s easy to ignore. Maybe you planned to fix it up or figured it wasn’t hurting anything by staying put. But over time, a junk car becomes more than just an eyesore. If you’ve been putting off dealing with that old vehicle, it might be time to take a closer look. Here’s why our junk car removal service is a necessity.
-
-#### 1. It’s Taking Up Valuable Space
-
-Parking space is a luxury, and a junk car that no longer runs is doing nothing but wasting it. Whether it’s in your driveway, garage, or backyard, that space could be used for something far more practical.
-
-- Free up room for a working vehicle.
-
-- Create extra space for a workshop or storage.
-
-- Clear out clutter to improve your home’s curb appeal.
-
-Letting go of that old car makes everyday life easier. Imagine not having to maneuver around it every time you park or not seeing it take up half of your garage. Our junk car removal service gives you back control of your space.
-
-#### 2. It’s a Health and Safety Hazard
-
-A car that sits too long without use can quickly turn into a problem. Rust, leaking fluids, and even pests can make that vehicle a real hazard.
-
-- Fluids like oil, coolant, and transmission fluid can leak into the ground, creating an environmental risk.
-
-- Old tires collect water, which attracts mosquitoes and other pests.
-
-- A deteriorating vehicle can have sharp edges, broken glass, or other safety risks—especially for kids or pets.
-
-If your car has been sitting untouched for months (or years), it’s worth considering the risks.
-
-#### 3. It’s an Eyesore That Lowers Property Value
-
-That old car might not seem like a big deal, but to neighbors and potential homebuyers, it could be a major issue. A rusting, broken-down vehicle can make your property look unkempt and even drag down the value of nearby homes.
-
-- A cleaner yard improves curb appeal instantly.
-
-- HOAs and city ordinances often have rules about non-working vehicles.
-
-- Your neighbors will appreciate the improvement.
-
-If you’re thinking about selling your home or just want to improve its appearance, removing that junk car is a simple step that makes a big impact. junk car removal ensures your property looks well-kept and inviting.
-
-### Call Goodfellas Towing for Your Junk Car Removal
-
-Let’s face it—if that old car was going to be repaired, it probably would have happened by now. Instead of letting it sit and continue to be a problem, it’s time to take action. With Grants Pass junk car removal, getting rid of it is simple, fast, and stress-free. At Goodfellas Towing, we make the junk car removal process easy by handling everything from pickup to disposal, so you don’t have to worry about a thing. Our team is reliable, experienced, and committed to helping our community clear out unwanted vehicles safely. When you’re ready to say goodbye to that junk car, we’re just a call away. Reclaim your space, eliminate a safety hazard, and improve your property all in one move. We’ll get your junk car removal done.
-
-Car won't run or roll? Our flatbed towing (https://goodfellastowing.com/services/flatbed-towing/) can winch it onto the bed and haul it where it needs to go.
 
 ---
 
