@@ -135,6 +135,10 @@ Get somewhere safe, turn on your hazards, stay in the vehicle if it’s safe or 
 
 Wherever you choose: home, your mechanic, a dealer or our yard.
 
+### Is there a repair shop near your Grants Pass yard?
+
+Yes. [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto repair shop, is right next door at 3461 Camp Joy Rd, Grants Pass, (541) 507-1977. We can tow you there, or to any shop you choose.
+
 ---
 
 Source: https://goodfellastowing.com/faq/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

@@ -30,6 +30,8 @@ From Camp Joy Road our trucks cover all of Grants Pass, both I-5 exits and the s
 
 The yard is also where we store vehicles after a tow. Call ahead before picking up so we can have yours ready.
 
+Need repairs after a tow? [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto repair shop, is right next door at 3461 Camp Joy Rd, (541) 507-1977. We can tow you there, or to any shop you choose.
+
 ## Guides on this topic
 
 - [Leave It to the Pros: 3 Reasons Not to Tow Your Own Car](https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/)
@@ -61,6 +63,10 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 ### Can you handle a semi broken down on I-5 near Grants Pass?
 
 Yes. Our heavy wreckers and rotators work out of Grants Pass and handle loaded semis, buses and motorhomes.
+
+### Is there a repair shop near the Grants Pass yard?
+
+Yes. [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto repair shop, is next door at 3461 Camp Joy Rd, (541) 507-1977. We can tow you there or to any shop you choose.
 
 ## Services in Grants Pass
 
