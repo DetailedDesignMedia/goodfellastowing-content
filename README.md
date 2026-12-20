@@ -62,7 +62,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 | 24/7 Towing in Ashland, OR | https://goodfellastowing.com/service-area/ashland/ | [pages/service-area-ashland.md](pages/service-area-ashland.md) |
 | 24/7 Towing in Medford, OR | https://goodfellastowing.com/service-area/medford/ | [pages/service-area-medford.md](pages/service-area-medford.md) |
 | Towing in Talent, OR \| Roadside Assistance | https://goodfellastowing.com/service-area/talent/ | [pages/service-area-talent.md](pages/service-area-talent.md) |
-| Towing in White City, OR \| 24/7 Roadside & Heavy-Duty | https://goodfellastowing.com/service-area/white-city/ | [pages/service-area-white-city.md](pages/service-area-white-city.md) |
+| Towing in White City, OR \| 24/7 Roadside | https://goodfellastowing.com/service-area/white-city/ | [pages/service-area-white-city.md](pages/service-area-white-city.md) |
 | Towing in Eagle Point, OR \| 24/7 Roadside Help | https://goodfellastowing.com/service-area/eagle-point/ | [pages/service-area-eagle-point.md](pages/service-area-eagle-point.md) |
 | Towing in Jacksonville, OR \| 24/7 Roadside | https://goodfellastowing.com/service-area/jacksonville/ | [pages/service-area-jacksonville.md](pages/service-area-jacksonville.md) |
 | Towing in Phoenix, Oregon \| I-5 & Hwy 99 | https://goodfellastowing.com/service-area/phoenix/ | [pages/service-area-phoenix.md](pages/service-area-phoenix.md) |
