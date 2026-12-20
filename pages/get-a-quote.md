@@ -3,7 +3,7 @@ title: "Get a Towing Quote, Southern Oregon"
 url: https://goodfellastowing.com/get-a-quote/
 description: "Request a towing quote from Goodfellas Towing: long-distance tows, flatbed moves, RVs, equipment and heavy-duty jobs in Southern Oregon and beyond."
 author: Goodfellas Towing
-last_updated: 2026-12-18
+last_updated: 2026-12-19
 ---
 
 # Get a Towing Quote
@@ -28,7 +28,7 @@ Tell us what you need moved and where, and dispatch will get back to you with a 
 - Exact pickup and drop-off addresses
 - Anything that makes loading harder: tight driveway, low clearance, no keys, flat tires
 
-Every job is priced on its own. In-town tows start at $135 in Grants Pass and $130 in Ashland, and heavy-duty and recovery jobs are quoted after a call. See our [pricing page](https://goodfellastowing.com/pricing/) for more.
+Every job is priced on its own. In-town tows start at $135 in Grants Pass and Medford and $130 in Ashland, and heavy-duty and recovery jobs are quoted after a call. See our [pricing page](https://goodfellastowing.com/pricing/) for more.
 
 ---
 

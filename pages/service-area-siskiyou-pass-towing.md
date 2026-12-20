@@ -46,7 +46,7 @@ That lets us send the right truck the first time.
 
 ## Both sides of the line
 
-We run calls over the Siskiyous into Northern California as well as up and down I-5 in Oregon. If you’re closer to the California side, call anyway and dispatch will tell you how soon we can get there.
+We run calls over the Siskiyous into [Northern California](https://goodfellastowing.com/service-area/yreka/) as well as up and down I-5 in Oregon. If you’re closer to the California side, call anyway and dispatch will tell you how soon we can get there.
 
 ## Winter on the Siskiyous
 

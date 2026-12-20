@@ -68,7 +68,7 @@ Yes. EVs should ride on a flatbed, and our drivers know how to load them safely.
 
 ### How much is a flatbed tow in town?
 
-In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
+In-town tows start at $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. Dispatch gives you the exact price when you call.
 
 ### Do you do long-distance flatbed tows?
 

@@ -79,7 +79,7 @@ Yes, 24/7. Give dispatch the nearest mile marker or exit and your direction of t
 
 ### How much does an emergency tow cost?
 
-In-town tows start at $135 within about 5 miles of the Grants Pass city center and $130 within about 5 miles of the Ashland city center. Dispatch quotes anything else when you call, before a truck heads out.
+In-town tows start at $135 within about 5 miles of the Grants Pass or Medford city center and $130 within about 5 miles of the Ashland city center. Dispatch quotes anything else when you call, before a truck heads out.
 
 ### How can I pay?
 

@@ -26,7 +26,7 @@ Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end 
 - **Hwy 99:** Central Point, Medford, Phoenix, Talent and Ashland. Medford and Ashland yards.
 - **Hwy 66 (Green Springs Highway) and Dead Indian Memorial Road:** east of Ashland. Ashland yard.
 
-We also run calls into Douglas County and over the state line into Northern California, and we do long hauls anywhere. If your town isn’t listed, call any of our yards. Chances are we’re already working nearby.
+We also run calls into Douglas County and over the state line into [Northern California](https://goodfellastowing.com/service-area/yreka/), and we do long hauls anywhere. If your town isn’t listed, call any of our yards. Chances are we’re already working nearby.
 
 Grants Pass yard · Josephine County
 
@@ -37,6 +37,8 @@ Grants Pass yard · Josephine County
 [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/)
 [Merlin](https://goodfellastowing.com/service-area/merlin/)
 [Rogue River](https://goodfellastowing.com/service-area/rogue-river/)
+[Williams & Murphy](https://goodfellastowing.com/service-area/williams/)
+[Selma & Kerby](https://goodfellastowing.com/service-area/selma/)
 [Cave Junction](https://goodfellastowing.com/service-area/cave-junction/)
 
 Medford yard · Jackson County
@@ -47,6 +49,9 @@ Medford yard · Jackson County
 
 [Medford](https://goodfellastowing.com/service-area/medford/)
 [Central Point](https://goodfellastowing.com/service-area/central-point/)
+[White City](https://goodfellastowing.com/service-area/white-city/)
+[Eagle Point](https://goodfellastowing.com/service-area/eagle-point/)
+[Jacksonville](https://goodfellastowing.com/service-area/jacksonville/)
 
 Ashland yard · Jackson County
 
@@ -56,6 +61,8 @@ Ashland yard · Jackson County
 
 [Ashland](https://goodfellastowing.com/service-area/ashland/)
 [Talent](https://goodfellastowing.com/service-area/talent/)
+[Phoenix](https://goodfellastowing.com/service-area/phoenix/)
+[Yreka](https://goodfellastowing.com/service-area/yreka/)
 
 ---
 
