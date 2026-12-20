@@ -1,10 +1,10 @@
 ---
 title: "Dead Battery: Jump Start or Tow?"
 url: https://goodfellastowing.com/dead-battery-jump-start-or-tow/
-description: "Car won't start in Southern Oregon? A clicking sound and dim lights usually mean a drained battery and a jump start will do. Here is when a jump works and when you need a tow."
+description: "Car won't start? Clicking and dim lights usually mean a drained battery and a jump start will do. Here's when a jump works and when you need a tow."
 author: Goodfellas Towing
 date_published: 2026-12-19
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Dead Battery: Jump Start or Tow?

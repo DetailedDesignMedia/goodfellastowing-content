@@ -1,10 +1,10 @@
 ---
 title: "Stuck in a Ditch, Snow or Mud? Winch-Outs"
 url: https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/
-description: "Slid into a ditch or stuck in snow or mud in Southern Oregon? Stop spinning the wheels and skip the tow strap. Here is how a winch-out works and when you need a tow instead."
+description: "Stuck in a ditch, snow or mud? Stop spinning the wheels and skip the tow strap. Here's how a winch-out works and when you need a tow instead."
 author: Goodfellas Towing
 date_published: 2026-12-19
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Stuck in a Ditch, Snow or Mud? When You Need a Winch-Out

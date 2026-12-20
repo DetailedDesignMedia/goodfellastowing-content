@@ -1,10 +1,10 @@
 ---
 title: "Locked Keys in Car? What to Do"
 url: https://goodfellastowing.com/locked-keys-in-car-what-to-do/
-description: "Locked your keys in the car in Southern Oregon? Check every door first, call 911 if a child or pet is inside in heat or cold, and skip the coat hanger. Here is what to do."
+description: "Locked your keys in the car in Southern Oregon? Check every door, call 911 if a child or pet is inside in heat or cold, and skip the coat hanger."
 author: Goodfellas Towing
 date_published: 2026-12-19
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Locked Your Keys in the Car? What to Do (and What Not to Try)

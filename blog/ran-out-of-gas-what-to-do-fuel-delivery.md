@@ -1,10 +1,10 @@
 ---
 title: "Ran Out of Gas? What to Do"
 url: https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/
-description: "Ran out of gas on I-5, US-199 or a Southern Oregon back road? Get off the road, turn on your hazards and stay with the car. Fuel delivery brings enough to get you to a station."
+description: "Out of gas on I-5, US-199 or a back road? Get off the road, turn on your hazards and stay with the car. Fuel delivery gets you to a station."
 author: Goodfellas Towing
 date_published: 2026-12-19
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Ran Out of Gas? What to Do Until Fuel Arrives
