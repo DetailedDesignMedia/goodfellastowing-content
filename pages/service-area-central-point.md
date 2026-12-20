@@ -3,7 +3,7 @@ title: "Towing in Central Point, OR | Light & Heavy-Duty"
 url: https://goodfellastowing.com/service-area/central-point/
 description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Towing in Central Point, OR
@@ -23,6 +23,14 @@ Central Point sits just north of Medford along I-5, with the county fairgrounds,
 - Roadside help: jump starts, lockouts, fuel and tires
 - Heavy towing and recovery for trucks on I-5
 - Calls out toward [White City](https://goodfellastowing.com/service-area/white-city/), Sams Valley and Gold Hill
+
+## Exits 33 and 35, and the truck traffic around them
+
+Central Point has two I-5 exits. Exit 33 at East Pine Street sits by the truck stops, big-box stores and the Jackson County Expo. Exit 35 at Blackwell Road and Hwy 99 is the north end of town, and Exit 40 at Gold Hill is the next one up the freeway.
+
+Big rigs break down here too: a semi that won’t restart at a truck stop, a trailer with a blown tire on a ramp, or a box truck stuck in a lot. Our heavy wreckers come from the Medford yard, so tell dispatch which exit, which side of the freeway, and what you’re hauling.
+
+For cars and pickups, give dispatch the street and nearest cross street, whether it’s on Pine Street, Biddle Road or Table Rock Road, and where you want the vehicle to go. We’ll take it home, to your mechanic, or to a shop in Central Point or Medford.
 
 ## Guides on this topic
 

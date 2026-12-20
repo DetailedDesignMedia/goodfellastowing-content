@@ -3,7 +3,7 @@ title: "Towing in Talent, OR | Roadside Assistance"
 url: https://goodfellastowing.com/service-area/talent/
 description: "Towing and roadside assistance in Talent, OR, plus Phoenix and the Hwy 99 corridor. Goodfellas Towing from nearby Ashland, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Towing in Talent, OR
@@ -23,6 +23,14 @@ Talent sits between Ashland and Medford along I-5 and Hwy 99, only a few minutes
 - Jump starts, lockouts, fuel delivery and tire changes
 - Winch-outs up Wagner Creek Road and the back roads
 - Heavy towing on the I-5 corridor
+
+## Exit 21, Hwy 99 and the roads west of town
+
+Around Talent, we cover three main areas: I-5 at Exit 21 (West Valley View Road), Hwy 99 through the middle of town, and the roads west toward the foothills. On I-5, the mile marker is the fastest way for us to find you. Talent is Exit 21, and Phoenix is Exit 24, about three miles north.
+
+Exit 21 has fuel stops and RV parks right off the freeway, so motorhomes, travel trailers and semis break down there too. Tell dispatch what you’re driving and we’ll send the right truck from Ashland, a flatbed for a car or a heavy wrecker for a rig.
+
+West of town, Wagner Creek Road and the back roads get narrow and slick in winter. If you’ve slid off, stay with the vehicle if it’s safe, and tell dispatch the nearest crossroad or address so the driver can find you.
 
 ## Guides on this topic
 
