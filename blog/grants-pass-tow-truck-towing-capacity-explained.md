@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/grants-pass-tow-truck-towing-capacity-explaine
 description: "Towing capacity explained: how engine, transmission, brakes and design decide which tow truck is right for your vehicle."
 author: Goodfellas Towing
 date_published: 2024-07-21
-last_updated: 2026-12-15
+last_updated: 2026-12-20
 ---
 
 # Towing Capacity Explained
@@ -62,6 +62,10 @@ Using the right equipment is essential for maintaining safe towing conditions. W
 Goodfellas Towing is your top choice for tow truck services. We know the stress and frustration that vehicle breakdowns can bring. That’s why we aim to make the process as smooth as possible.
 
 Don’t let a breakdown disrupt your day – contact us for prompt and professional tow truck services. With Goodfellas Towing, you’re in safe hands.
+
+## Heavy towing out of Grants Pass
+
+Our Grants Pass yard runs heavy wreckers and rotators for semis, buses and motorhomes on I-5 and US-199. When you call [(541) 660-4266](tel:+15416604266), tell dispatch what you’re driving and whether it’s loaded so we send the right truck. More on [heavy-duty towing](https://goodfellastowing.com/heavy-towing/).
 
 ---
 

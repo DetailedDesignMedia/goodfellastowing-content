@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-
 description: "Three reasons not to tow your own car: damage, safety and legal risk. Why a professional tow is the safer call in Grants Pass and Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-03-19
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Leave It to the Pros: 3 Reasons Not to Tow Your Own Car
@@ -60,6 +60,10 @@ A tow truck service operates within legal guidelines, ensuring that every tow is
 ## Goodfellas Towing: Your Expert Tow Truck Service
 
 DIY towing might seem like a quick and cheap solution, but it can quickly turn into a nightmare. From damaging your vehicle to endangering lives and breaking the law, the risks just aren’t worth it. Our tow truck service has the right equipment, training, and experience to get the job done without unnecessary risks. The next time you’re stranded, don’t try to handle it yourself. Make the call to our tow truck service and let the pros take care of it.
+
+## Towing in Grants Pass
+
+Towing your own car on I-5 or US-199 means fast traffic and narrow shoulders. Our Grants Pass yard covers both Grants Pass exits and US-199, and we’ll take your car to any shop in town or home. Call [(541) 660-4266](tel:+15416604266). More on our [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) page.
 
 ---
 

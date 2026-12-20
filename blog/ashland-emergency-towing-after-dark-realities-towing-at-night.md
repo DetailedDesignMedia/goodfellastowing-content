@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-
 description: "What night towing really involves: low light, more hazards and less time to react. How Goodfellas crews work safely after dark across Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-06-09
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # After Dark: The Realities of Towing at Night
@@ -60,6 +60,10 @@ emergency towing at night isn’t glamorous. It’s cold, dark, and often unpred
 From late-night fender benders to sudden breakdowns in the dead of winter, we’ve seen it all. And through it all, we’ve made emergency towing something people can count on no matter the hour.
 
 So next time you see flashing lights on the side of a dark highway, know this: someone’s out there doing emergency towing with focus, grit, and a deep sense of responsibility. That’s us—Goodfellas Towing—always ready, especially when it’s hardest.
+
+## At night around Ashland
+
+Ashland has three I-5 exits: 11, 14 and 19. After dark, the exit number or mile marker is the fastest way for our driver to find you, especially on the unlit grade south of town. Our Ashland yard answers 24/7 at [(458) 212-0831](tel:+14582120831).
 
 ---
 

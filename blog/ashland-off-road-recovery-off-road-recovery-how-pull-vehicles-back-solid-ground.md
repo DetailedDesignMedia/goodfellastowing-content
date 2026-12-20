@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/ashland-off-road-recovery-off-road-recovery-ho
 description: "Stuck in mud, snow or a ditch? How Goodfellas pulls cars, trucks and SUVs back to solid ground with winches and recovery gear in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-08-19
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Off-Road Recovery: How We Pull Vehicles Back to Solid Ground
@@ -58,6 +58,10 @@ Waiting to call for help usually makes things worse. Vehicles left in mud or wat
 At Goodfellas Towing, off-road recovery is one of the toughest and most rewarding parts of what we do. We’ve built our reputation on tackling the calls that others can’t or won’t. When you’re stuck, you need a solution. That’s why our team brings experience, the right trucks, and the determination to recover your vehicle, no matter what.
 
 If you find yourself buried in mud, sand, or anything in between, trust us with your off-road recovery needs. We’ve got the tools, the skill, and the grit to get you moving again.
+
+## Off-road recovery near Ashland
+
+Forest roads toward Mount Ashland and the back roads around Emigrant Lake and Hyatt Lake often have no street address. When you call our Ashland yard at [(458) 212-0831](tel:+14582120831), give dispatch GPS coordinates from your phone or the nearest road marker so the driver can find you.
 
 ---
 

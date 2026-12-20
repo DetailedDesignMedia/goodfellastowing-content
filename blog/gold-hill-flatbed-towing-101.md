@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/gold-hill-flatbed-towing-101/
 description: "How flatbed towing works, when it is the safest choice, and why it is used for AWD, luxury, damaged and low-clearance vehicles."
 author: Goodfellas Towing
 date_published: 2024-08-20
-last_updated: 2026-12-15
+last_updated: 2026-12-20
 ---
 
 # Flatbed Towing 101
@@ -47,7 +47,11 @@ Securing the vehicle properly is essential in flatbed towing. We use durable str
 
 ## Goodfellas Towing: We’ll Take Good Care of Your Vehicle
 
-At Goodfellas Towing, we know that your vehicle deserves the best care. Whether it’s a classic car, a luxury vehicle, or a damaged one. Our flatbed towing service is will provide safe and efficient transport.
+At Goodfellas Towing, we know that your vehicle deserves the best care. Whether it’s a classic car, a luxury vehicle or a damaged one, our flatbed towing service gets it there safely.
+
+## Flatbed towing in Gold Hill
+
+Gold Hill sits on I-5 at Exit 40, along Hwy 99 and Hwy 234 beside the Rogue River, between our Grants Pass and Medford yards. Either yard can send a flatbed. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 212-0831](tel:+14582120831), and see [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/).
 
 ---
 

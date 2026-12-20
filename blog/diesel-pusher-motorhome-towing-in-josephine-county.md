@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/diesel-pusher-motorhome-towing-in-josephine-co
 description: "What a diesel pusher motorhome is and how Goodfellas tows these heavy rigs safely in Josephine County and along I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2023-10-01
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Diesel Pusher Motorhome Towing in Josephine County
@@ -40,6 +40,10 @@ Diesel pushers offer several advantages. The rear engine placement provides a qu
 Whether you drive a diesel pusher or another class of motorhome, Goodfellas Towing can get it safely to the repair shop of your choice. Breakdowns happen at any hour, and our crew is available day and night. See our [RV and trailer towing](https://goodfellastowing.com/services/rv-towing/) service.
 
 Next time you’re on the road with your diesel pusher motorhome, you’ll have a better understanding of what sets it apart in the world of RVs. And should you ever need towing assistance, remember that Goodfellas Towing has you covered.
+
+## Diesel pushers in Josephine County
+
+Our Grants Pass yard on Camp Joy Road covers Josephine County, from Grants Pass and Merlin out US-199 to Cave Junction. Our heavy wreckers tow diesel pushers to an RV shop in Grants Pass or wherever you choose. Call [(541) 660-4266](tel:+15416604266) and tell dispatch the coach’s length and whether it’s pulling a car. More on [RV and trailer towing](https://goodfellastowing.com/services/rv-towing/).
 
 ---
 

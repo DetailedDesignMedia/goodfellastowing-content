@@ -77,6 +77,10 @@ Yes, but it requires careful positioning and planning. Commercial areas, loading
 
 The first step is to move to a safe position if possible and secure the area with hazard lights. Drivers should avoid attempting to move a disabled work vehicle without guidance, especially if it is loaded or sitting unevenly.
 
+## Vans and box trucks around Ashland
+
+Our Ashland yard tows delivery vans and box trucks on I-5, Hwy 99 through town and the business streets off Exit 14. Call [(458) 212-0831](tel:+14582120831) and tell dispatch the vehicle, whether it’s loaded, and where it needs to go.
+
 ---
 
 Source: https://goodfellastowing.com/ashland-delivery-van-towing-how-towing-works-delivery-vans-commercial-trucks/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.

@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/ashland-rv-towing-getting-your-home-wheels-bac
 description: "RV broke down? How Goodfellas tows motorhomes and travel trailers safely, and what to do while you wait for a truck in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-07-28
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # RV Towing: Getting Your Home on Wheels Back on Track
@@ -46,6 +46,10 @@ No matter the hour, our 24/7 response team is ready to go. You won’t be left s
 When called for an RV towing job, we know that we’re not just towing a vehicle. We’re towing memories, plans, and future miles. That’s why our RV towing team treats every recovery like it’s our own trip on the line. We take the time to handle your rig correctly and communicate clearly about where it’s going and what to expect.
 
 No matter if you’re crossing the country or camping for the weekend, we’re here to support your travel with reliable RV towing and roadside services. When the unexpected stalls your plans, our RV towing experts help move them forward again. Every call we answer means one less traveler stuck and one more back on the road.
+
+## RV towing around Ashland
+
+Ashland sits at the foot of the Siskiyou Summit, the highest point on I-5, and the climb is hard on big rigs and motorhomes. Our Ashland yard on Lowe Road tows motorhomes and travel trailers on I-5 and Hwy 66. Call [(458) 212-0831](tel:+14582120831), and see our [Siskiyou Pass towing](https://goodfellastowing.com/service-area/siskiyou-pass-towing/) page.
 
 ---
 

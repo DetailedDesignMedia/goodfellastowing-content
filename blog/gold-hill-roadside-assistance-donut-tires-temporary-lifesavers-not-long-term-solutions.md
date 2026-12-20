@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temp
 description: "Donut spare tires are made for short trips at low speed. What to know about driving on one, and when to call for a tire change or a tow in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-11-10
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Donut Tires: Temporary Lifesavers, Not Long-Term Solutions
@@ -105,6 +105,10 @@ A donut is smaller and lighter than regular tires, which throws off balance, ali
 ### **What should I do before using a donut tire**?
 
 Check the air pressure, inspect for cracks or damage, and make sure it’s mounted securely before driving.
+
+## Flat tire near Gold Hill
+
+Gold Hill sits at I-5 Exit 40, between Rogue River and Central Point. If you’re on a donut and still miles from a tire shop, we can change the tire or tow you to a shop in Grants Pass, Central Point or Medford. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 212-0831](tel:+14582120831).
 
 ---
 

@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make
 description: "A winter car checklist for Southern Oregon drivers: battery, tires, wipers, fluids and an emergency kit, so cold weather doesn't leave you stranded."
 author: Goodfellas Towing
 date_published: 2025-01-13
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Winter Car Maintenance: What to Check Before It Leaves You Stranded
@@ -54,7 +54,11 @@ Our emergency roadside assistance team has seen it all, and we’re ready to hel
 
 The New Year is full of possibilities, and a dependable vehicle is your key to exploring them. By combining regular maintenance with the support of emergency roadside assistance, you can face 2025 with confidence.
 
-At Goodfellas Towing, our emergency roadside assistance is more than just a service – we’re your partner on the road. Let’s make this year safe, smooth, and filled with adventure. Here’s to starting 2025 road-ready!
+At Goodfellas Towing, our emergency roadside assistance is more than just a service – we’re your partner on the road. Let’s make this year safe, smooth, and filled with adventure. Here’s to a safe, road-ready year!
+
+## Winter around Grants Pass
+
+Valley fog and icy mornings on I-5 over Sexton Mountain catch drivers every winter. If your car won’t start or you slide off, our Grants Pass yard answers 24/7 at [(541) 660-4266](tel:+15416604266). See [roadside assistance](https://goodfellastowing.com/services/roadside-assistance/) for jump starts, lockouts, fuel and tire changes.
 
 ---
 

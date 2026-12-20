@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/efficient-cargo-services-grants-pass-load-shif
 description: "How load shifts happen, why they make trucks unsafe, and how Goodfellas corrects shifted loads and transfers cargo for truckers along I-5 in Southern Oregon."
 author: Goodfellas Towing
 date_published: 2024-06-29
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Safe and Efficient Cargo Services: Load Shift Correction
@@ -66,6 +66,10 @@ After the load is corrected, we perform a final inspection. This ensures that th
 At Goodfellas Towing, we help truckers keep on trucking. That’s why our team is dedicated to providing top-quality load shift correction services. We use the right equipment and follow strict safety protocols to ensure that every load is handled with care. load shift correction is just one of the many ways we support the trucking industry. Our commitment to safety and reliability makes us a trusted partner for cargo services.
 
 In the trucking industry, managing load shifts and load transfers is essential. By understanding and addressing these challenges, we help ensure that goods are transported safely and efficiently. Whether it’s preventing accidents, protecting valuable cargo, or using specialized equipment, our load shift correction plays a vital role in the success of cargo transportation.
+
+## Load shifts near Grants Pass
+
+If a load shifts on the grades north of Grants Pass toward Wolf Creek, pull off where it’s safe, at an exit, a chain-up area or a truck stop, and call our Grants Pass yard at [(541) 660-4266](tel:+15416604266). Our heavy crew can correct the load or move it to another trailer. See [equipment and specialty](https://goodfellastowing.com/services/equipment-transport/).
 
 ---
 

@@ -4,7 +4,7 @@ url: https://goodfellastowing.com/grants-pass-truck-decking/
 description: "What truck decking is and how Goodfellas stacks trucks to move more of them in fewer trips, saving fleets time and miles across Southern Oregon."
 author: Goodfellas Towing
 date_published: 2025-04-09
-last_updated: 2026-12-17
+last_updated: 2026-12-20
 ---
 
 # Stacking Smarter: How We Move More Trucks in Fewer Trips
@@ -73,6 +73,10 @@ If your trucks meet the requirements and you want to cut down on cost, decking t
 Truck decking isn’t just about stacking and strapping. It’s about knowing what’s safe, what’s smart, and how to make sure your equipment gets there without a scratch. We’ve been handling truck decking for years, and we treat every unit like it’s our own. Our truck decking operators are trained for this kind of work, and our equipment is ready to take it on.
 
 So next time you’ve got more than one truck to move, give us a call. Let’s talk about how decking can save you time, money, and extra trips.
+
+## Decking from Grants Pass
+
+Decking and undecking jobs are quoted per job. Call our Grants Pass yard at [(541) 660-4266](tel:+15416604266) with how many trucks, where they’re picked up and where they’re going, or [request a quote](https://goodfellastowing.com/get-a-quote/) online.
 
 ---
 
