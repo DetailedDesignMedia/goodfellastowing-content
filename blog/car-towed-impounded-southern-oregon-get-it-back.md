@@ -28,7 +28,7 @@ December 16, 2026 · Goodfellas Towing
 - Payment. Goodfellas impound releases are cash only.
 - A police release, if the agency that ordered the tow requires one
 
-Call before you drive over so the vehicle is ready when you arrive.
+Call before you drive over so the vehicle is ready when you arrive. Goodfellas releases are available 24/7; see our [impound and vehicle release](https://goodfellastowing.com/impound/) page.
 
 ## Your rights under Oregon’s 2026 towing rules
 
