@@ -1,9 +1,9 @@
 ---
-title: "Towing in White City, OR | 24/7 Roadside & Heavy-Duty"
+title: "Towing in White City, OR | 24/7 Roadside"
 url: https://goodfellastowing.com/service-area/white-city/
 description: "Towing and roadside assistance in White City, OR, along Hwy 62 and the industrial area. Goodfellas Towing from nearby Medford, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-20
 ---
 
 # Towing in White City, OR
