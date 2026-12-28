@@ -3,7 +3,7 @@ title: "Towing in Phoenix, Oregon | I-5 & Hwy 99"
 url: https://goodfellastowing.com/service-area/phoenix/
 description: "Towing and roadside assistance in Phoenix, Oregon (Jackson County) on I-5 and Hwy 99. Goodfellas Towing from Ashland and Medford, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Phoenix, OR
@@ -28,6 +28,12 @@ The I-5 interchange at Phoenix and the Hwy 99 corridor carry steady traffic at e
 - Semi and heavy-duty towing on I-5
 - Accident towing alongside police and fire crews
 
+## Exit 24 and Fern Valley Road
+
+Phoenix has one I-5 exit: Exit 24 at Fern Valley Road. It’s a diverging diamond, the first interchange of its kind in Oregon, so traffic crosses to the left side of the road on the bridge. If you break down near it, tell dispatch which side of the freeway you’re on and whether you’re on a ramp, the bridge or Fern Valley Road.
+
+A truck stop sits right at the exit. If your rig won’t restart there, our heavy wreckers can come to you. In town, Hwy 99 runs through as Main Street.
+
 ## Guides on this topic
 
 - [Oregon’s Move Over Law: What to Do When You Pass a Tow Truck](https://goodfellastowing.com/oregon-move-over-law-tow-trucks/)
@@ -39,10 +45,6 @@ The I-5 interchange at Phoenix and the Hwy 99 corridor carry steady traffic at e
 
 Our Ashland and Medford yards are both close. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
 
-### Which yard serves Phoenix?
-
-Our Ashland and Medford yards both cover Phoenix. Any of our numbers gets you a truck.
-
 ### Can you tow a semi on I-5 near Phoenix?
 
 Yes. Our heavy wreckers and rotators handle loaded semis, buses and motorhomes on I-5.
@@ -50,10 +52,6 @@ Yes. Our heavy wreckers and rotators handle loaded semis, buses and motorhomes o
 ### Can you tow my car to a shop in Medford or Ashland?
 
 Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
-
-### Are you open 24/7 in Phoenix?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ### Is this Phoenix, Arizona?
 

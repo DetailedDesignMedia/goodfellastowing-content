@@ -3,7 +3,7 @@ title: "Towing in Central Point, OR | Light & Heavy-Duty"
 url: https://goodfellastowing.com/service-area/central-point/
 description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-20
+last_updated: 2026-12-27
 ---
 
 # Towing in Central Point, OR
@@ -38,10 +38,6 @@ For cars and pickups, give dispatch the street and nearest cross street, whether
 - [Donut Tires: Temporary Lifesavers, Not Long-Term Solutions](https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/)
 
 ## Common questions
-
-### Which yard serves Central Point?
-
-Our Medford yard is the closest, but any of our numbers gets you a truck.
 
 ### How fast can you get to Central Point?
 

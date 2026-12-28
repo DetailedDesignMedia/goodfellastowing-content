@@ -3,7 +3,7 @@ title: "Towing in Williams, Murphy & Applegate, OR"
 url: https://goodfellastowing.com/service-area/williams/
 description: "Towing and roadside assistance in Williams, Murphy and the Applegate, OR, along Hwy 238 and Williams Highway. Goodfellas Towing, 24/7. (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Williams, Murphy & Applegate, OR
@@ -52,14 +52,6 @@ Yes. Winch-outs are a big part of our work on rural roads. If the vehicle can be
 ### Can you tow a trailer or farm equipment?
 
 Yes. Tell dispatch what it is and how much it weighs, and we’ll send the right truck or trailer.
-
-### Which yard serves Williams and Murphy?
-
-Our Grants Pass yard on Camp Joy Road. Any of our numbers gets you a truck.
-
-### Are you open 24/7 out here?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ## Services in Williams & Murphy
 

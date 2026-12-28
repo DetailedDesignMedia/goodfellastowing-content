@@ -3,7 +3,7 @@ title: "Towing in Eagle Point, OR | 24/7 Roadside Help"
 url: https://goodfellastowing.com/service-area/eagle-point/
 description: "Towing, roadside assistance and winch-outs in Eagle Point, OR and along Hwy 62 toward Shady Cove. Goodfellas Towing, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Eagle Point, OR
@@ -30,6 +30,12 @@ Past Eagle Point, Hwy 62 climbs toward Shady Cove, Lost Creek Lake and Crater La
 
 Heading up toward the lakes or the mountains? Save our number before you lose cell signal: [(458) 212-0831](tel:+14582120831).
 
+## Telling us where you are
+
+Eagle Point calls itself the Gateway to the Lakes. Hwy 62 carries traffic up to Shady Cove and Lost Creek Lake, and Royal Avenue and Linn Road connect over to Hwy 140. Little Butte Creek runs right through town, and many of the roads around it are narrow and rural.
+
+When you call, tell dispatch which road you’re on, the nearest cross street or mile marker, and whether you’re pulling a boat or camper. That way we send the right truck the first time.
+
 ## Guides on this topic
 
 - [Winter Roads and Holiday Travel: Tips to Keep Rolling](https://goodfellastowing.com/winter-roads-holiday-stress-tips-keep-rolling-butte-falls-roadside-assistance/)
@@ -52,14 +58,6 @@ Yes. Winch-outs are a big part of our work on rural roads. If the vehicle can be
 ### Can you tow an RV or boat trailer from a campground?
 
 Yes. We tow motorhomes, campers and trailers, and can winch them out of soft ground first if needed.
-
-### Which yard serves Eagle Point?
-
-Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
-
-### Are you open 24/7 in Eagle Point?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ## Services in Eagle Point
 

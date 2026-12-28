@@ -3,7 +3,7 @@ title: "Towing in Jacksonville, OR | 24/7 Roadside"
 url: https://goodfellastowing.com/service-area/jacksonville/
 description: "Towing and roadside assistance in Jacksonville, OR and along Hwy 238 toward Ruch and the Applegate. Goodfellas Towing, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Jacksonville, OR
@@ -28,6 +28,10 @@ Jacksonville’s historic downtown has tight streets and tight parking, and summ
 - Winch-outs from rural roads and driveways
 - RV and trailer towing
 
+## Britt nights
+
+From June through September, Britt Festival concerts fill Jacksonville’s lots and side streets with cars. If yours won’t start after a show, or you come back to a flat tire, call [(458) 212-0831](tel:+14582120831) and tell dispatch which lot or street you’re on. We can jump it, change the tire or tow it home.
+
 ## Guides on this topic
 
 - [Clearance Issues: Towing in Tight Spaces](https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/)
@@ -50,14 +54,6 @@ Yes. Tell dispatch where the car is parked and how tight the spot is, so we send
 ### Can you tow my car to a shop in Medford?
 
 Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
-
-### Which yard serves Jacksonville?
-
-Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
-
-### Are you open 24/7 in Jacksonville?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ## Services in Jacksonville
 

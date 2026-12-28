@@ -3,7 +3,7 @@ title: "Towing in White City, OR | 24/7 Roadside"
 url: https://goodfellastowing.com/service-area/white-city/
 description: "Towing and roadside assistance in White City, OR, along Hwy 62 and the industrial area. Goodfellas Towing from nearby Medford, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-20
+last_updated: 2026-12-27
 ---
 
 # Towing in White City, OR
@@ -28,6 +28,12 @@ White City has one of the Rogue Valley’s biggest industrial areas, with mills,
 - Semi, box truck and equipment towing
 - Recoveries off Hwy 62, Table Rock Road and the back roads toward Sams Valley
 
+## The industrial park and Hwy 140
+
+White City’s industrial park runs along Agate Road and the lettered avenues off Crater Lake Highway, with rail spurs, loading docks and trucks coming and going all day. If a truck won’t start at a dock or a trailer is stuck in a yard, give dispatch the street and the business name so the wrecker finds the right gate.
+
+White City is also where Hwy 140 starts its climb east toward Lake of the Woods and Klamath Falls. It’s a mountain highway with snow and ice in winter. If you’re stuck on Hwy 140, call [(458) 212-0831](tel:+14582120831) and dispatch will tell you how soon a truck can get to you.
+
 ## Guides on this topic
 
 - [Load Shift Correction: Getting Cargo Back in Line](https://goodfellastowing.com/efficient-cargo-services-grants-pass-load-shift-correction/)
@@ -39,10 +45,6 @@ White City has one of the Rogue Valley’s biggest industrial areas, with mills,
 
 Our Medford yard is the closest. In and around town it is usually 30 to 90 minutes. Dispatch gives you a real ETA when you call, and weather and traffic can change it.
 
-### Which yard serves White City?
-
-Our Medford yard on North Pacific Highway. Any of our numbers gets you a truck.
-
 ### Can you tow a semi or work truck out of the industrial area?
 
 Yes. Our heavy wreckers and rotators handle loaded semis, box trucks and work trucks. Tell dispatch about the load when you call.
@@ -50,10 +52,6 @@ Yes. Our heavy wreckers and rotators handle loaded semis, box trucks and work tr
 ### Can you tow my car to a shop in Medford or Central Point?
 
 Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
-
-### Are you open 24/7 in White City?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ### Where do I pick up a car you towed?
 

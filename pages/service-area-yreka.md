@@ -3,7 +3,7 @@ title: "Towing in Yreka, CA & Siskiyou County"
 url: https://goodfellastowing.com/service-area/yreka/
 description: "Towing in Yreka, CA and Siskiyou County: Grenada, Montague, Hornbrook, Klamath River and I-5. Goodfellas Towing from Ashland, 24/7. (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Yreka, CA
@@ -62,10 +62,6 @@ Yes. Our heavy wreckers and rotators handle loaded semis, car carriers and RVs o
 ### Can you tow my car back to Oregon?
 
 Yes. We’ll take it to a shop in Yreka, back to Ashland or Medford, or anywhere you choose.
-
-### Are you open 24/7 in Siskiyou County?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ## Services in Yreka
 

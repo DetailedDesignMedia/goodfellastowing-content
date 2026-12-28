@@ -3,7 +3,7 @@ title: "Towing in Selma & Kerby, OR | US-199 Roadside"
 url: https://goodfellastowing.com/service-area/selma/
 description: "Towing and roadside assistance in Selma and Kerby, OR, plus Wilderville and Wonder on US-199. Goodfellas Towing from Grants Pass, 24/7. (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Selma & Kerby, OR
@@ -50,14 +50,6 @@ Yes. We bring enough fuel to get you to the next station.
 ### Can you tow my car to a shop in Grants Pass?
 
 Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your home.
-
-### Which yard serves Selma and Kerby?
-
-Our Grants Pass yard on Camp Joy Road. Any of our numbers gets you a truck.
-
-### Are you open 24/7 on US-199?
-
-Yes. We answer 24 hours a day, 7 days a week, every day of the year.
 
 ## Services in Selma & Kerby
 
