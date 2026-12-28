@@ -3,7 +3,7 @@ title: "24/7 Towing in Grants Pass, OR"
 url: https://goodfellastowing.com/service-area/grants-pass/
 description: "Goodfellas Towing in Grants Pass, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3465 Camp Joy Rd. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-20
+last_updated: 2026-12-27
 ---
 
 # Towing in Grants Pass, OR
@@ -41,6 +41,10 @@ Need repairs after a tow? [DNA Performance](https://www.dnaperformancegp.com/), 
 ![Overturned trailer beside I-5 near Sunny Valley](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rollover-i5-sunny-valley.webp)
 
 **Rollover near Sunny Valley.** A truck rolled over beside I-5 near Sunny Valley. Our heavy wreckers uprighted it and cleared the scene.
+
+![Goodfellas tow truck helping with traffic control at Cruise the Rogue in Grants Pass](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-traffic-control-cruise-the-rogue-grants-pass.webp)
+
+**Traffic control at Cruise the Rogue.** Our trucks helped with traffic control at the Cruise the Rogue car event in Grants Pass.
 
 ## Guides on this topic
 

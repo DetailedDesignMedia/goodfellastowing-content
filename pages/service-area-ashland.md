@@ -3,7 +3,7 @@ title: "24/7 Towing in Ashland, OR"
 url: https://goodfellastowing.com/service-area/ashland/
 description: "Goodfellas Towing in Ashland, OR: 24/7 towing, roadside assistance and heavy recovery from 160 Lowe Rd. I-5 Siskiyou Pass coverage. Call (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-20
+last_updated: 2026-12-27
 ---
 
 # Towing in Ashland, OR
@@ -37,6 +37,14 @@ South of Ashland, I-5 climbs over Siskiyou Summit, the highest point on the enti
 ![Flatbed truck being set back on its wheels by a rotator outside Ashland](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rotator-flatbed-truck-ashland.webp)
 
 **Rotator work outside Ashland.** Our rotator set a loaded flatbed truck back on its wheels off a narrow road outside Ashland.
+
+![Goodfellas rotator rigged to a tall load on a flatbed trailer near Ashland, hills behind](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rotator-tall-load-ashland.webp)
+
+**Rigging a tall load near Ashland.** Our Ashland crew set up the rotator to lift a tall load on a flatbed trailer, with the hills behind them.
+
+![Semi trailer on its side against a highway guardrail in the early morning, Goodfellas Ashland crew on the call](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-semi-trailer-guardrail-ashland.webp)
+
+**Semi off the road, early morning.** A loaded semi went off the road early one morning, with its trailer on its side against the guardrail and the cab down in the brush. Our Ashland crew handled the recovery.
 
 ## Guides on this topic
 

@@ -3,7 +3,7 @@ title: "24-Hour Emergency Towing in Medford, OR"
 url: https://goodfellastowing.com/service-area/medford/
 description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 212-0831."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-27
 ---
 
 # Towing in Medford, OR
@@ -33,6 +33,24 @@ Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater La
 - Heavy towing for commercial trucks, buses and RVs
 - Private property towing for businesses and apartment complexes
 
+## Heavy towing and semi recovery in Medford
+
+Medford sits on the busiest stretch of I-5 in Southern Oregon, with heavy truck traffic at exits 27 and 30 and out Crater Lake Highway. Our Medford yard runs heavy wreckers and rotators, so a stuck semi, bus or loaded trailer doesn’t wait on a truck from Grants Pass. Call [(458) 212-0831](tel:+14582120831), day or night.
+
+- Semi and tractor-trailer towing on I-5, Hwy 62 and Hwy 99
+- Rollover and jackknife recovery with [rotators](https://goodfellastowing.com/services/rotator-service/)
+- Load shifts and cargo trouble on loaded trailers
+- Bus, RV and motorhome towing
+- Long-distance [heavy towing](https://goodfellastowing.com/heavy-towing/), like the Redding-to-Medford run below
+
+More on our [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) work.
+
+## From the job
+
+![Goodfellas heavy wrecker at dusk on a long-distance tow from Redding to Medford](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-heavy-wrecker-redding-to-medford.webp)
+
+**Long tow from Redding to Medford.** One of our heavy wreckers made the run about 150 miles up I-5 from Redding, California, to Medford.
+
 ## Guides on this topic
 
 - [Goodfellas Towing Now Has a Medford Yard on North Pacific Highway](https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/)
@@ -42,6 +60,10 @@ Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater La
 ### Which Goodfellas yard serves Medford?
 
 Our Medford yard at 3650 N Pacific Highway. Any of our numbers gets you a truck.
+
+### Can you recover a semi or bus in Medford?
+
+Yes. Our Medford yard runs heavy wreckers and rotators for semis, buses, RVs and loaded trailers on I-5, Hwy 62 and Hwy 99. Call (458) 212-0831 any time.
 
 ### Can I pick up my vehicle at the Medford yard?
 
