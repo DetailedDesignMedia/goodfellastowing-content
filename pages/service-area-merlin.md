@@ -35,7 +35,7 @@ North of town, I-5 runs from the North Grants Pass exit (58) past the Merlin exi
 
 ### Frozen-salmon semi out of the ditch near Hugo.
 
-![Goodfellas crew pulling a semi out of a ditch at night with a heavy wrecker](https://goodfellastowing.com/wp-content/uploads/2023/05/goodfellas-semi-towing-3.jpg)
+![Goodfellas crew pulling a semi out of a ditch at night with a heavy wrecker](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-semi-recovery-hugo-i5.webp)
 
 A semi hauling a full load of frozen salmon went off I-5 near milepost 66 in Hugo. Our crew used three wreckers to lift the rig out without unloading the trailer, and none of the load was lost.
 
