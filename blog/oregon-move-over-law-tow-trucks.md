@@ -49,7 +49,7 @@ A night rollover beside the interstate, August 2026. Work like this happens a fe
 
 Goodfellas runs [roadside assistance](https://goodfellastowing.com/services/roadside-assistance/), [emergency towing](https://goodfellastowing.com/services/emergency-towing/) and [accident recovery](https://goodfellastowing.com/services/accident-recovery/) from Grants Pass, Medford and Ashland, 24/7.
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -81,4 +81,4 @@ Yes. Since 2018, Oregon’s Move Over law applies to any vehicle stopped with ha
 
 ---
 
-Source: https://goodfellastowing.com/oregon-move-over-law-tow-trucks/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/oregon-move-over-law-tow-trucks/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

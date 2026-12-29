@@ -65,4 +65,4 @@ Forest roads toward Mount Ashland and the back roads around Emigrant Lake and Hy
 
 ---
 
-Source: https://goodfellastowing.com/ashland-off-road-recovery-off-road-recovery-how-pull-vehicles-back-solid-ground/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/ashland-off-road-recovery-off-road-recovery-how-pull-vehicles-back-solid-ground/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

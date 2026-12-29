@@ -62,4 +62,4 @@ Valley fog and icy mornings on I-5 over Sexton Mountain catch drivers every wint
 
 ---
 
-Source: https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/grants-pass-emergency-roadside-assistance-make-2025-your-smoothest-year-road/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

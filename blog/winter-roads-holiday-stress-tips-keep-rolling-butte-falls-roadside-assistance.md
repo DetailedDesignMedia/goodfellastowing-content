@@ -81,4 +81,4 @@ Drive slowly, leave extra space between vehicles, brake gently, and avoid sudden
 
 ---
 
-Source: https://goodfellastowing.com/winter-roads-holiday-stress-tips-keep-rolling-butte-falls-roadside-assistance/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/winter-roads-holiday-stress-tips-keep-rolling-butte-falls-roadside-assistance/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

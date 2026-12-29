@@ -62,7 +62,7 @@ The burned trailer box lifted onto a flatbed for removal.
 
 If you run trucks through Southern Oregon, save our numbers before you need them. See [heavy-duty towing](https://goodfellastowing.com/heavy-towing/), [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) and [accident recovery](https://goodfellastowing.com/services/accident-recovery/).
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -94,4 +94,4 @@ Sometimes. Goodfellas can transfer salvageable freight and has reefer storage to
 
 ---
 
-Source: https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/semi-truck-trailer-fire-what-to-do/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

@@ -41,4 +41,4 @@ We handle Class A motorhomes, fifth wheels and travel trailers across Josephine 
 
 ---
 
-Source: https://goodfellastowing.com/rv-towing-company-grants-pass-or/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/rv-towing-company-grants-pass-or/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

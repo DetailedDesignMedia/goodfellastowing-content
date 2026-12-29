@@ -19,7 +19,7 @@ December 16, 2026 · Goodfellas Towing
 
 - **Towed from a parking lot or apartment complex?** Look for the towing sign at the lot entrance. Oregon DOJ says the tower must give you its phone number, where the vehicle is, what it costs to get it back and which payments it accepts.
 - **Towed by police or after a crash?** Call the non-emergency line for the agency that had it towed: city police, the county sheriff or Oregon State Police. They will tell you which company has it.
-- **Towed by Goodfellas?** Call the yard that towed it: Grants Pass [(541) 660-4266](tel:+15416604266), or Medford and Ashland [(458) 212-0831](tel:+14582120831).
+- **Towed by Goodfellas?** Call the yard that towed it: Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831).
 
 ## Step 2: Bring the right things
 
@@ -51,7 +51,7 @@ For a private property tow, you can file a complaint with the Oregon State Board
 
 Questions about a Goodfellas tow? Call the yard. We would rather sort it out on the phone. See also our [FAQ](https://goodfellastowing.com/faq/) and [contact page](https://goodfellastowing.com/contact-us/).
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -86,4 +86,4 @@ Need your vehicle back? Call the yard that towed it: [Grants Pass](https://goodf
 
 ---
 
-Source: https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/car-towed-impounded-southern-oregon-get-it-back/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

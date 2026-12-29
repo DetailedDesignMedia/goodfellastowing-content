@@ -108,8 +108,8 @@ Check the air pressure, inspect for cracks or damage, and make sure it’s mount
 
 ## Flat tire near Gold Hill
 
-Gold Hill sits at I-5 Exit 40, between Rogue River and Central Point. If you’re on a donut and still miles from a tire shop, we can change the tire or tow you to a shop in Grants Pass, Central Point or Medford. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 212-0831](tel:+14582120831).
+Gold Hill sits at I-5 Exit 40, between Rogue River and Central Point. If you’re on a donut and still miles from a tire shop, we can change the tire or tow you to a shop in Grants Pass, Central Point or Medford. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 225-9119](tel:+14582259119).
 
 ---
 
-Source: https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/gold-hill-roadside-assistance-donut-tires-temporary-lifesavers-not-long-term-solutions/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

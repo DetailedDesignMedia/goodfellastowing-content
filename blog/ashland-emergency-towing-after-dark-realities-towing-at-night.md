@@ -67,4 +67,4 @@ Ashland has three I-5 exits: 11, 14 and 19. After dark, the exit number or mile 
 
 ---
 
-Source: https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/ashland-emergency-towing-after-dark-realities-towing-at-night/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

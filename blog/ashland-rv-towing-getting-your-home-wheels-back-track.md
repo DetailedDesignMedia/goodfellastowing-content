@@ -53,4 +53,4 @@ Ashland sits at the foot of the Siskiyou Summit, the highest point on I-5, and t
 
 ---
 
-Source: https://goodfellastowing.com/ashland-rv-towing-getting-your-home-wheels-back-track/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/ashland-rv-towing-getting-your-home-wheels-back-track/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

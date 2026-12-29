@@ -67,4 +67,4 @@ Towing your own car on I-5 or US-199 means fast traffic and narrow shoulders. Ou
 
 ---
 
-Source: https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/grants-pass-tow-truck-service-leave-it-pros-3-reasons-not-tow-your-own-car/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

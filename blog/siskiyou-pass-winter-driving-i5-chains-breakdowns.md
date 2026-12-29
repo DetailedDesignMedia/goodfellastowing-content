@@ -52,7 +52,7 @@ Commercial drivers will find chain-up areas before the checkpoints, where there 
 
 Goodfellas runs light-duty tows, flatbeds, roadside help and heavy recovery out of Ashland, 24/7. We handle everything from a car that slid into the ditch to a jackknifed semi. For cars and pickups, see [winch-outs](https://goodfellastowing.com/services/roadside-assistance/winch-out/) and [emergency towing](https://goodfellastowing.com/services/emergency-towing/); for trucks, see [heavy-duty towing](https://goodfellastowing.com/heavy-towing/) and [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/).
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -86,4 +86,4 @@ Goodfellas Towing dispatches 24/7 from its Ashland yard at the foot of the pass,
 
 ---
 
-Source: https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

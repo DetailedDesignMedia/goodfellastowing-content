@@ -84,4 +84,4 @@ Yes, but it often takes extra room and time. We may need to disconnect the trail
 
 ---
 
-Source: https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/towing-in-tight-spaces-low-clearance/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

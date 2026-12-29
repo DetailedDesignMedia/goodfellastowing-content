@@ -38,4 +38,4 @@ Trailers off the road, dropped loads and rollovers are routine work for our crew
 
 ---
 
-Source: https://goodfellastowing.com/heavy-recovery-rogue-river-or/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/heavy-recovery-rogue-river-or/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

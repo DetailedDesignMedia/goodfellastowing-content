@@ -107,4 +107,4 @@ If you need a team that treats accident recovery with urgency and skill, Goodfel
 
 ---
 
-Source: https://goodfellastowing.com/ashland-accident-recovery-freight-hits-pavement-why-cargo-spills-cant-wait/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/ashland-accident-recovery-freight-hits-pavement-why-cargo-spills-cant-wait/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

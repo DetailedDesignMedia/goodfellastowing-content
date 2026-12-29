@@ -60,7 +60,7 @@ This was a mutual-aid call. Bill’s Towing of Oregon asked Goodfellas to bring 
 
 See our [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) and [equipment transport](https://goodfellastowing.com/services/equipment-transport/) pages for what we haul and recover.
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -88,4 +88,4 @@ Big rig down on I-5? Our [semi truck and heavy-duty towing](https://goodfellasto
 
 ---
 
-Source: https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/rotator-combine-recovery-i5-roseburg/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

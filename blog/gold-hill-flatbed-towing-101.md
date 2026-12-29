@@ -51,8 +51,8 @@ At Goodfellas Towing, we know that your vehicle deserves the best care. Whether 
 
 ## Flatbed towing in Gold Hill
 
-Gold Hill sits on I-5 at Exit 40, along Hwy 99 and Hwy 234 beside the Rogue River, between our Grants Pass and Medford yards. Either yard can send a flatbed. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 212-0831](tel:+14582120831), and see [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/).
+Gold Hill sits on I-5 at Exit 40, along Hwy 99 and Hwy 234 beside the Rogue River, between our Grants Pass and Medford yards. Either yard can send a flatbed. Call Grants Pass at [(541) 660-4266](tel:+15416604266) or Medford at [(458) 225-9119](tel:+14582259119), and see [flatbed towing](https://goodfellastowing.com/services/flatbed-towing/).
 
 ---
 
-Source: https://goodfellastowing.com/gold-hill-flatbed-towing-101/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/gold-hill-flatbed-towing-101/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

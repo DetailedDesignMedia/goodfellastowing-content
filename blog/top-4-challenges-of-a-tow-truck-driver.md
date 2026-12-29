@@ -43,4 +43,4 @@ We know what our drivers face every day, and we are proud of the experienced cre
 
 ---
 
-Source: https://goodfellastowing.com/top-4-challenges-of-a-tow-truck-driver/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/top-4-challenges-of-a-tow-truck-driver/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

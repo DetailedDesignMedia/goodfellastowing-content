@@ -13,7 +13,7 @@ December 16, 2026 · Goodfellas Towing
 
 ![Goodfellas heavy wrecker lifting the front of a stainless tanker truck on a forest highway with traffic cones](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-heavy-wrecker-tanker-recovery-1024x683.jpg)
 
-**The short version:** Goodfellas Towing has a third yard, in Medford, at **3650 N Pacific Hwy, Medford, OR 97501**. It dispatches 24 hours a day, 7 days a week. Until the Medford yard’s own phone line is connected, call [(458) 212-0831](tel:+14582120831), the same number as our Ashland yard. Any Goodfellas number gets you a truck.
+**The short version:** Goodfellas Towing has a third yard, in Medford, at **3650 N Pacific Hwy, Medford, OR 97501**. It dispatches 24 hours a day, 7 days a week. Call the Medford yard directly at [(458) 225-9119](tel:+14582259119). Any Goodfellas number gets you a truck.
 
 ## Why a Medford yard
 
@@ -34,7 +34,7 @@ Trucks staged at a Goodfellas yard, summer 2026.
 ## Which Goodfellas yard should you call?
 
 - **Grants Pass**, 3465 Camp Joy Rd: Josephine County, Merlin, Rogue River, Cave Junction and the north end of the valley. [(541) 660-4266](tel:+15416604266)
-- **Medford**, 3650 N Pacific Hwy: Medford, Central Point, White City and the middle of the valley. [(458) 212-0831](tel:+14582120831) for now
+- **Medford**, 3650 N Pacific Hwy: Medford, Central Point, White City and the middle of the valley. [(458) 225-9119](tel:+14582259119)
 - **Ashland**, 160 Lowe Rd, Ste B: Ashland, Talent, Phoenix and I-5 over the Siskiyou Pass. [(458) 212-0831](tel:+14582120831)
 
 If you are not sure, call any of them. Dispatch sends the closest truck.
@@ -49,7 +49,7 @@ Every price depends on the vehicle, the distance and the situation. Dispatch giv
 
 More about Medford coverage is on our [Medford towing page](https://goodfellastowing.com/service-area/medford/) and [Central Point page](https://goodfellastowing.com/service-area/central-point/).
 
-**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266) or Medford and Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
+**Need a truck now?** Call Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) or Ashland [(458) 212-0831](tel:+14582120831). Goodfellas dispatches 24/7 from all three yards.
 
 ## Common questions
 
@@ -59,7 +59,7 @@ At 3650 N Pacific Hwy, Medford, OR 97501, on Highway 99 in north Medford.
 
 ### What number do I call for Goodfellas in Medford?
 
-Call (458) 212-0831 for now. The Medford yard’s own line is coming soon; until then it shares the Ashland number. Any Goodfellas number gets you a truck.
+Call (458) 225-9119. That rings the Medford yard directly. Any Goodfellas number gets you a truck.
 
 ### Is the Medford yard open 24/7?
 
@@ -75,4 +75,4 @@ Yes. Call the yard first, then bring a photo ID, current registration or title, 
 
 ---
 
-Source: https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/medford-towing-yard-north-pacific-highway/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

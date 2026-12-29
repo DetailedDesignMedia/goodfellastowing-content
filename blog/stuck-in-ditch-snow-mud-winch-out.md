@@ -56,8 +56,8 @@ The driver hooks to solid points and pulls slowly to avoid damage. Check the car
 
 Yes. Winch-outs are a big part of our winter work on the pass.
 
-Need help now? Call our Grants Pass yard at [(541) 660-4266](tel:+15416604266) or our Medford and Ashland yards at [(458) 212-0831](tel:+14582120831). We answer 24 hours a day, 7 days a week.
+Need help now? Call our Grants Pass yard at [(541) 660-4266](tel:+15416604266), our Medford yard at [(458) 225-9119](tel:+14582259119) or our Ashland yard at [(458) 212-0831](tel:+14582120831). We answer 24 hours a day, 7 days a week.
 
 ---
 
-Source: https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/stuck-in-ditch-snow-mud-winch-out/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.
