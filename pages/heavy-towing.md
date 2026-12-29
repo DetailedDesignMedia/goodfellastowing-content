@@ -3,7 +3,7 @@ title: "Semi Truck & Heavy-Duty Towing on I-5"
 url: https://goodfellastowing.com/heavy-towing/
 description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-28
 ---
 
 # Heavy-Duty Towing
@@ -17,7 +17,7 @@ Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified op
 
 ## Keep your downtime down
 
-When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and [rotators](https://goodfellastowing.com/services/rotator-service/) out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit.
+When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and [rotators](https://goodfellastowing.com/services/rotator-service/) out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit. For the biggest jobs, the heavy fleet includes a 60-ton recovery truck.
 
 ## Semi truck and big rig towing on I-5
 
@@ -26,6 +26,32 @@ I-5 through Southern Oregon is hard on big rigs. North of Grants Pass the inters
 If the truck is on its side or jackknifed, it needs [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) before it can be towed. Our crews do both, so one call covers it.
 
 From our blog: [why trucks jackknife](https://goodfellastowing.com/i-5-tractor-trailer-recovery-why-trucks-jackknife-how-prevent-it/), [what sends a tractor-trailer onto its side](https://goodfellastowing.com/i-5-semi-recovery-rollovers-what-sends-tractor-trailer-onto-side/), [the big rig breakdown mistakes that cost hours](https://goodfellastowing.com/big-rig-breakdown-mistakes-i-5-heavy-towing/) and [driving the Siskiyou Pass in winter](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/).
+
+## From the job
+
+### Frozen-salmon semi out of the ditch near Hugo.
+
+![Goodfellas crew pulling a semi out of a ditch at night with a heavy wrecker](https://goodfellastowing.com/wp-content/uploads/2023/05/goodfellas-semi-towing-3.jpg)
+
+A semi hauling a full load of frozen salmon went off I-5 near milepost 66 in Hugo. Our crew used three wreckers to lift the rig out without unloading the trailer, and none of the load was lost.
+
+### Semi off the road, early morning.
+
+![Semi trailer on its side against a highway guardrail in the early morning, Goodfellas Ashland crew on the call](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-semi-trailer-guardrail-ashland.webp)
+
+A loaded semi went off the road early one morning, with its trailer on its side against the guardrail and the cab down in the brush. Our Ashland crew handled the recovery.
+
+### Rigging a tall load near Ashland.
+
+![Goodfellas rotator rigged to a tall load on a flatbed trailer near Ashland, hills behind](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-rotator-tall-load-ashland.webp)
+
+Our Ashland crew set up the rotator to lift a tall load on a flatbed trailer, with the hills behind them.
+
+### Long tow from Redding to Medford.
+
+![Goodfellas heavy wrecker at dusk on a long-distance tow from Redding to Medford](https://goodfellastowing.com/wp-content/uploads/2026/12/goodfellas-heavy-wrecker-redding-to-medford.webp)
+
+One of our heavy wreckers made the run about 150 miles up I-5 from Redding, California, to Medford.
 
 ## Heavy-duty services
 

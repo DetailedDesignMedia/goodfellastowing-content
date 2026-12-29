@@ -3,7 +3,7 @@ title: "Towing in Cave Junction, OR | Illinois Valley"
 url: https://goodfellastowing.com/service-area/cave-junction/
 description: "Towing, roadside help and heavy recovery in Cave Junction, OR and the Illinois Valley along US-199. Goodfellas Towing, 24/7. Call (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2026-12-28
 ---
 
 # Towing in Cave Junction, OR
@@ -25,6 +25,12 @@ Cave Junction sits about 30 miles southwest of Grants Pass on US-199, the Redwoo
 - Winch-outs and recoveries off rural and forest roads
 
 Visiting the Oregon Caves or camping in the Siskiyous? Save our number before you lose cell signal: [(541) 660-4266](tel:+15416604266).
+
+## Hayes Hill and the road to the Oregon Caves
+
+Between Grants Pass and Selma, US-199 climbs over Hayes Hill, and the curves near the summit are some of the trickiest on the highway. If you need us there, tell dispatch which side of the summit you’re on and which way you were headed.
+
+In Cave Junction, OR-46 (the Caves Highway) runs about 20 miles east to the Oregon Caves. The last stretch is narrow, steep and winding, and the Park Service doesn’t recommend large RVs or travel trailers past Grayback Campground, around milepost 12. Free RV and trailer parking is available at the Illinois Valley Visitor Center, 201 Caves Highway. If a motorhome or trailer breaks down or gets stuck on the way up, we do [RV and trailer towing](https://goodfellastowing.com/services/rv-towing/). Give dispatch the nearest milepost.
 
 ## Guides on this topic
 

@@ -3,7 +3,7 @@ title: "Towing in Williams, Murphy & Applegate, OR"
 url: https://goodfellastowing.com/service-area/williams/
 description: "Towing and roadside assistance in Williams, Murphy and the Applegate, OR, along Hwy 238 and Williams Highway. Goodfellas Towing, 24/7. (541) 660-4266."
 author: Goodfellas Towing
-last_updated: 2026-12-27
+last_updated: 2026-12-28
 ---
 
 # Towing in Williams, Murphy & Applegate, OR
@@ -17,7 +17,7 @@ Towing, roadside help and recovery in Williams, Murphy and the Applegate Valley,
 
 ## Williams, Murphy and Hwy 238
 
-Murphy sits just south of Grants Pass where Hwy 238 meets Williams Highway. From there, Hwy 238 runs east through the Applegate Valley and Williams Highway heads south into the Williams valley. Our Grants Pass yard on Camp Joy Road covers all of it. Call [(541) 660-4266](tel:+15416604266) any time, day or night.
+Murphy sits just south of Grants Pass on Hwy 238. From there, Hwy 238 runs east through the Applegate Valley, and Water Gap Road and Williams Highway head south into the Williams valley. Our Grants Pass yard on Camp Joy Road covers all of it. Call [(541) 660-4266](tel:+15416604266) any time, day or night.
 
 ## Country roads, long driveways
 
@@ -29,6 +29,10 @@ Out here the calls are often on narrow county roads, gravel driveways and steep 
 - Trailer, RV and equipment towing
 
 Cell signal can be spotty in the hills. Save our number before you head out: [(541) 660-4266](tel:+15416604266).
+
+## Two ways in: Water Gap Road and Provolt
+
+Most people reach Williams one of two ways: Water Gap Road, which leaves Hwy 238 a couple of miles west of Provolt, or Williams Highway, which turns off at Provolt and follows Williams Creek about six miles up the valley. When you call, tell dispatch which road you’re on and the nearest cross road or mile marker. Addresses out here can be hard to find in the dark.
 
 ## Guides on this topic
 
