@@ -96,4 +96,4 @@ Yes. [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto rep
 
 ---
 
-Source: https://goodfellastowing.com/service-area/grants-pass/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/grants-pass/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

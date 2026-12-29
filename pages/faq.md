@@ -25,7 +25,7 @@ Yes. All three yards dispatch 24 hours a day, 7 days a week, holidays included.
 
 ### Which yard should I call?
 
-Call the one closest to you: Grants Pass (541) 660-4266 for Josephine County and the north valley, Medford (458) 212-0831 for Medford and Central Point, Ashland (458) 212-0831 for Ashland, Talent and the Siskiyou Pass. Any of our numbers gets you a truck.
+Call the one closest to you: Grants Pass (541) 660-4266 for Josephine County and the north valley, Medford (458) 225-9119 for Medford and Central Point, Ashland (458) 212-0831 for Ashland, Talent and the Siskiyou Pass. Any of our numbers gets you a truck.
 
 ### What should I tell dispatch when I call?
 
@@ -141,4 +141,4 @@ Yes. [DNA Performance](https://www.dnaperformancegp.com/), a diesel and auto rep
 
 ---
 
-Source: https://goodfellastowing.com/faq/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/faq/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

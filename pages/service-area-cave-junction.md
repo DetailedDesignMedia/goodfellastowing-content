@@ -77,4 +77,4 @@ Yes. Our heavy wreckers handle trucks headed to and from the coast on the Redwoo
 
 ---
 
-Source: https://goodfellastowing.com/service-area/cave-junction/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/cave-junction/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

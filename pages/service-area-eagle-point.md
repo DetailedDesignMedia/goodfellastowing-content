@@ -1,7 +1,7 @@
 ---
 title: "Towing in Eagle Point, OR | 24/7 Roadside Help"
 url: https://goodfellastowing.com/service-area/eagle-point/
-description: "Towing, roadside assistance and winch-outs in Eagle Point, OR and along Hwy 62 toward Shady Cove. Goodfellas Towing, 24/7. (458) 212-0831."
+description: "Towing, roadside assistance and winch-outs in Eagle Point, OR and along Hwy 62 toward Shady Cove. Goodfellas Towing, 24/7. (458) 225-9119."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -10,14 +10,14 @@ last_updated: 2026-12-27
 
 Towing and roadside help in Eagle Point and up Crater Lake Highway, from our Medford yard.
 
-[Medford yard (458) 212-0831](tel:+14582120831)
+[Medford yard (458) 225-9119](tel:+14582259119)
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 
 ![Gray sedan being pulled onto a Goodfellas flatbed](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/sedan-flatbed-1200.webp)
 
 ## Eagle Point and the upper valley
 
-Eagle Point sits northeast of Medford on Crater Lake Highway (Hwy 62), past White City. Our Medford crew covers it, and Hwy 62 is one of the roads we run every day. Call [(458) 212-0831](tel:+14582120831) any time.
+Eagle Point sits northeast of Medford on Crater Lake Highway (Hwy 62), past White City. Our Medford crew covers it, and Hwy 62 is one of the roads we run every day. Call [(458) 225-9119](tel:+14582259119) any time.
 
 ## Up Crater Lake Highway
 
@@ -28,7 +28,7 @@ Past Eagle Point, Hwy 62 climbs toward Shady Cove, Lost Creek Lake and Crater La
 - Winch-outs from ditches, snow and soft shoulders
 - RV, camper and boat trailer towing from the lakes
 
-Heading up toward the lakes or the mountains? Save our number before you lose cell signal: [(458) 212-0831](tel:+14582120831).
+Heading up toward the lakes or the mountains? Save our number before you lose cell signal: [(458) 225-9119](tel:+14582259119).
 
 ## Telling us where you are
 
@@ -73,4 +73,4 @@ Yes. We tow motorhomes, campers and trailers, and can winch them out of soft gro
 
 ---
 
-Source: https://goodfellastowing.com/service-area/eagle-point/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/eagle-point/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 225-9119.

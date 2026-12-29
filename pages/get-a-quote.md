@@ -19,7 +19,7 @@ Planning a tow, a long-distance move or an equipment haul? Tell us what it is an
 
 Tell us what you need moved and where, and dispatch will get back to you with a price, by call, text or email. It works best for planned jobs: long-distance tows, dealer and private-sale moves, RVs, equipment and heavy-duty work. If you’re broken down or in a wreck right now, call instead. It’s faster.
 
-[Request form: fill it out on the live page, or call Grants Pass (541) 660-4266 or Medford & Ashland (458) 212-0831.]
+[Request form: fill it out on the live page, or call Grants Pass (541) 660-4266, Medford (458) 225-9119 or Ashland (458) 212-0831.]
 
 ## What helps us quote it
 
@@ -32,4 +32,4 @@ Every job is priced on its own. In-town tows start at $135 in Grants Pass and Me
 
 ---
 
-Source: https://goodfellastowing.com/get-a-quote/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/get-a-quote/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

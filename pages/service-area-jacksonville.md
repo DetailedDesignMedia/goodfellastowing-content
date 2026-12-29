@@ -1,7 +1,7 @@
 ---
 title: "Towing in Jacksonville, OR | 24/7 Roadside"
 url: https://goodfellastowing.com/service-area/jacksonville/
-description: "Towing and roadside assistance in Jacksonville, OR and along Hwy 238 toward Ruch and the Applegate. Goodfellas Towing, 24/7. (458) 212-0831."
+description: "Towing and roadside assistance in Jacksonville, OR and along Hwy 238 toward Ruch and the Applegate. Goodfellas Towing, 24/7. (458) 225-9119."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -10,14 +10,14 @@ last_updated: 2026-12-27
 
 Towing and roadside help in historic Jacksonville and out Hwy 238 toward the Applegate, from our Medford yard.
 
-[Medford yard (458) 212-0831](tel:+14582120831)
+[Medford yard (458) 225-9119](tel:+14582259119)
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 
 ![Goodfellas light-duty wrecker with a AAA sign on the boom](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/light-wrecker-1200.webp)
 
 ## Jacksonville and Hwy 238
 
-Jacksonville sits just west of Medford on Hwy 238. Our Medford crew covers the town, with our Grants Pass yard backing it up from the other end of Hwy 238. Call [(458) 212-0831](tel:+14582120831) any time.
+Jacksonville sits just west of Medford on Hwy 238. Our Medford crew covers the town, with our Grants Pass yard backing it up from the other end of Hwy 238. Call [(458) 225-9119](tel:+14582259119) any time.
 
 ## Narrow streets and winding roads
 
@@ -30,7 +30,7 @@ Jacksonville’s historic downtown has tight streets and tight parking, and summ
 
 ## Britt nights
 
-From June through September, Britt Festival concerts fill Jacksonville’s lots and side streets with cars. If yours won’t start after a show, or you come back to a flat tire, call [(458) 212-0831](tel:+14582120831) and tell dispatch which lot or street you’re on. We can jump it, change the tire or tow it home.
+From June through September, Britt Festival concerts fill Jacksonville’s lots and side streets with cars. If yours won’t start after a show, or you come back to a flat tire, call [(458) 225-9119](tel:+14582259119) and tell dispatch which lot or street you’re on. We can jump it, change the tire or tow it home.
 
 ## Guides on this topic
 
@@ -69,4 +69,4 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 
 ---
 
-Source: https://goodfellastowing.com/service-area/jacksonville/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/jacksonville/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 225-9119.

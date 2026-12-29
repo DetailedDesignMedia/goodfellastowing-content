@@ -59,4 +59,4 @@ Yes. We bring diesel for trucks as well as gasoline. Tell dispatch which one you
 
 ---
 
-Source: https://goodfellastowing.com/services/roadside-assistance/fuel-delivery/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/services/roadside-assistance/fuel-delivery/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

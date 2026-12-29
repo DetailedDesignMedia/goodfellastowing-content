@@ -1,7 +1,7 @@
 ---
 title: "Towing in White City, OR | 24/7 Roadside"
 url: https://goodfellastowing.com/service-area/white-city/
-description: "Towing and roadside assistance in White City, OR, along Hwy 62 and the industrial area. Goodfellas Towing from nearby Medford, 24/7. (458) 212-0831."
+description: "Towing and roadside assistance in White City, OR, along Hwy 62 and the industrial area. Goodfellas Towing from nearby Medford, 24/7. (458) 225-9119."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -10,14 +10,14 @@ last_updated: 2026-12-27
 
 Towing, roadside help and heavy recovery in White City, from our Medford yard just down Crater Lake Highway.
 
-[Medford yard (458) 212-0831](tel:+14582120831)
+[Medford yard (458) 225-9119](tel:+14582259119)
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 
 ![Goodfellas rotator recovering a dropped semi trailer beside the road](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/rotator-trailer-1200.webp)
 
 ## White City and Crater Lake Highway
 
-White City sits north of Medford along Crater Lake Highway (Hwy 62). Our Medford yard on North Pacific Highway is the closest, so a Goodfellas truck is never far away. Call [(458) 212-0831](tel:+14582120831) any time, day or night.
+White City sits north of Medford along Crater Lake Highway (Hwy 62). Our Medford yard on North Pacific Highway is the closest, so a Goodfellas truck is never far away. Call [(458) 225-9119](tel:+14582259119) any time, day or night.
 
 ## Built for the industrial area
 
@@ -32,7 +32,7 @@ White City has one of the Rogue Valley’s biggest industrial areas, with mills,
 
 White City’s industrial park runs along Agate Road and the lettered avenues off Crater Lake Highway, with rail spurs, loading docks and trucks coming and going all day. If a truck won’t start at a dock or a trailer is stuck in a yard, give dispatch the street and the business name so the wrecker finds the right gate.
 
-White City is also where Hwy 140 starts its climb east toward Lake of the Woods and Klamath Falls. It’s a mountain highway with snow and ice in winter. If you’re stuck on Hwy 140, call [(458) 212-0831](tel:+14582120831) and dispatch will tell you how soon a truck can get to you.
+White City is also where Hwy 140 starts its climb east toward Lake of the Woods and Klamath Falls. It’s a mountain highway with snow and ice in winter. If you’re stuck on Hwy 140, call [(458) 225-9119](tel:+14582259119) and dispatch will tell you how soon a truck can get to you.
 
 ## Guides on this topic
 
@@ -55,7 +55,7 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 
 ### Where do I pick up a car you towed?
 
-Call (458) 212-0831 and dispatch will tell you which yard has it and have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
+Call (458) 225-9119 and dispatch will tell you which yard has it and have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
 
 ## Services in White City
 
@@ -71,4 +71,4 @@ Call (458) 212-0831 and dispatch will tell you which yard has it and have it rea
 
 ---
 
-Source: https://goodfellastowing.com/service-area/white-city/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/white-city/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 225-9119.

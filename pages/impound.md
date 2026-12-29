@@ -20,7 +20,7 @@ Vehicle releases are available 24 hours a day, 7 days a week, at the yard that h
 ## Which yard has my vehicle?
 
 - **Grants Pass:** 3465 Camp Joy Rd, [(541) 660-4266](tel:+15416604266)
-- **Medford:** 3650 N Pacific Hwy, [(458) 212-0831](tel:+14582120831)
+- **Medford:** 3650 N Pacific Hwy, [(458) 225-9119](tel:+14582259119)
 - **Ashland:** 160 Lowe Rd, Ste B, [(458) 212-0831](tel:+14582120831)
 
 Not sure who towed it? If police or another agency had it towed, call that agency’s non-emergency line and they’ll tell you which company has it. For a tow from a parking lot, the towing sign at the entrance lists the company’s phone number.
@@ -56,8 +56,8 @@ No. Impound releases are cash only. Card, cash, EFS, Comdata, Zelle and Cash App
 
 ### How do I find out which yard has my vehicle?
 
-Call any Goodfellas yard and dispatch will tell you where it is: Grants Pass (541) 660-4266, or Medford and Ashland (458) 212-0831.
+Call any Goodfellas yard and dispatch will tell you where it is: Grants Pass (541) 660-4266, Medford (458) 225-9119 or Ashland (458) 212-0831.
 
 ---
 
-Source: https://goodfellastowing.com/impound/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/impound/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

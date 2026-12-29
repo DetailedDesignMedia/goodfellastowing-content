@@ -97,4 +97,4 @@ Where you are (a mile marker, exit, cross street or address), what you’re driv
 
 ---
 
-Source: https://goodfellastowing.com/services/emergency-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/services/emergency-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

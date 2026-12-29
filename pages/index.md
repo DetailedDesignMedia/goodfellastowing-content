@@ -135,4 +135,4 @@ Call the one closest to you: Grants Pass for Josephine County and the north end 
 
 ---
 
-Source: https://goodfellastowing.com/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

@@ -97,4 +97,4 @@ Each one is quoted on its own. Some take one wrecker and a couple of hours; a lo
 
 ---
 
-Source: https://goodfellastowing.com/services/heavy-recovery/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/services/heavy-recovery/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

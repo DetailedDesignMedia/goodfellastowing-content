@@ -1,7 +1,7 @@
 ---
 title: "24-Hour Emergency Towing in Medford, OR"
 url: https://goodfellastowing.com/service-area/medford/
-description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 212-0831."
+description: "Goodfellas Towing in Medford, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3650 N Pacific Hwy. Call (458) 225-9119."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -10,18 +10,18 @@ last_updated: 2026-12-27
 
 Our Medford yard on North Pacific Highway. 24/7 towing, roadside help and heavy recovery across Medford and the middle of the Rogue Valley.
 
-[Medford yard (458) 212-0831](tel:+14582120831)
+[Medford yard (458) 225-9119](tel:+14582259119)
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 
 ![Red pickup loaded on a white Goodfellas flatbed](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/red-pickup-flatbed-1200.webp)
 
 ## The Medford yard
 
-Our Medford yard at 3650 N Pacific Highway puts Goodfellas trucks right in the middle of the Rogue Valley. Call [(458) 212-0831](tel:+14582120831) any time for a tow, roadside help or heavy recovery in Medford and the surrounding area.
+Our Medford yard at 3650 N Pacific Highway puts Goodfellas trucks right in the middle of the Rogue Valley. Call [(458) 225-9119](tel:+14582259119) any time for a tow, roadside help or heavy recovery in Medford and the surrounding area.
 
 ## 24-hour emergency towing in Medford
 
-Breakdowns and wrecks don’t wait for business hours. Our Medford crew answers emergency calls 24 hours a day, 7 days a week, from a dead car in a parking lot to a wreck on I-5. Call [(458) 212-0831](tel:+14582120831) and a truck heads your way.
+Breakdowns and wrecks don’t wait for business hours. Our Medford crew answers emergency calls 24 hours a day, 7 days a week, from a dead car in a parking lot to a wreck on I-5. Call [(458) 225-9119](tel:+14582259119) and a truck heads your way.
 
 ## All of Medford, around the clock
 
@@ -35,7 +35,7 @@ Medford is the Rogue Valley’s biggest city, with two busy I-5 exits, Crater La
 
 ## Heavy towing and semi recovery in Medford
 
-Medford sits on the busiest stretch of I-5 in Southern Oregon, with heavy truck traffic at exits 27 and 30 and out Crater Lake Highway. Our Medford yard runs heavy wreckers and rotators, so a stuck semi, bus or loaded trailer doesn’t wait on a truck from Grants Pass. Call [(458) 212-0831](tel:+14582120831), day or night.
+Medford sits on the busiest stretch of I-5 in Southern Oregon, with heavy truck traffic at exits 27 and 30 and out Crater Lake Highway. Our Medford yard runs heavy wreckers and rotators, so a stuck semi, bus or loaded trailer doesn’t wait on a truck from Grants Pass. Call [(458) 225-9119](tel:+14582259119), day or night.
 
 - Semi and tractor-trailer towing on I-5, Hwy 62 and Hwy 99
 - Rollover and jackknife recovery with [rotators](https://goodfellastowing.com/services/rotator-service/)
@@ -63,11 +63,11 @@ Our Medford yard at 3650 N Pacific Highway. Any of our numbers gets you a truck.
 
 ### Can you recover a semi or bus in Medford?
 
-Yes. Our Medford yard runs heavy wreckers and rotators for semis, buses, RVs and loaded trailers on I-5, Hwy 62 and Hwy 99. Call (458) 212-0831 any time.
+Yes. Our Medford yard runs heavy wreckers and rotators for semis, buses, RVs and loaded trailers on I-5, Hwy 62 and Hwy 99. Call (458) 225-9119 any time.
 
 ### Can I pick up my vehicle at the Medford yard?
 
-Yes. Call (458) 212-0831 first so we can have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
+Yes. Call (458) 225-9119 first so we can have it ready. Bring a photo ID, your registration or title, and cash. Impound releases are cash only.
 
 ### How fast can you get to me in Medford?
 
@@ -115,4 +115,4 @@ Call 911 first if anyone is hurt, then call us. Our crews work alongside the Ore
 
 ---
 
-Source: https://goodfellastowing.com/service-area/medford/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/medford/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 225-9119.

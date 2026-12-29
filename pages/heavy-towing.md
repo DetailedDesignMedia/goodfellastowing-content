@@ -133,4 +133,4 @@ That’s heavy recovery. Getting the rig upright and back in line comes first, t
 
 ---
 
-Source: https://goodfellastowing.com/heavy-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/heavy-towing/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.

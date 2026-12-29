@@ -1,7 +1,7 @@
 ---
 title: "Towing in Central Point, OR | Light & Heavy-Duty"
 url: https://goodfellastowing.com/service-area/central-point/
-description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 212-0831."
+description: "Towing and roadside assistance in Central Point, OR, plus White City and Gold Hill. Goodfellas Towing, 24/7 light and heavy-duty. (458) 225-9119."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -10,7 +10,7 @@ last_updated: 2026-12-27
 
 Towing, roadside help and heavy recovery in Central Point and the north end of Medford, along I-5 and Hwy 99.
 
-[Medford yard (458) 212-0831](tel:+14582120831)
+[Medford yard (458) 225-9119](tel:+14582259119)
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 
 ![Black Goodfellas flatbed tow truck with a purple and gold wrap](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/black-flatbed-1200.webp)
@@ -73,4 +73,4 @@ Yes. We’ll take it to any mechanic, dealer or body shop you choose, or to your
 
 ---
 
-Source: https://goodfellastowing.com/service-area/central-point/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/service-area/central-point/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 225-9119.

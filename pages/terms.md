@@ -19,4 +19,4 @@ Towing, recovery and storage services are governed by the agreement and paperwor
 
 ---
 
-Source: https://goodfellastowing.com/terms/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford and Ashland (458) 212-0831.
+Source: https://goodfellastowing.com/terms/ · Goodfellas Towing, 24/7 dispatch: Grants Pass (541) 660-4266, Medford (458) 225-9119, Ashland (458) 212-0831.
