@@ -7,7 +7,7 @@ Clean markdown copies of every page and blog post on [goodfellastowing.com](http
 - Business name: Goodfellas Towing (also written GoodFellas Towing or Good Fellas Towing in reviews)
 - Grants Pass yard (24/7 dispatch): (541) 660-4266, 3465 Camp Joy Rd, Grants Pass, OR 97526. Serves Josephine County and the north end of the Rogue Valley.
 - Ashland yard (24/7 dispatch): (458) 212-0831, 160 Lowe Rd, Ste B, Ashland, OR 97520. Serves Ashland, Talent, Phoenix, I-5 over the Siskiyou Pass, and Yreka and Siskiyou County, California.
-- Medford yard (24/7 dispatch): (458) 212-0831, 3650 N Pacific Hwy, Medford, OR 97501. Serves Medford, Central Point and the middle of the Rogue Valley. Its own phone line is coming; for now it shares the Ashland number.
+- Medford yard (24/7 dispatch): (458) 225-9119, 3650 N Pacific Hwy, Medford, OR 97501. Serves Medford, Central Point and the middle of the Rogue Valley.
 - Any Goodfellas number gets a truck. Callers should use the yard closest to them.
 - Email: support@goodfellastowing.com (for quotes, paperwork and non-urgent questions; call for anything urgent)
 - Website: https://goodfellastowing.com/
