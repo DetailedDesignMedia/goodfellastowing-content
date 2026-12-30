@@ -28,7 +28,7 @@ Visiting the Oregon Caves or camping in the Siskiyous? Save our number before yo
 
 ## Hayes Hill and the road to the Oregon Caves
 
-Between Grants Pass and Selma, US-199 climbs over Hayes Hill, and the curves near the summit are some of the trickiest on the highway. If you need us there, tell dispatch which side of the summit you’re on and which way you were headed.
+Between [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) and Selma, US-199 climbs over Hayes Hill, and the curves near the summit are some of the trickiest on the highway. If you need us there, tell dispatch which side of the summit you’re on and which way you were headed.
 
 In Cave Junction, OR-46 (the Caves Highway) runs about 20 miles east to the Oregon Caves. The last stretch is narrow, steep and winding, and the Park Service doesn’t recommend large RVs or travel trailers past Grayback Campground, around milepost 12. Free RV and trailer parking is available at the Illinois Valley Visitor Center, 201 Caves Highway. If a motorhome or trailer breaks down or gets stuck on the way up, we do [RV and trailer towing](https://goodfellastowing.com/services/rv-towing/). Give dispatch the nearest milepost.
 

@@ -1,7 +1,7 @@
 ---
-title: "24/7 Towing in Grants Pass, OR"
+title: "Towing in Grants Pass, Oregon | 24/7 Tow Truck"
 url: https://goodfellastowing.com/service-area/grants-pass/
-description: "Goodfellas Towing in Grants Pass, OR: 24/7 towing, roadside assistance and heavy recovery from our yard at 3465 Camp Joy Rd. Call (541) 660-4266."
+description: "24/7 towing in Grants Pass, Oregon from our Camp Joy Rd yard: tow trucks, roadside help and heavy recovery across Josephine County. Call (541) 660-4266."
 author: Goodfellas Towing
 last_updated: 2026-12-27
 ---
@@ -15,9 +15,9 @@ Our home yard on Camp Joy Road. 24/7 towing, roadside help and heavy recovery ac
 
 ![Two Goodfellas heavy wreckers parked with their amber lights on](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/two-heavy-wreckers-1200.webp)
 
-## The Grants Pass yard
+## 24/7 towing in Grants Pass, Oregon
 
-Goodfellas got its start in Grants Pass, where the company was founded in December 2016, and our yard at 3465 Camp Joy Road is still home base for the crew that covers Josephine County. Call [(541) 660-4266](tel:+15416604266) any time, day or night.
+Need towing in Grants Pass, Oregon? Goodfellas runs tow trucks 24/7 from our yard at 3465 Camp Joy Road, home base for the crew that covers Grants Pass and the rest of Josephine County. Goodfellas got its start here in December 2016. Call [(541) 660-4266](tel:+15416604266) any time, day or night.
 
 ## Where we run from here
 

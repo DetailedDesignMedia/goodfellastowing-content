@@ -17,7 +17,7 @@ Towing and recovery in Merlin and up the Merlin-Galice Road, from our Grants Pas
 
 ## Close to home
 
-Merlin sits just north of Grants Pass, so our Camp Joy Road yard is only minutes away. Whether you’ve broken down near the I-5 Merlin exit or locked your keys in the car at home, a Goodfellas truck can be there fast.
+Merlin sits just north of [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/), so our Camp Joy Road yard is only minutes away. Whether you’ve broken down near the I-5 Merlin exit or locked your keys in the car at home, a Goodfellas truck can be there fast.
 
 ## Out toward the river
 

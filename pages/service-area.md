@@ -15,7 +15,7 @@ Three yards cover Josephine and Jackson counties, with trucks running I-5 from t
 
 ![Goodfellas heavy wrecker and a line of heavy trucks on a wet, foggy road](https://goodfellastowing.com/wp-content/themes/goodfellas/assets/img/fog-convoy-1200.webp)
 
-Our Grants Pass yard on Camp Joy Road covers Josephine County and the north end of the Rogue Valley: Grants Pass, Merlin, Rogue River, Cave Junction and the US-199 corridor toward California. Our Medford yard on North Pacific Highway covers Medford, Central Point and the middle of the valley. Our Ashland yard on Lowe Road covers the south end of Jackson County: Ashland, Talent, Phoenix and I-5 over the Siskiyous.
+Our [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) yard on Camp Joy Road covers Josephine County and the north end of the Rogue Valley: Grants Pass, Merlin, Rogue River, Cave Junction and the US-199 corridor toward California. Our Medford yard on North Pacific Highway covers Medford, Central Point and the middle of the valley. Our Ashland yard on Lowe Road covers the south end of Jackson County: Ashland, Talent, Phoenix and I-5 over the Siskiyous.
 
 ## Highways we cover
 

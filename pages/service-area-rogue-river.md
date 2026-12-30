@@ -17,7 +17,7 @@ Towing, roadside help and I-5 recovery in the city of Rogue River and the stretc
 
 ## Covering Rogue River and the I-5 corridor
 
-The city of Rogue River sits right on I-5 between Grants Pass and Gold Hill, and that stretch of interstate sees plenty of breakdowns and wrecks. Our Grants Pass trucks run it every day.
+The city of Rogue River sits right on I-5 between [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) and Gold Hill, and that stretch of interstate sees plenty of breakdowns and wrecks. Our Grants Pass trucks run it every day.
 
 - Car, pickup and motorcycle towing around town
 - Jump starts, lockouts and fuel delivery

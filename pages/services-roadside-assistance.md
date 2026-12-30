@@ -17,7 +17,7 @@ Dead battery, flat tire, empty tank or keys locked inside? We come to you, fix i
 
 ## Roadside help, day or night
 
-Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties, from our yards in Grants Pass, Medford and Ashland. Call, tell us what’s wrong and where you are, and a truck heads your way.
+Not every call needs a tow. A lot of the time you just need someone with the right tools to show up. Goodfellas roadside assistance is available 24 hours a day across Josephine and Jackson counties, from our yards in [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/), Medford and Ashland. Call, tell us what’s wrong and where you are, and a truck heads your way.
 
 ## What we do on the spot
 - [Jump starts](https://goodfellastowing.com/services/roadside-assistance/jump-start/) for dead batteries, from compact cars to big rigs
