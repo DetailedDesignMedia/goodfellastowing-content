@@ -1,7 +1,7 @@
 ---
-title: "Safe and Efficient Cargo Services: Load Shift Correction"
+title: "Load Shift Correction Service on I-5"
 url: https://goodfellastowing.com/efficient-cargo-services-grants-pass-load-shift-correction/
-description: "How load shifts happen, why they make trucks unsafe, and how Goodfellas corrects shifted loads and transfers cargo for truckers along I-5 in Southern Oregon."
+description: "Load shift correction service for semis and trailers on I-5 in Southern Oregon: what to do when a load shifts and how Goodfellas re-secures it, 24/7."
 author: Goodfellas Towing
 date_published: 2024-06-29
 last_updated: 2026-12-20
@@ -67,9 +67,29 @@ At Goodfellas Towing, we help truckers keep on trucking. That’s why our team i
 
 In the trucking industry, managing load shifts and load transfers is essential. By understanding and addressing these challenges, we help ensure that goods are transported safely and efficiently. Whether it’s preventing accidents, protecting valuable cargo, or using specialized equipment, our load shift correction plays a vital role in the success of cargo transportation.
 
+## Calling for load shift correction service
+
+If your load has shifted, pull over somewhere safe, turn on your flashers and set out your triangles. Don’t try to re-strap cargo that is leaning against the trailer wall or door. Call Goodfellas dispatch any time and tell us what you are hauling, roughly how much it weighs, where the load has moved and where you are on I-5, US-199, Hwy 62 or Hwy 99.
+
+We send a heavy wrecker or rotator with a crew to move the cargo back into place and secure it again, or tow the truck and trailer if it can’t move safely. See our [heavy recovery](https://goodfellastowing.com/services/heavy-recovery/) page for more on the equipment we bring.
+
 ## Load shifts near Grants Pass
 
 If a load shifts on the grades north of Grants Pass toward Wolf Creek, pull off where it’s safe, at an exit, a chain-up area or a truck stop, and call our Grants Pass yard at [(541) 660-4266](tel:+15416604266). Our heavy crew can correct the load or move it to another trailer. See [equipment and specialty](https://goodfellastowing.com/services/equipment-transport/).
+
+## Common questions
+
+### What is a load shift correction service?
+
+A heavy towing crew moves cargo that has slid or tipped inside a trailer back into a safe position and secures it again, so the truck can keep going or be towed without the load making things worse.
+
+### Can I keep driving with a shifted load?
+
+Not if the trailer leans, the cargo is pressing on a wall or door, or the truck handles differently. A shifted load raises the risk of a rollover. Pull over somewhere safe and call for help.
+
+### Does Goodfellas do load shift correction 24/7?
+
+Yes. Call (541) 660-4266 in Grants Pass, (458) 225-9119 in Medford or (458) 212-0831 in Ashland, day or night.
 
 ---
 

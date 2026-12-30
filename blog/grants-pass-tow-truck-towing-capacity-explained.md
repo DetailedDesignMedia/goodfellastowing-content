@@ -1,7 +1,7 @@
 ---
-title: "Towing Capacity Explained"
+title: "Towing Capacity: What to Know Before You Tow"
 url: https://goodfellastowing.com/grants-pass-tow-truck-towing-capacity-explained/
-description: "Towing capacity explained: how engine, transmission, brakes and design decide which tow truck is right for your vehicle."
+description: "What towing capacity means, what decides it, and why the right tow truck matters for cars, RVs and semis. Plain answers from Goodfellas Towing in Grants Pass."
 author: Goodfellas Towing
 date_published: 2024-07-21
 last_updated: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 title: "Locked Keys in Car? What to Do"
 url: https://goodfellastowing.com/locked-keys-in-car-what-to-do/
-description: "Locked your keys in the car in Southern Oregon? Check every door, call 911 if a child or pet is inside in heat or cold, and skip the coat hanger."
+description: "Locked your keys in the car? What to check first, what not to try, and how to get fast, damage-free lockout help in Grants Pass, Medford or Ashland, 24/7."
 author: Goodfellas Towing
 date_published: 2026-12-19
 last_updated: 2026-12-20
@@ -38,7 +38,11 @@ Coat hangers, slim jims and prying at the door frame worked on older cars. On ne
 
 If the key is lost rather than locked inside, opening the door won’t start the car. You may need a dealer or locksmith for a new key, and we can tow the car there.
 
-Read more on our [car lockout service](https://goodfellastowing.com/services/roadside-assistance/car-lockout-service/) page.
+## Locked out in Grants Pass, Medford or Ashland?
+
+Goodfellas opens locked cars, pickups and SUVs 24 hours a day from three yards: Grants Pass [(541) 660-4266](tel:+15416604266), Medford [(458) 225-9119](tel:+14582259119) and Ashland [(458) 212-0831](tel:+14582120831). Tell dispatch where you are, what you drive and whether you can see the keys inside, and we will give you an honest ETA before a truck rolls.
+
+We cover Josephine and Jackson counties, including Merlin, Rogue River, Cave Junction, Central Point, White City, Eagle Point, Jacksonville, Phoenix and Talent. Read more on our [car lockout service](https://goodfellastowing.com/services/roadside-assistance/car-lockout-service/) page.
 
 ## Common questions
 
