@@ -26,7 +26,7 @@ Our [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) yard o
 - **Hwy 99:** Central Point, Medford, Phoenix, Talent and Ashland. Medford and Ashland yards.
 - **Hwy 66 (Green Springs Highway) and Dead Indian Memorial Road:** east of Ashland. Ashland yard.
 
-We also run calls into Douglas County and over the state line into [Northern California](https://goodfellastowing.com/service-area/yreka/), and we do long hauls anywhere. If your town isn’t listed, call any of our yards. Chances are we’re already working nearby.
+We also run calls into Douglas County and over the state line into Northern California, to [Yreka](https://goodfellastowing.com/service-area/yreka/) and [Crescent City](https://goodfellastowing.com/service-area/crescent-city/), and we do long hauls anywhere. If your town isn’t listed, call any of our yards. Chances are we’re already working nearby.
 
 Grants Pass yard · Josephine County
 

@@ -32,6 +32,8 @@ Between [Grants Pass](https://goodfellastowing.com/service-area/grants-pass/) an
 
 In Cave Junction, OR-46 (the Caves Highway) runs about 20 miles east to the Oregon Caves. The last stretch is narrow, steep and winding, and the Park Service doesn’t recommend large RVs or travel trailers past Grayback Campground, around milepost 12. Free RV and trailer parking is available at the Illinois Valley Visitor Center, 201 Caves Highway. If a motorhome or trailer breaks down or gets stuck on the way up, we do [RV and trailer towing](https://goodfellastowing.com/services/rv-towing/). Give dispatch the nearest milepost.
 
+Headed for the coast? We run US-199 past Cave Junction and over the state line to [Crescent City](https://goodfellastowing.com/service-area/crescent-city/) and Del Norte County, too.
+
 ## Guides on this topic
 
 - [Ran Out of Gas? What to Do Until Fuel Arrives](https://goodfellastowing.com/ran-out-of-gas-what-to-do-fuel-delivery/)

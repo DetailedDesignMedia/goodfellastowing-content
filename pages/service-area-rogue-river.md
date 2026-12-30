@@ -26,6 +26,14 @@ The city of Rogue River sits right on I-5 between [Grants Pass](https://goodfell
 
 Not sure which yard to call from Rogue River? Either works. Grants Pass is usually closest.
 
+## From the job
+
+### Loaded paper trailer back on the road at Rogue River.
+
+![Goodfellas rotator recovering a dropped semi trailer on I-5](https://goodfellastowing.com/wp-content/uploads/2023/04/Goodfellas-dropped-trailer-recovery.jpg)
+
+A semi hauling paper rolls south on I-5 dug its landing gear into the ground on the climb at Rogue River and couldn’t move. Our heavy crew lifted the trailer back onto the road with a 50-ton wrecker while traffic kept moving, in about two hours.
+
 ## Guides on this topic
 
 - [Loaded Paper Trailer Recovered on I-5 at Rogue River](https://goodfellastowing.com/heavy-recovery-rogue-river-or/)

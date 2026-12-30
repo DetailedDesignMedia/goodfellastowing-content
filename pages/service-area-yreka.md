@@ -37,6 +37,14 @@ I-5 through Siskiyou County carries a lot of freight, and winter over the pass b
 
 It’s a longer run than a call in town, so dispatch gives you a real ETA when you call.
 
+## From the job
+
+### Car carrier stranded two days in Yreka, towed in two hours.
+
+![Goodfellas heavy wrecker towing a loaded car carrier](https://goodfellastowing.com/wp-content/uploads/2023/01/heavy-tow-truck-near-me-1.jpg)
+
+A nine-car carrier loaded with new Audis lost its engine on I-5 in Yreka. Other companies turned the job down and the driver waited two days. Our heavy crew was on scene about two hours after he called and towed the loaded rig to the dealership.
+
 ## Guides on this topic
 - [Car Carrier Stranded Two Days on I-5, Towed in Two Hours](https://goodfellastowing.com/heavy-tow-truck-yreka-ca/)
 - [Siskiyou Pass in Winter: I-5 Chain Rules and What to Do If You Break Down](https://goodfellastowing.com/siskiyou-pass-winter-driving-i5-chains-breakdowns/)
