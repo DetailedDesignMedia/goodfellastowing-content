@@ -17,7 +17,7 @@ Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified op
 
 ## Keep your downtime down
 
-When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and [rotators](https://goodfellastowing.com/services/rotator-service/) out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit. For the biggest jobs, the heavy fleet includes a 60-ton recovery truck.
+When a big truck goes down on I-5, every hour costs money. Goodfellas runs three heavy wreckers and [rotators](https://goodfellastowing.com/services/rotator-service/) out of Grants Pass, Medford and Ashland, so we can usually get to you fast, whether you’re near the Douglas County line or coming down off the Siskiyou Summit. For the biggest jobs, the heavy fleet includes a 50-ton NRC CS40 9055XL heavy wrecker and an 1140 rotator.
 
 ## Semi truck and big rig towing on I-5
 
