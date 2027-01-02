@@ -3,12 +3,12 @@ title: "24/7 Jump Start Service in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/roadside-assistance/jump-start/
 description: "Dead battery? Goodfellas jump-starts cars, pickups, RVs and semis 24/7 in Grants Pass, Medford, Ashland and along I-5 in Southern Oregon. Call dispatch."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2027-01-01
 ---
 
 # Jump Starts
 
-Dead battery? We bring the power to you and get you started, from compact cars to big rigs.
+Dead battery? Call the nearest yard and a Goodfellas truck comes to you 24/7 in Grants Pass, Medford, Ashland and on I-5, from compact cars to big rigs.
 
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
