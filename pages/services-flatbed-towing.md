@@ -3,7 +3,7 @@ title: "Flatbed Towing in Grants Pass & Ashland"
 url: https://goodfellastowing.com/services/flatbed-towing/
 description: "Flatbed towing in Grants Pass, Ashland and Southern Oregon for AWD cars, EVs, classics, motorcycles and damaged vehicles. Six flatbeds, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2027-01-01
 ---
 
 # Flatbed Towing
@@ -49,6 +49,10 @@ Dealers, auctions and private sellers use our flatbeds to move cars that run fin
 - [EV Break Down? Here’s How We Tow It Safely](https://goodfellastowing.com/ashland-ev-towing-ev-break-down-heres-how-we-tow-safely/)
 
 ## Common questions
+
+### What is flatbed towing?
+
+Your vehicle rides on a flat bed on the back of the tow truck with all four wheels off the road, instead of being pulled on two wheels. It is the safest way to move all-wheel-drive cars, EVs, classics and low cars.
 
 ### What’s the difference between flatbed and wheel-lift towing?
 
