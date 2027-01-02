@@ -1,14 +1,14 @@
 ---
-title: "Semi Truck & Heavy-Duty Towing on I-5"
+title: "Semi, Big Rig & Bus Towing on I-5"
 url: https://goodfellastowing.com/heavy-towing/
-description: "Heavy-duty towing in Grants Pass, Ashland and on I-5: semis, buses, RVs, dump trucks and box trucks. Heavy wreckers, rotators and certified operators 24/7."
+description: "Semi, big rig and bus towing on I-5 from Grants Pass, Medford and Ashland: a 50-ton NRC wrecker, an 1140 rotator and WreckMaster operators, 24/7."
 author: Goodfellas Towing
-last_updated: 2026-12-28
+last_updated: 2027-01-01
 ---
 
 # Heavy-Duty Towing
 
-Semis, buses, RVs, dump trucks and box trucks, towed by WreckMaster-certified operators with heavy wreckers and rotators.
+Semis, big rigs, buses, RVs, dump trucks and box trucks, towed 24/7 by WreckMaster-certified operators. The heavy fleet includes a 50-ton NRC wrecker and an 1140 rotator.
 
 [Grants Pass yard (541) 660-4266](tel:+15416604266)
 [Ashland yard (458) 212-0831](tel:+14582120831)
@@ -124,6 +124,18 @@ Yes. Our heavy wreckers and rotators run I-5 calls 24 hours a day, 7 days a week
 ### My truck jackknifed or rolled over. Is that towing or recovery?
 
 That’s heavy recovery. Getting the rig upright and back in line comes first, then the tow. Our crews handle both, so one call covers it.
+
+### What heavy equipment do you run?
+
+Three heavy wreckers and rotators across our Grants Pass, Medford and Ashland yards. The biggest jobs get our 50-ton NRC CS40 9055XL heavy wrecker and our 1140 rotator.
+
+### Can you tow a bus?
+
+Yes. We tow buses, motorhomes and other big vehicles with our heavy wreckers. Tell dispatch the length and weight when you call.
+
+### My truck broke down. Can you move the trailer too?
+
+Call dispatch with where you are and what you are hauling. We tow the truck with a heavy wrecker, and we move RVs, travel trailers and equipment trailers on our flatbeds and Landoll trailers.
 
 ## Other ways we can help
 
