@@ -1,9 +1,9 @@
 ---
-title: "24/7 Emergency Towing in Grants Pass & Ashland"
+title: "24/7 Emergency Towing in Grants Pass, Medford & Ashland"
 url: https://goodfellastowing.com/services/emergency-towing/
-description: "24/7 emergency towing in Grants Pass, Ashland and Southern Oregon. Flatbed and wheel-lift tows for cars, pickups, motorcycles and more. Call (541) 660-4266."
+description: "Broken down or in a wreck? Call the nearest Goodfellas yard in Grants Pass, Medford or Ashland, any hour, for cars, trucks and semis in town or on I-5."
 author: Goodfellas Towing
-last_updated: 2026-12-19
+last_updated: 2027-01-01
 ---
 
 # Emergency Towing
